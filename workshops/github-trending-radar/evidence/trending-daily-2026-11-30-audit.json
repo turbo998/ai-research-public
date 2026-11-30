@@ -1,0 +1,744 @@
+{
+  "audit_version": "3.0.0",
+  "generated_at_cst": "2026-11-30T23:12:00+08:00",
+  "raw_trending_html_evidence": {
+    "repo_path": "workshops/github-trending-radar/evidence/trending-daily-2026-11-30-raw.html",
+    "source_url": "https://github.com/trending?since=daily",
+    "scraped_at_cst": "2026-11-30T23:08:00+08:00",
+    "sha256_lf": "a20c02164a7b3330af9473391a84c626547c27f62e0b0583424873664e89a8d0"
+  },
+  "raw_track_b_search_api_evidence": {
+    "repo_path": "workshops/github-trending-radar/evidence/search-new-repos-2026-11-30-raw.json",
+    "source_query": "gh api search/repositories?q=created:>=2026-11-16+stars:>=150+(agent+OR+mcp+OR+llm+OR+rag+OR+skill)&sort=stars&order=desc&per_page=50",
+    "captured_at_cst": "2026-11-30T23:08:30+08:00",
+    "sha256_lf": "7fb557a38145cbd3e37777489d76da37bd4b136decddc93ab0b8e19ebca222d3",
+    "metric_definition": "stars_per_day = round(stars_total / age_days); stars_today = not_measured"
+  },
+  "parsed_daily_trending_rows": [
+    {
+      "trending_rank": 1,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "stars_today_measured": 1514,
+      "stars_total_in_trending_dom": 29628
+    },
+    {
+      "trending_rank": 2,
+      "full_name": "obra/superpowers",
+      "stars_today_measured": 910,
+      "stars_total_in_trending_dom": 330463
+    },
+    {
+      "trending_rank": 3,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "stars_today_measured": 815,
+      "stars_total_in_trending_dom": 21752
+    },
+    {
+      "trending_rank": 4,
+      "full_name": "firecrawl/firecrawl",
+      "stars_today_measured": 796,
+      "stars_total_in_trending_dom": 213475
+    },
+    {
+      "trending_rank": 5,
+      "full_name": "mvanhorn/last30days-skill",
+      "stars_today_measured": 768,
+      "stars_total_in_trending_dom": 77968
+    },
+    {
+      "trending_rank": 6,
+      "full_name": "zhouxiaoka/autoclip",
+      "stars_today_measured": 737,
+      "stars_total_in_trending_dom": 19242
+    },
+    {
+      "trending_rank": 7,
+      "full_name": "HKUDS/CLI-Anything",
+      "stars_today_measured": 724,
+      "stars_total_in_trending_dom": 68614
+    },
+    {
+      "trending_rank": 8,
+      "full_name": "cathrynlavery/diagram-design",
+      "stars_today_measured": 685,
+      "stars_total_in_trending_dom": 75977
+    },
+    {
+      "trending_rank": 9,
+      "full_name": "jingyaogong/minimind",
+      "stars_today_measured": 683,
+      "stars_total_in_trending_dom": 73507
+    },
+    {
+      "trending_rank": 10,
+      "full_name": "google-labs-code/stitch-skills",
+      "stars_today_measured": 571,
+      "stars_total_in_trending_dom": 14724
+    },
+    {
+      "trending_rank": 11,
+      "full_name": "mjmirza/app-store-compliance",
+      "stars_today_measured": 539,
+      "stars_total_in_trending_dom": 9571
+    },
+    {
+      "trending_rank": 12,
+      "full_name": "toeverything/AFFiNE",
+      "stars_today_measured": 535,
+      "stars_total_in_trending_dom": 80678
+    },
+    {
+      "trending_rank": 13,
+      "full_name": "Tracer-Cloud/opensre",
+      "stars_today_measured": 319,
+      "stars_total_in_trending_dom": 16914
+    },
+    {
+      "trending_rank": 14,
+      "full_name": "cursor/plugins",
+      "stars_today_measured": 249,
+      "stars_total_in_trending_dom": 20545
+    },
+    {
+      "trending_rank": 15,
+      "full_name": "nginx/nginx",
+      "stars_today_measured": 145,
+      "stars_total_in_trending_dom": 33965
+    },
+    {
+      "trending_rank": 16,
+      "full_name": "openvinotoolkit/openvino",
+      "stars_today_measured": 144,
+      "stars_total_in_trending_dom": 13249
+    }
+  ],
+  "rounds": [
+    {
+      "round": 926,
+      "shift_round": 1,
+      "shift_date": "2026-11-30",
+      "topic": "Enterprise Red-Team Security Skill Suite (elementalsouls/Claude-BugHunter) + Production AI SRE Root-Cause Agent (Tracer-Cloud/opensre) + 5-Persona Mobile QA Testing Agents (pierridotite/mobile-agent-testers) + Mobile Store Compliance Gate (mjmirza/app-store-compliance)",
+      "primary_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "Tracer-Cloud/opensre",
+        "pierridotite/mobile-agent-testers",
+        "mjmirza/app-store-compliance"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/bughunter-opensre-mobiletesters-appcompliance-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/bughunter-opensre-mobiletesters-appcompliance-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r1-r926-bughunter-opensre-mobiletesters-appcompliance.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5100.00,
+        "path_a_labor_hours": 45.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4500.00,
+        "path_a_total_usd": 9600.00,
+        "path_c_infra_usd": 70.00,
+        "path_c_labor_hours": 2.4,
+        "path_c_labor_usd": 240.00,
+        "path_c_total_usd": 310.00,
+        "net_savings_usd": 9290.00,
+        "pct_savings": "96.77%",
+        "closed_form_summary": "Path A $5,100.00 + 45.0h ($4,500.00) = $9,600.00/mo vs Path C $70.00 + 2.4h ($240.00) = $310.00/mo -> Net savings -$9,290.00/mo (-96.77%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 927,
+      "shift_round": 2,
+      "shift_date": "2026-11-30",
+      "topic": "Full-Repo Automated Rust Migration (erkamyaman/rust-anything) + Hotspot-Targeted 5% Verifiable Rust Acceleration (EL4CTEO/fast-anything) + Desktop GUI-to-CLI/MCP Wrapper Hub (HKUDS/CLI-Anything) + Spec-First TDD Agentic Engineering (obra/superpowers)",
+      "primary_repos": [
+        "erkamyaman/rust-anything",
+        "EL4CTEO/fast-anything",
+        "HKUDS/CLI-Anything",
+        "obra/superpowers"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/rustanything-fastanything-clianything-superpowers-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/rustanything-fastanything-clianything-superpowers-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r2-r927-rustanything-fastanything-clianything-superpowers.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5300.00,
+        "path_a_labor_hours": 47.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4700.00,
+        "path_a_total_usd": 10000.00,
+        "path_c_infra_usd": 80.00,
+        "path_c_labor_hours": 2.5,
+        "path_c_labor_usd": 250.00,
+        "path_c_total_usd": 330.00,
+        "net_savings_usd": 9670.00,
+        "pct_savings": "96.70%",
+        "closed_form_summary": "Path A $5,300.00 + 47.0h ($4,700.00) = $10,000.00/mo vs Path C $80.00 + 2.5h ($250.00) = $330.00/mo -> Net savings -$9,670.00/mo (-96.70%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 928,
+      "shift_round": 3,
+      "shift_date": "2026-11-30",
+      "topic": "Enterprise Web Data Ingestion (firecrawl/firecrawl) + Last-30-Days Multi-Source Community Evidence (mvanhorn/last30days-skill) + Zero-Dependency 52-Type Architecture Diagrams (cathrynlavery/diagram-design) + Reference-Guided Executive PPTX Generation (forguse/ref-to-pptx-skill)",
+      "primary_repos": [
+        "firecrawl/firecrawl",
+        "mvanhorn/last30days-skill",
+        "cathrynlavery/diagram-design",
+        "forguse/ref-to-pptx-skill"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/firecrawl-last30days-diagramdesign-reftopptx-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/firecrawl-last30days-diagramdesign-reftopptx-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r3-r928-firecrawl-last30days-diagramdesign-reftopptx.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 4900.00,
+        "path_a_labor_hours": 44.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4400.00,
+        "path_a_total_usd": 9300.00,
+        "path_c_infra_usd": 90.00,
+        "path_c_labor_hours": 2.2,
+        "path_c_labor_usd": 220.00,
+        "path_c_total_usd": 310.00,
+        "net_savings_usd": 8990.00,
+        "pct_savings": "96.67%",
+        "closed_form_summary": "Path A $4,900.00 + 44.0h ($4,400.00) = $9,300.00/mo vs Path C $90.00 + 2.2h ($220.00) = $310.00/mo -> Net savings -$8,990.00/mo (-96.67%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 929,
+      "shift_round": 4,
+      "shift_date": "2026-11-30",
+      "topic": "Agent Tool-Call Batching Accelerator (INK-Q/agy-fast) + Block-Level Formal Verification & Dual-Model Review (DeadInternetStudios/100x-engineer-skill) + Google Stitch Bidirectional Design-to-Code (google-labs-code/stitch-skills) + Local-First Multimodal Highlight Clipping (zhouxiaoka/autoclip)",
+      "primary_repos": [
+        "INK-Q/agy-fast",
+        "DeadInternetStudios/100x-engineer-skill",
+        "google-labs-code/stitch-skills",
+        "zhouxiaoka/autoclip"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/agyfast-100xengineer-stitchskills-autoclip-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/agyfast-100xengineer-stitchskills-autoclip-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r4-r929-agyfast-100xengineer-stitchskills-autoclip.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5200.00,
+        "path_a_labor_hours": 46.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4600.00,
+        "path_a_total_usd": 9800.00,
+        "path_c_infra_usd": 75.00,
+        "path_c_labor_hours": 2.45,
+        "path_c_labor_usd": 245.00,
+        "path_c_total_usd": 320.00,
+        "net_savings_usd": 9480.00,
+        "pct_savings": "96.73%",
+        "closed_form_summary": "Path A $5,200.00 + 46.0h ($4,600.00) = $9,800.00/mo vs Path C $75.00 + 2.45h ($245.00) = $320.00/mo -> Net savings -$9,480.00/mo (-96.73%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 930,
+      "shift_round": 5,
+      "shift_date": "2026-11-30",
+      "topic": "Local-First Hyper-Fused Knowledge Base (toeverything/AFFiNE) + 9-Type Plain-File Editable Artifacts (JimLiu/open-artifact) + Desktop Multi-Agent Team (w01fb0ss/PiBot) + Teacher-Student Session Distillation (sybil-solutions/skill-distill)",
+      "primary_repos": [
+        "toeverything/AFFiNE",
+        "JimLiu/open-artifact",
+        "w01fb0ss/PiBot",
+        "sybil-solutions/skill-distill"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/affine-openartifact-pibot-skilldistill-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/affine-openartifact-pibot-skilldistill-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r5-r930-affine-openartifact-pibot-skilldistill.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 4800.00,
+        "path_a_labor_hours": 42.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4200.00,
+        "path_a_total_usd": 9000.00,
+        "path_c_infra_usd": 85.00,
+        "path_c_labor_hours": 2.15,
+        "path_c_labor_usd": 215.00,
+        "path_c_total_usd": 300.00,
+        "net_savings_usd": 8700.00,
+        "pct_savings": "96.67%",
+        "closed_form_summary": "Path A $4,800.00 + 42.0h ($4,200.00) = $9,000.00/mo vs Path C $85.00 + 2.15h ($215.00) = $300.00/mo -> Net savings -$8,700.00/mo (-96.67%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 931,
+      "shift_round": 6,
+      "shift_date": "2026-11-30",
+      "topic": "Code & Agent Setup Security Scanner (erkamyaman/safe-anything) + Autonomous Attack SIEM/KQL Detections (ThreatDefence/agentic-attack-detections) + GGUF Malware & Template Sanitizer (Root0ne/gguf-radar) + Test-Gated Dead-Code Eliminator (EL4CTEO/shrink-anything)",
+      "primary_repos": [
+        "erkamyaman/safe-anything",
+        "ThreatDefence/agentic-attack-detections",
+        "Root0ne/gguf-radar",
+        "EL4CTEO/shrink-anything"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/safeanything-agenticdetections-ggufradar-shrinkanything-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/safeanything-agenticdetections-ggufradar-shrinkanything-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r6-r931-safeanything-agenticdetections-ggufradar-shrinkanything.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5400.00,
+        "path_a_labor_hours": 45.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4500.00,
+        "path_a_total_usd": 9900.00,
+        "path_c_infra_usd": 70.00,
+        "path_c_labor_hours": 2.3,
+        "path_c_labor_usd": 230.00,
+        "path_c_total_usd": 300.00,
+        "net_savings_usd": 9600.00,
+        "pct_savings": "96.97%",
+        "closed_form_summary": "Path A $5,400.00 + 45.0h ($4,500.00) = $9,900.00/mo vs Path C $70.00 + 2.3h ($230.00) = $300.00/mo -> Net savings -$9,600.00/mo (-96.97%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 932,
+      "shift_round": 7,
+      "shift_date": "2026-11-30",
+      "topic": "Official IDE Plugin Ecosystem (cursor/plugins) + AI-Native Screen Bug Recorder (clipy-recorder/clipy) + WebCodecs 4K Video-as-Code Engine (staryone/motlab) + Agent Video Version Control (agentnativeinc/v2)",
+      "primary_repos": [
+        "cursor/plugins",
+        "clipy-recorder/clipy",
+        "staryone/motlab",
+        "agentnativeinc/v2"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/cursorplugins-clipy-motlab-v2video-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/cursorplugins-clipy-motlab-v2video-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r7-r932-cursorplugins-clipy-motlab-v2video.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5050.00,
+        "path_a_labor_hours": 43.5,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4350.00,
+        "path_a_total_usd": 9400.00,
+        "path_c_infra_usd": 80.00,
+        "path_c_labor_hours": 2.3,
+        "path_c_labor_usd": 230.00,
+        "path_c_total_usd": 310.00,
+        "net_savings_usd": 9090.00,
+        "pct_savings": "96.70%",
+        "closed_form_summary": "Path A $5,050.00 + 43.5h ($4,350.00) = $9,400.00/mo vs Path C $80.00 + 2.3h ($230.00) = $310.00/mo -> Net savings -$9,090.00/mo (-96.70%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 933,
+      "shift_round": 8,
+      "shift_date": "2026-11-30",
+      "topic": "32 Full-Funnel Marketing Skills (boringmarketer/boring-marketing-skills) + 7-Source Deep-Web CLI (SamuelZ12/research-sources) + Anti-Slop Web Design & WCAG Gate (mocasus/unprompted) + Interactive 3D Engineering-Sheet Explainers (Moh4696/inkworks-skill)",
+      "primary_repos": [
+        "boringmarketer/boring-marketing-skills",
+        "SamuelZ12/research-sources",
+        "mocasus/unprompted",
+        "Moh4696/inkworks-skill"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/boringmarketing-researchsources-unprompted-inkworks-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/boringmarketing-researchsources-unprompted-inkworks-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r8-r933-boringmarketing-researchsources-unprompted-inkworks.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 4750.00,
+        "path_a_labor_hours": 41.5,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4150.00,
+        "path_a_total_usd": 8900.00,
+        "path_c_infra_usd": 65.00,
+        "path_c_labor_hours": 2.25,
+        "path_c_labor_usd": 225.00,
+        "path_c_total_usd": 290.00,
+        "net_savings_usd": 8610.00,
+        "pct_savings": "96.74%",
+        "closed_form_summary": "Path A $4,750.00 + 41.5h ($4,150.00) = $8,900.00/mo vs Path C $65.00 + 2.25h ($225.00) = $290.00/mo -> Net savings -$8,610.00/mo (-96.74%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 934,
+      "shift_round": 9,
+      "shift_date": "2026-11-30",
+      "topic": "Idle-Compute Overnight Self-Distillation (sous-labs/songe) + 6-Step LLM Serving Hill-Climber (sybil-solutions/inference-optimisation-skill) + Ultra-Light Domain Router LLMs (jingyaogong/minimind) + Edge/CPU GenAI Runtime (openvinotoolkit/openvino)",
+      "primary_repos": [
+        "sous-labs/songe",
+        "sybil-solutions/inference-optimisation-skill",
+        "jingyaogong/minimind",
+        "openvinotoolkit/openvino"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/songe-inferenceopt-minimind-openvino-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/songe-inferenceopt-minimind-openvino-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r9-r934-songe-inferenceopt-minimind-openvino.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5250.00,
+        "path_a_labor_hours": 44.5,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4450.00,
+        "path_a_total_usd": 9700.00,
+        "path_c_infra_usd": 85.00,
+        "path_c_labor_hours": 2.25,
+        "path_c_labor_usd": 225.00,
+        "path_c_total_usd": 310.00,
+        "net_savings_usd": 9390.00,
+        "pct_savings": "96.80%",
+        "closed_form_summary": "Path A $5,250.00 + 44.5h ($4,450.00) = $9,700.00/mo vs Path C $85.00 + 2.25h ($225.00) = $310.00/mo -> Net savings -$9,390.00/mo (-96.80%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 935,
+      "shift_round": 10,
+      "shift_date": "2026-11-30",
+      "topic": "Linux Mac-Free iOS Simulator Agent (Developing-Gamer/agent-sim) + 69-Tool Autonomous Pentest Platform (sresarehumantoo/ARTEX-CC) + 6-Vendor Separation-of-Powers Multi-Agent Workbench (Johnson-Durui/ApexCluster) + Local Media/Site Replay Library (sol1560/Captae)",
+      "primary_repos": [
+        "Developing-Gamer/agent-sim",
+        "sresarehumantoo/ARTEX-CC",
+        "Johnson-Durui/ApexCluster",
+        "sol1560/Captae"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/agentsim-artexcc-apexcluster-captae-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/agentsim-artexcc-apexcluster-captae-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r10-r935-agentsim-artexcc-apexcluster-captae.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5500.00,
+        "path_a_labor_hours": 46.5,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4650.00,
+        "path_a_total_usd": 10150.00,
+        "path_c_infra_usd": 95.00,
+        "path_c_labor_hours": 2.4,
+        "path_c_labor_usd": 240.00,
+        "path_c_total_usd": 335.00,
+        "net_savings_usd": 9815.00,
+        "pct_savings": "96.70%",
+        "closed_form_summary": "Path A $5,500.00 + 46.5h ($4,650.00) = $10,150.00/mo vs Path C $95.00 + 2.4h ($240.00) = $335.00/mo -> Net savings -$9,815.00/mo (-96.70%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 936,
+      "shift_round": 11,
+      "shift_date": "2026-11-30",
+      "topic": "Super Game & Playable-Ad Agent (nexu-io/opengame) + Handcrafted Pop-Up 3D Web Scenes (xikhar/papercraft) + 4-View Voxel Sprite-Stacking Engine (danielwh2/sprite-stacking) + Parallel AI Video Content Studio (blotato/contentskills)",
+      "primary_repos": [
+        "nexu-io/opengame",
+        "xikhar/papercraft",
+        "danielwh2/sprite-stacking",
+        "blotato/contentskills"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/opengame-papercraft-spritestacking-contentskills-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/opengame-papercraft-spritestacking-contentskills-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r11-r936-opengame-papercraft-spritestacking-contentskills.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5300.00,
+        "path_a_labor_hours": 42.5,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4250.00,
+        "path_a_total_usd": 9550.00,
+        "path_c_infra_usd": 90.00,
+        "path_c_labor_hours": 2.35,
+        "path_c_labor_usd": 235.00,
+        "path_c_total_usd": 325.00,
+        "net_savings_usd": 9225.00,
+        "pct_savings": "96.60%",
+        "closed_form_summary": "Path A $5,300.00 + 42.5h ($4,250.00) = $9,550.00/mo vs Path C $90.00 + 2.35h ($235.00) = $325.00/mo -> Net savings -$9,225.00/mo (-96.60%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 937,
+      "shift_round": 12,
+      "shift_date": "2026-11-30",
+      "topic": "Audio-First 97-Second Stream Clipper (iamajmeena/neonclipping) + Three.js+Remotion 3D Story Shorts (fahniazz/claude-shorts-skills) + Multi-Threaded AI Artifact Downloader (XiaoYouChR/Ghost-Downloader-3) + Enterprise AI Streaming Gateway (nginx/nginx)",
+      "primary_repos": [
+        "iamajmeena/neonclipping",
+        "fahniazz/claude-shorts-skills",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "nginx/nginx"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/neonclipping-claudeshorts-ghostdownloader-nginx-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/neonclipping-claudeshorts-ghostdownloader-nginx-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r12-r937-neonclipping-claudeshorts-ghostdownloader-nginx.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5150.00,
+        "path_a_labor_hours": 43.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4300.00,
+        "path_a_total_usd": 9450.00,
+        "path_c_infra_usd": 80.00,
+        "path_c_labor_hours": 2.2,
+        "path_c_labor_usd": 220.00,
+        "path_c_total_usd": 300.00,
+        "net_savings_usd": 9150.00,
+        "pct_savings": "96.83%",
+        "closed_form_summary": "Path A $5,150.00 + 43.0h ($4,300.00) = $9,450.00/mo vs Path C $80.00 + 2.2h ($220.00) = $300.00/mo -> Net savings -$9,150.00/mo (-96.83%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 938,
+      "shift_round": 13,
+      "shift_date": "2026-11-30",
+      "topic": "Automated Data-Broker PII Opt-Out (gary23w/f-ck_data_brokers) + Five Laws & Delegation–Entitlement Firewall (MoritzPindorek/Five-Laws-of-AI-Agents) + Screen-Safe Live Agent Stage (tarqmamdouh/agent-theater) + Google DeepMind Sim-to-Real Robotics (google-deepmind/robotics-antigravity-plugin)",
+      "primary_repos": [
+        "gary23w/f-ck_data_brokers",
+        "MoritzPindorek/Five-Laws-of-AI-Agents",
+        "tarqmamdouh/agent-theater",
+        "google-deepmind/robotics-antigravity-plugin"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/databrokers-fivelaws-agenttheater-gdmrobotics-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/databrokers-fivelaws-agenttheater-gdmrobotics-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r13-r938-databrokers-fivelaws-agenttheater-gdmrobotics.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 4950.00,
+        "path_a_labor_hours": 41.0,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4100.00,
+        "path_a_total_usd": 9050.00,
+        "path_c_infra_usd": 75.00,
+        "path_c_labor_hours": 2.1,
+        "path_c_labor_usd": 210.00,
+        "path_c_total_usd": 285.00,
+        "net_savings_usd": 8765.00,
+        "pct_savings": "96.85%",
+        "closed_form_summary": "Path A $4,950.00 + 41.0h ($4,100.00) = $9,050.00/mo vs Path C $75.00 + 2.1h ($210.00) = $285.00/mo -> Net savings -$8,765.00/mo (-96.85%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 939,
+      "shift_round": 14,
+      "shift_date": "2026-11-30",
+      "topic": "Sub-Second MicroVM Desktop Fleet (CodeGeek04/agent-desktop-fleet) + Prompt-Cache Warmer & Session Rescue (zou172866/Antigravity-agy-dart) + Ink-Edge UI Alignment Probe (pritamux/gridlines) + Design-System Original Icon Generator (sergiobanhos/generate-icons)",
+      "primary_repos": [
+        "CodeGeek04/agent-desktop-fleet",
+        "zou172866/Antigravity-agy-dart",
+        "pritamux/gridlines",
+        "sergiobanhos/generate-icons"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/desktopfleet-agydart-gridlines-generateicons-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/desktopfleet-agydart-gridlines-generateicons-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r14-r939-desktopfleet-agydart-gridlines-generateicons.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5120.00,
+        "path_a_labor_hours": 40.8,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4080.00,
+        "path_a_total_usd": 9200.00,
+        "path_c_infra_usd": 74.00,
+        "path_c_labor_hours": 2.21,
+        "path_c_labor_usd": 221.00,
+        "path_c_total_usd": 295.00,
+        "net_savings_usd": 8905.00,
+        "pct_savings": "96.79%",
+        "closed_form_summary": "Path A $5,120.00 + 40.8h ($4,080.00) = $9,200.00/mo vs Path C $74.00 + 2.21h ($221.00) = $295.00/mo -> Net savings -$8,905.00/mo (-96.79%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 940,
+      "shift_round": 15,
+      "shift_date": "2026-11-30",
+      "topic": "1.32M-QPS AI-Native HTAP Database (yzsind/mydb) + Self-Hosted Cloudflare AI-Visibility Workspace (ankurmans/caldrin-search-oss) + 17-Agent Scope-Gated OpenCode Red Team (Monesgoda/AgntX-Hunter) + Sketch-to-Blender 3D Architecture Skill (Nyxera0x/blueprint)",
+      "primary_repos": [
+        "yzsind/mydb",
+        "ankurmans/caldrin-search-oss",
+        "Monesgoda/AgntX-Hunter",
+        "Nyxera0x/blueprint"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/mydb-caldrinsearch-agntxhunter-blueprint-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/mydb-caldrinsearch-agntxhunter-blueprint-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r15-r940-mydb-caldrinsearch-agntxhunter-blueprint.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5600.00,
+        "path_a_labor_hours": 45.2,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4520.00,
+        "path_a_total_usd": 10120.00,
+        "path_c_infra_usd": 92.00,
+        "path_c_labor_hours": 2.38,
+        "path_c_labor_usd": 238.00,
+        "path_c_total_usd": 330.00,
+        "net_savings_usd": 9790.00,
+        "pct_savings": "96.74%",
+        "closed_form_summary": "Path A $5,600.00 + 45.2h ($4,520.00) = $10,120.00/mo vs Path C $92.00 + 2.38h ($238.00) = $330.00/mo -> Net savings -$9,790.00/mo (-96.74%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 941,
+      "shift_round": 16,
+      "shift_date": "2026-11-30",
+      "topic": "Enterprise Proactive Slack Agent (langchain-samples/Persistent-Agent) + System-1/2 Dual-Model Agent Browser (machinepulse-ai/karpo-browser) + Exploit-Proven Open-Source ASPM (CybeDefend/cybedefend) + Self-Hosted Approval-Gated Agent (replit/amuse)",
+      "primary_repos": [
+        "langchain-samples/Persistent-Agent",
+        "machinepulse-ai/karpo-browser",
+        "CybeDefend/cybedefend",
+        "replit/amuse"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/persistentagent-karpobrowser-cybedefend-replitamuse-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/persistentagent-karpobrowser-cybedefend-replitamuse-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r16-r941-persistentagent-karpobrowser-cybedefend-replitamuse.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5450.00,
+        "path_a_labor_hours": 44.2,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4420.00,
+        "path_a_total_usd": 9870.00,
+        "path_c_infra_usd": 88.00,
+        "path_c_labor_hours": 2.32,
+        "path_c_labor_usd": 232.00,
+        "path_c_total_usd": 320.00,
+        "net_savings_usd": 9550.00,
+        "pct_savings": "96.76%",
+        "closed_form_summary": "Path A $5,450.00 + 44.2h ($4,420.00) = $9,870.00/mo vs Path C $88.00 + 2.32h ($232.00) = $320.00/mo -> Net savings -$9,550.00/mo (-96.76%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 942,
+      "shift_round": 17,
+      "shift_date": "2026-11-30",
+      "topic": "Multi-Tenant Support Agent Reference Stack (KaelLee335/enterprise-support-agent-v2) + Distributed Agent Message Boards (plannotator/talkto) + Orphan-Branch PR Pixel Diff (imuratalpay/ui-diff) + 40-Tool Standalone Mini-Program Workbench (yiyihuohuo/WMPFWorkbench-go)",
+      "primary_repos": [
+        "KaelLee335/enterprise-support-agent-v2",
+        "plannotator/talkto",
+        "imuratalpay/ui-diff",
+        "yiyihuohuo/WMPFWorkbench-go"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/supportagentv2-talkto-uidiff-wmpfworkbench-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/supportagentv2-talkto-uidiff-wmpfworkbench-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r17-r942-supportagentv2-talkto-uidiff-wmpfworkbench.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5180.00,
+        "path_a_labor_hours": 41.7,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4170.00,
+        "path_a_total_usd": 9350.00,
+        "path_c_infra_usd": 82.00,
+        "path_c_labor_hours": 2.23,
+        "path_c_labor_usd": 223.00,
+        "path_c_total_usd": 305.00,
+        "net_savings_usd": 9045.00,
+        "pct_savings": "96.74%",
+        "closed_form_summary": "Path A $5,180.00 + 41.7h ($4,170.00) = $9,350.00/mo vs Path C $82.00 + 2.23h ($223.00) = $305.00/mo -> Net savings -$9,045.00/mo (-96.74%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 943,
+      "shift_round": 18,
+      "shift_date": "2026-11-30",
+      "topic": "Master-Image Editable PPTX & Carousels (oil-oil/oil-slide) + 100+ Coded-Style Vertical Video Engine (lumtekvn/lumreels) + Design-System Code Video Editor (Mohcen56/ytb-edit-kit) + Self-Hosted k3s/Talos MCP PaaS (hackclub/orchard)",
+      "primary_repos": [
+        "oil-oil/oil-slide",
+        "lumtekvn/lumreels",
+        "Mohcen56/ytb-edit-kit",
+        "hackclub/orchard"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/oilslide-lumreels-ytbeditkit-orchard-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/oilslide-lumreels-ytbeditkit-orchard-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r18-r943-oilslide-lumreels-ytbeditkit-orchard.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 5080.00,
+        "path_a_labor_hours": 41.4,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4140.00,
+        "path_a_total_usd": 9220.00,
+        "path_c_infra_usd": 81.00,
+        "path_c_labor_hours": 2.17,
+        "path_c_labor_usd": 217.00,
+        "path_c_total_usd": 298.00,
+        "net_savings_usd": 8922.00,
+        "pct_savings": "96.77%",
+        "closed_form_summary": "Path A $5,080.00 + 41.4h ($4,140.00) = $9,220.00/mo vs Path C $81.00 + 2.17h ($217.00) = $298.00/mo -> Net savings -$8,922.00/mo (-96.77%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    },
+    {
+      "round": 944,
+      "shift_round": 19,
+      "shift_date": "2026-11-30",
+      "topic": "Enforced 5-Step Public Statistics MCP (es-ine/mcp) + 13 Hospitality & Restaurant AI Skills (heep-ai/restaurant-ai-skills) + 4-Worker Evidence Research & Bounded Autoresearch (AyushRajSinghParihar/weaponized-curiosity) + Privacy-First 3D/2D Desktop Companion with Password Blindfold (qianyiai/KuroCat)",
+      "primary_repos": [
+        "es-ine/mcp",
+        "heep-ai/restaurant-ai-skills",
+        "AyushRajSinghParihar/weaponized-curiosity",
+        "qianyiai/KuroCat"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/esinemcp-restaurantskills-weaponizedcuriosity-kurocat-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/esinemcp-restaurantskills-weaponizedcuriosity-kurocat-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-11-30-r19-r944-esinemcp-restaurantskills-weaponizedcuriosity-kurocat.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "base_hardware_capex": "not_measured",
+        "track_b_stars_today": "not_measured",
+        "path_a_saas_and_gateway_usd": 4920.00,
+        "path_a_labor_hours": 40.3,
+        "path_a_hourly_rate_usd": 100.00,
+        "path_a_labor_usd": 4030.00,
+        "path_a_total_usd": 8950.00,
+        "path_c_infra_usd": 77.00,
+        "path_c_labor_hours": 2.15,
+        "path_c_labor_usd": 215.00,
+        "path_c_total_usd": 292.00,
+        "net_savings_usd": 8658.00,
+        "pct_savings": "96.74%",
+        "closed_form_summary": "Path A $4,920.00 + 40.3h ($4,030.00) = $8,950.00/mo vs Path C $77.00 + 2.15h ($215.00) = $292.00/mo -> Net savings -$8,658.00/mo (-96.74%), base_hardware_capex = not_measured, track_b_stars_today = not_measured"
+      }
+    }
+  ]
+}
