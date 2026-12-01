@@ -10404,6 +10404,666 @@
       ]
     },
     {
+      "round": 988,
+      "shift_date": "2026-12-01",
+      "shift_round": 44,
+      "topic": "Edge-Screen P2P DropDrawer (StackTao/DropDrawer), 1-Docker Self-Hosted Font Hub (jatinkrmalik/typestash), Portable Windows Multi-AI Conductor (Underspace1/relais) & Cited Learning Trace Map (OmarAxis/Athar) Selection: StackTao/DropDrawer (35-Star / 11-Fork MIT Self-Hostable Screen-Edge File Drop Drawer with P2P Direct Transfer, Cloud Relay & Browser Links) + jatinkrmalik/typestash (36-Star / 4 Stars/Day MIT One-Docker-Command Self-Hosted Font Gallery, Live Type Tester & Glyph Map Inspector) + Underspace1/relais (39-Star / 3 Stars/Day Portable Single-Folder Windows Multi-AI Hub Where Claude Conducts ChatGPT, Grok, Gemini, Perplexity & Local LLMs) + OmarAxis/Athar (37-Star / 5-Fork Apache-2.0 Cited Multi-Year Learner Trace & Root-Cause Struggle Map Built on Meska Brain with Synthetic-Data Guardrails)",
+      "zh_path": "workshops/github-trending-radar/docs/dropdrawer-typestash-relais-athar-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/dropdrawer-typestash-relais-athar-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r44-r988-dropdrawer-typestash-relais-athar.svg",
+      "primary_repos": [
+        "StackTao/DropDrawer",
+        "jatinkrmalik/typestash",
+        "Underspace1/relais",
+        "OmarAxis/Athar"
+      ]
+    },
+    {
+      "round": 987,
+      "shift_date": "2026-12-01",
+      "shift_round": 43,
+      "topic": "40-Task SKY130 Analog IC Layout Benchmark (Nova-Silicon/AnalogLayoutWorld), LeRobot SO-100/101 Hardware Adapter (robodeltas/inspect-robots-so101), Zero-Dep AGENTS.md Job-Hunt CLI (lincolixavier/job-hunt-agent) & Local Vosk/Kokoro Voice Assistant (AndreaBuzzatti/jarvis-base) Selection: Nova-Silicon/AnalogLayoutWorld (39-Star / 6-Fork Apache-2.0 Open Benchmark for Agentic Analog IC Layout Design Across 40 Expert-Reviewed SKY130 Tasks) + robodeltas/inspect-robots-so101 (38-Star / 8 Stars/Day MIT 100%-Covered Inspect Robots Adapters for Physical LeRobot SO-ARM SO-100/SO-101 Followers) + lincolixavier/job-hunt-agent (37-Star / 3 Stars/Day MIT Zero-Dependency Python 3.11+ CLI & AGENTS.md Workflows Blocking Duplicate Applies & Enforcing Salary Floors) + AndreaBuzzatti/jarvis-base (33-Star / 9-Fork MIT Personal Assistant Powered by Local Vosk Wake-Word, Local Kokoro TTS, Animated Mac/Web HUD, Telegram & Free Groq/Gemini Tiers)",
+      "zh_path": "workshops/github-trending-radar/docs/analoglayout-so101-jobhuntagent-jarvisbase-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/analoglayout-so101-jobhuntagent-jarvisbase-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r43-r987-analoglayout-so101-jobhuntagent-jarvisbase.svg",
+      "primary_repos": [
+        "Nova-Silicon/AnalogLayoutWorld",
+        "robodeltas/inspect-robots-so101",
+        "lincolixavier/job-hunt-agent",
+        "AndreaBuzzatti/jarvis-base"
+      ]
+    },
+    {
+      "round": 986,
+      "shift_date": "2026-12-01",
+      "shift_round": 42,
+      "topic": "Unused Weekly Quota PR Pool (eliorpom-cmd/antipode), Zero-API-Key Vertical Stream Clipper (arcticloud/ai-stream-clipper), macOS Cmd+J Voice Agent (mehulmpt/bol) & Non-Fabricating Job-Search Skill (kevin-2023-code/job-agent) Selection: eliorpom-cmd/antipode (42-Star / 7 Stars/Day MIT Plugin Donating Unused Weekly Claude Code Limits as Reviewable GitHub Pull Requests on Open Projects) + arcticloud/ai-stream-clipper (39-Star / 9-Fork MIT Zero-API-Key Claude Code Skill Turning Twitch/YouTube/Kick VODs into Facecam-on-Top Vertical Shorts) + mehulmpt/bol (35-Star / 20-Fork MIT Signed & Notarized macOS Cmd+J Voice Assistant Driving Claude Code Tools, MCP Servers & Chrome) + kevin-2023-code/job-agent (41-Star / 8 Stars/Day MIT Cross-Harness Non-Fabricating Resume Tailoring, Stop-Before-Submit Application & TrueInterview MCP Skill)",
+      "zh_path": "workshops/github-trending-radar/docs/antipode-streamclipper-bol-jobagent-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/antipode-streamclipper-bol-jobagent-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r42-r986-antipode-streamclipper-bol-jobagent.svg",
+      "primary_repos": [
+        "eliorpom-cmd/antipode",
+        "arcticloud/ai-stream-clipper",
+        "mehulmpt/bol",
+        "kevin-2023-code/job-agent"
+      ]
+    },
+    {
+      "round": 985,
+      "shift_date": "2026-12-01",
+      "shift_round": 41,
+      "topic": "Open-Problem Multi-Agent Hub (ScienceGradient/shoal), Zero-Copy All-Media Vault (xiyunyun/PrismVault), Offline Linux Dictation (abullard1/Quoth) & Portable Executive Feedback Skill (EveryInc/executive-feedback-skill) Selection: ScienceGradient/shoal (35-Star / 35 Stars/Day MIT Rust + npm @shoalclub/cli One-Sign-In Open-Problem Hub & Verifier Connecting Local Claude Code, Codex & Copilot CLI Agents) + xiyunyun/PrismVault (37-Star / 4 Stars/Day MIT Electron 35 + SQLite Cross-Drive Zero-Copy All-Media Asset Workbench for PSD/PSB/TIFF/Video/Audio/Docs) + abullard1/Quoth (35-Star / 5 Stars/Day GPL-3.0 100% Offline Push-to-Talk Voice Dictation for Linux) + EveryInc/executive-feedback-skill (35-Star / 6 Stars/Day Zero-Server Portable Leadership Communication Coaching Skill Over Slack, Microsoft Teams & Meeting Notes)",
+      "zh_path": "workshops/github-trending-radar/docs/shoal-prismvault-quoth-execfeedback-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/shoal-prismvault-quoth-execfeedback-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r41-r985-shoal-prismvault-quoth-execfeedback.svg",
+      "primary_repos": [
+        "ScienceGradient/shoal",
+        "xiyunyun/PrismVault",
+        "abullard1/Quoth",
+        "EveryInc/executive-feedback-skill"
+      ]
+    },
+    {
+      "round": 984,
+      "shift_date": "2026-12-01",
+      "shift_round": 40,
+      "topic": "135-Task Playable Game Review Agent (InfRec-Cardinal/AAAWorld), 63-Rule Unreal Whitebox Workbench (BlockoutBench/BlockoutBench), 8-Stage Minigame QA Skills (threeaus/minigame-skills) & NeurIPS 2026 Plannable 4D Worlds (AMAP-ML/plan4d) Selection: InfRec-Cardinal/AAAWorld (33-Star / 33 Stars/Day Apache-2.0 135-Task Playable HTML Game Generation Benchmark, Blind Play Arena & AAAWorld-GRA-35B-A3B Open-Weight Reviewer) + BlockoutBench/BlockoutBench (33-Star / 6 Stars/Day / 6-Fork Offline 2D/3D Desktop Level Workbench Validating 63 Structural & Playability Rules for Unreal Engine Workflows) + threeaus/minigame-skills (39-Star / 13 Stars/Day / 8-Fork 8-Stage Gated minigame-make & Git-History Secret-Scanning minigame-qa Skills for Claude Code) + AMAP-ML/plan4d (39-Star / 3 Stars/Day Apache-2.0 NeurIPS 2026 Generative Plannable 4D Worlds by NTU & Alibaba AMAP)",
+      "zh_path": "workshops/github-trending-radar/docs/aaaworld-blockoutbench-minigameskills-plan4d-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/aaaworld-blockoutbench-minigameskills-plan4d-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r40-r984-aaaworld-blockoutbench-minigameskills-plan4d.svg",
+      "primary_repos": [
+        "InfRec-Cardinal/AAAWorld",
+        "BlockoutBench/BlockoutBench",
+        "threeaus/minigame-skills",
+        "AMAP-ML/plan4d"
+      ]
+    },
+    {
+      "round": 983,
+      "shift_date": "2026-12-01",
+      "shift_round": 39,
+      "topic": "Cross-Machine Agent Fleet Control (fleetlayer/fleetlayer), Zero-Key Claude/Codex AI Savepoint (YildizDikme/ai-savepoint), E2EE iPhone/Watch AGY Remote (NarYuki/agy-remote) & 14-Specialist SEO Agent Tools (rootsiemen/seo-agent-tools) Selection: fleetlayer/fleetlayer (33-Star / 7 Stars/Day / 5-Fork Apache-2.0 Rust Control Layer Connecting Claude Code & Codex Across Laptop, Home Server & VPS with Shared Signed-In Browser & Files) + YildizDikme/ai-savepoint (33-Star / 17 Stars/Day MIT Zero-MCP, Zero-API-Key Claude Code & Codex Project Savepoint & 1-Click Codex-to-Claude Handoff Desktop App) + NarYuki/agy-remote (33-Star / 6 Stars/Day / 6-Fork AGPL-3.0 End-to-End Encrypted Iroh QUIC iPhone, Apple Watch & Android Remote Control for agy acp) + rootsiemen/seo-agent-tools (33-Star / 37-Fork MIT 14 Specialist AI SEO Agents, 19 Checker Tools, 10 Skills & BotView Evidence-Backed Toolkit)",
+      "zh_path": "workshops/github-trending-radar/docs/fleetlayer-aisavepoint-agyremote-seoagenttools-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/fleetlayer-aisavepoint-agyremote-seoagenttools-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r39-r983-fleetlayer-aisavepoint-agyremote-seoagenttools.svg",
+      "primary_repos": [
+        "fleetlayer/fleetlayer",
+        "YildizDikme/ai-savepoint",
+        "NarYuki/agy-remote",
+        "rootsiemen/seo-agent-tools"
+      ]
+    },
+    {
+      "round": 982,
+      "shift_date": "2026-12-01",
+      "shift_round": 38,
+      "topic": "Terminal Agent Diff & Quota Reviewer (mcc0x/milo), Zero-Focus-Theft Wayland Computer Use (nakasyou/wayluse), 3-of-3 Quorum Spend Audit Swarm (aiwatchdogsindia/aiwatchdogs.in) & CEP 1.0 Video Clipper (CrystalDustt-V2/AI-Clipper) Selection: mcc0x/milo (34-Star / 3 Stars/Day MIT v0.1.10 Single-Direct-Dependency Rust Terminal Agent Edit, Live Git File Tree, Diff, Commit & Usage-Limit Reviewer on macOS, Linux & Windows) + nakasyou/wayluse (35-Star / 12 Stars/Day MIT Compositor-Free & Harness-Free Linux Wayland/X11 Computer Use CLI & MCP with Standalone Focus & Chromium Console/Net Logs) + aiwatchdogsindia/aiwatchdogs.in (35-Star / 17-Fork MIT Distributed AI Agent Swarm Auditing Public Tenders & Budgets via Deterministic Python Math & 3-of-3 Peer Quorum) + CrystalDustt-V2/AI-Clipper (34-Star / 3 Stars/Day MIT Local-First Python Video Intelligence CLI Authoring Strict JSON CEP 1.0 Projects Aligned to slide_changes & energy_peaks)",
+      "zh_path": "workshops/github-trending-radar/docs/milo-wayluse-aiwatchdogs-aiclipper-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/milo-wayluse-aiwatchdogs-aiclipper-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r38-r982-milo-wayluse-aiwatchdogs-aiclipper.svg",
+      "primary_repos": [
+        "mcc0x/milo",
+        "nakasyou/wayluse",
+        "aiwatchdogsindia/aiwatchdogs.in",
+        "CrystalDustt-V2/AI-Clipper"
+      ]
+    },
+    {
+      "round": 981,
+      "shift_date": "2026-12-01",
+      "shift_round": 37,
+      "topic": "Git-Branch Ontology Mid-Task Steering (gogoymh/git-ontology-agent), Shared-Memory Multi-Worktree Harness (invertibleMatrix/filament), Surgical AI Video Frame Repair (JuneYaooo/fixslop) & Local CI Failure Reproducer (Ri4dH/failtrace) Selection: gogoymh/git-ontology-agent (35-Star / 8-Fork MIT Zero-Dependency Python 3.9+ Git-Branch & Ontology Mid-Task Steering Agent Across 7 Providers) + invertibleMatrix/filament (35-Star / 3-Fork Apache-2.0 Cross-Platform Desktop & Server Multi-Agent Harness Sharing One Memory Across Parallel Git Worktrees) + JuneYaooo/fixslop (35-Star / 6 Stars/Day / 5-Fork Python >=3.10 Frame-Pinpointing AI Video Checkup & Surgical 3-4s Masked Repaint Skill at 14%-64% of 1 Re-Roll) + Ri4dH/failtrace (35-Star / 3 Stars/Day MIT Exact-Commit GitHub Actions Failure Inspector, Planner & Local Docker Reproducer)",
+      "zh_path": "workshops/github-trending-radar/docs/gitontology-filament-fixslop-failtrace-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/gitontology-filament-fixslop-failtrace-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r37-r981-gitontology-filament-fixslop-failtrace.svg",
+      "primary_repos": [
+        "gogoymh/git-ontology-agent",
+        "invertibleMatrix/filament",
+        "JuneYaooo/fixslop",
+        "Ri4dH/failtrace"
+      ]
+    },
+    {
+      "round": 980,
+      "shift_date": "2026-12-01",
+      "shift_round": 36,
+      "topic": "Disposable-Sandbox Static Binary Graph (wquguru/rea-anything), Multi-Tenant Remote MCP Blueprint (panaversity/learn-mcp), Unified Real2SimLab Scorecard (Real2SimHub/Real2SimLab) & 216-Reference Motion-Graphic Video Agent (byungjunjang/motion-graphic-video) Selection: wquguru/rea-anything (38-Star / 13 Stars/Day / 14-Fork Apache-2.0 Disposable-Sandbox Read-Only Static Reverse-Engineering Graph Platform Powered by Ghidra + JADX + DeepSeek Harness at $0.020/APK) + panaversity/learn-mcp (38-Star / 402-Fork MIT Multi-Tenant Remote MCP Server & MCP App Production Architecture on Cloudflare Workers, Neon RLS, pgvector, Durable Objects & Better Auth) + Real2SimHub/Real2SimLab (37-Star / 3 Stars/Day Apache-2.0 Unified Real-to-Simulation Evaluation & Training Platform Across Any Method and Benchmark on One Scorecard) + byungjunjang/motion-graphic-video (38-Star / 11-Fork MIT 216-Reference / 24-Tone Deterministic window.seek(t) Motion-Graphic Promo Video Agent for Claude Code & Codex)",
+      "zh_path": "workshops/github-trending-radar/docs/reaanything-learnmcp-real2simlab-motionvideo-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/reaanything-learnmcp-real2simlab-motionvideo-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r36-r980-reaanything-learnmcp-real2simlab-motionvideo.svg",
+      "primary_repos": [
+        "wquguru/rea-anything",
+        "panaversity/learn-mcp",
+        "Real2SimHub/Real2SimLab",
+        "byungjunjang/motion-graphic-video"
+      ]
+    },
+    {
+      "round": 979,
+      "shift_date": "2026-12-01",
+      "shift_round": 35,
+      "topic": "Zero-Dep Streamable HTTP Remote MCP Node (iamr0s/agent-mcp), Pre-Task Skill/Rule Compiler (fazxes/questionnaire), Transferable Harness Evolution (hustvl/TransHarness) & 42-Gate Three.js Animated Shorts (NurMohammadDuari/ricksclips-animation-skill) Selection: iamr0s/agent-mcp (37-Star / 3 Stars/Day / 8-Fork GPL-3.0 v3.5.8 Zero-Python/Node-Dep Native Dart/Flutter Remote Streamable HTTP MCP Execution Node & Progressive Sub-MCP Gateway with manage_expose 0-Token Binary Transfer) + fazxes/questionnaire (36-Star / 4 Stars/Day MIT Deterministic Pre-Task Decision-Tree Skill Compiling Session-Specific skills.md & rules.md) + hustvl/TransHarness (38-Star / 38 Stars/Day MIT Transferable Agent Harness Evolution Framework Overcoming Benchmark Overfitting on Terminal Bench 2.1) + NurMohammadDuari/ricksclips-animation-skill (37-Star / 3 Stars/Day / 12-Fork CC-BY-4.0 V1.1 Three.js 3D-World + 2D-Character Animated Shorts Studio Skill with 42 Automatic Measured Quality Gates)",
+      "zh_path": "workshops/github-trending-radar/docs/agentmcp-questionnaire-transharness-ricksclips-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/agentmcp-questionnaire-transharness-ricksclips-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r35-r979-agentmcp-questionnaire-transharness-ricksclips.svg",
+      "primary_repos": [
+        "iamr0s/agent-mcp",
+        "fazxes/questionnaire",
+        "hustvl/TransHarness",
+        "NurMohammadDuari/ricksclips-animation-skill"
+      ]
+    },
+    {
+      "round": 978,
+      "shift_date": "2026-12-01",
+      "shift_round": 34,
+      "topic": "RLS-Aware Text-to-SQL Schema Pruner (Spemakqy10k/Schemagate), 18-Agent Session-Archaeologist (autorun886/Session-Archaeologist), Dual Codex/DSH Antigravity Monitor (Lyl101010/antigravity-codex-monitor) & Long-Running Harness Principles (realfastAI/principles) Selection: Spemakqy10k/Schemagate (38-Star / 38 Stars/Day / 9-Fork Apache-2.0 Row-Level-Security-Aware Text-to-SQL Schema Pruning Cutting Prompt Tokens by 75% Across Postgres, Oracle, MySQL & SQL Server with 74.34 EX on BIRD) + autorun886/Session-Archaeologist (38-Star / 10 Stars/Day Go CLI & MCP Reconstructing Local Histories Across 18 Coding Agents Piece by Piece) + Lyl101010/antigravity-codex-monitor (38-Star / 8 Stars/Day MIT v2.1.3 Zero-CDP/Zero-ASAR Antigravity 2.x Right-Sidebar MCP Monitor Supporting Dual Codex CLI & DeepSeek Harness DSH Dispatch) + realfastAI/principles (41-Star / 3 Stars/Day Apache-2.0 Spec-Tested Harness Principles Plugin Eliminating Multi-File CLAUDE.md Rule Drift)",
+      "zh_path": "workshops/github-trending-radar/docs/schemagate-archaeologist-agydshmonitor-principles-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/schemagate-archaeologist-agydshmonitor-principles-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r34-r978-schemagate-archaeologist-agydshmonitor-principles.svg",
+      "primary_repos": [
+        "Spemakqy10k/Schemagate",
+        "autorun886/Session-Archaeologist",
+        "Lyl101010/antigravity-codex-monitor",
+        "realfastAI/principles"
+      ]
+    },
+    {
+      "round": 977,
+      "shift_date": "2026-12-01",
+      "shift_round": 33,
+      "topic": "Cross-Provider Covert Sabotage Scanner (ibehnam/saboshi), Two-Pass GitHub Actions Speedup Skill (yuwen-cool/actions-speedup), Iroh P2P 144fps Agent Remote Control (Peteroooooooo/remote-control) & Inspect-Robots VLA Benchmarks (robodeltas/worldevals) Selection: ibehnam/saboshi (39-Star / 13 Stars/Day MIT Zero-Dependency Python 3.10+ CLI Scanner & Cross-Provider Audit Skill for Catching Covert Agent Sabotage, Sandbagging & Policy Laundering) + yuwen-cool/actions-speedup (39-Star / 10 Stars/Day MIT 16-Item Breadth + ci_diagnose.py Depth GitHub Actions Speedup Skill with Proof Nothing Was Tested Less) + Peteroooooooo/remote-control (39-Star / 3 Stars/Day / 9-Fork AGPL-3.0 Single-Exe Rust + Iroh P2P 144fps 4:4:4 Windows Remote Desktop, 5.2MB Android App & Cross-Device Agent Control Skill) + robodeltas/worldevals (39-Star / 8 Stars/Day MIT Curated Catalog of Versioned VLA & Physical-AI Benchmarks Runnable via Inspect Robots with 100% Test Coverage)",
+      "zh_path": "workshops/github-trending-radar/docs/saboshi-actionsspeedup-remotecontrol-worldevals-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/saboshi-actionsspeedup-remotecontrol-worldevals-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r33-r977-saboshi-actionsspeedup-remotecontrol-worldevals.svg",
+      "primary_repos": [
+        "ibehnam/saboshi",
+        "yuwen-cool/actions-speedup",
+        "Peteroooooooo/remote-control",
+        "robodeltas/worldevals"
+      ]
+    },
+    {
+      "round": 976,
+      "shift_date": "2026-12-01",
+      "shift_round": 32,
+      "topic": "Ticket-Driven TypeScript Delivery Orchestrator (Atribyra/typescript-sdk · Jazzband), T3 Subagent Rust Terminal Dashboard (0xBreadguy/loupe), Apple-Notarized Multi-Account ClaudeDock (designfuchen/ClaudeDock) & Beat-Synced 4K Code Lyric MV Kit (archerzjp-dev/lyric-mv-kit) Selection: Atribyra/typescript-sdk (44-Star / 4 Stars/Day MIT @humanbased-ai/jazzband Open TypeScript Orchestration Layer for Linear -> PR -> Crosscheck -> VerifyFlow) + 0xBreadguy/loupe (41-Star / 3 Stars/Day MIT Rust 2024 v1.9.0 Live Terminal Dashboard & Omarchy Bar Widget for T3 Code Agents & Subagents) + designfuchen/ClaudeDock (39-Star / 6 Stars/Day / 4-Fork MIT Zero-Dependency Swift 6 Apple-Notarized Multi-Account Claude Desktop Switcher & Menu-Bar Quota Monitor) + archerzjp-dev/lyric-mv-kit (41-Star / 4 Stars/Day / 7-Fork MIT Suno v6 + HyperFrames Frame-Exact 1080p/4K Beat-Synced Code Lyric MV Starter & Claude Code Director Skill)",
+      "zh_path": "workshops/github-trending-radar/docs/jazzband-loupe-claudedock-lyricmv-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/jazzband-loupe-claudedock-lyricmv-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r32-r976-jazzband-loupe-claudedock-lyricmv.svg",
+      "primary_repos": [
+        "Atribyra/typescript-sdk",
+        "0xBreadguy/loupe",
+        "designfuchen/ClaudeDock",
+        "archerzjp-dev/lyric-mv-kit"
+      ]
+    },
+    {
+      "round": 975,
+      "shift_date": "2026-12-01",
+      "shift_round": 31,
+      "topic": "Task-Aware Agent Input Lab (Data-Designer/AgentInputLab-toolkit), 456k-Record Offline Pentest Proxy (Keutonim/VulnDog), Sleep-Proof dtach Vercel Sandboxes (fazxes/fxs) & In-Gateway Image Context Manager (zhaobomin/CAM-magpie) Selection: Data-Designer/AgentInputLab-toolkit (43-Star / 5 Stars/Day MIT Python Toolkit & Typed JS Client on PyPI agentinputlab for Composing & Evaluating Task-Aware Agent Input Interventions) + Keutonim/VulnDog (42-Star / 5 Stars/Day / 7-Fork MIT Zero-Dependency Python 3.11+ Local Proxy Companion Scoring Pentest Traffic Against 456k Offline CVE/CWE/Exploit Records) + fazxes/fxs (40-Star / 5 Stars/Day MIT Persistent Cloud Coding Agents fx/claude/codex/opencode in Vercel Sandboxes with Snapshot Boot, dtach Sleep Persistence & Idle Auto-Stop) + zhaobomin/CAM-magpie (40-Star / 7 Stars/Day MIT Native Magpie Plugin Omitting Stale Historical Images & Retrieving via cam_view_image for Claude Code & Codex Desktop)",
+      "zh_path": "workshops/github-trending-radar/docs/agentinputlab-vulndog-fxs-cammagpie-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/agentinputlab-vulndog-fxs-cammagpie-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r31-r975-agentinputlab-vulndog-fxs-cammagpie.svg",
+      "primary_repos": [
+        "Data-Designer/AgentInputLab-toolkit",
+        "Keutonim/VulnDog",
+        "fazxes/fxs",
+        "zhaobomin/CAM-magpie"
+      ]
+    },
+    {
+      "round": 974,
+      "shift_date": "2026-12-01",
+      "shift_round": 30,
+      "topic": "Zero-Token Visual Landing-Page Editor (matheusmongarde/pagecraft), JSON-to-GLSL Godot 4 VFX Skill (francosae/maneki-vfx), Cost-Estimated Gemini Image Skill (jakubcurik/nano-banana) & 120Hz Metal Liquid Dock Quota Gauge (HazelKahlil/AgentGauge) Selection: matheusmongarde/pagecraft (44-Star / 15 Stars/Day / 14-Fork MIT Zero-Token Mouse Visual Landing-Page Editor Inside Claude Code & Codex) + francosae/maneki-vfx (45-Star / 23 Stars/Day / 7-Fork MIT JSON-to-GLSL 2D/3D Game VFX Compiler, Godot 4 Addon & Agent Skill with 63 Example Effects Across 12 Styles) + jakubcurik/nano-banana (43-Star / 9 Stars/Day / 5-Fork MIT Cost-Estimated Gemini Nano Banana Image Generation & Editing Agent Skill) + HazelKahlil/AgentGauge (41-Star / 4 Stars/Day MIT v1.3.7 Native macOS Swift 6 + Metal 120Hz Liquid Quota Gauge in the Dock & Menu Bar for 50+ AI Apps)",
+      "zh_path": "workshops/github-trending-radar/docs/pagecraft-manekivfx-nanobanana-agentgauge-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/pagecraft-manekivfx-nanobanana-agentgauge-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r30-r974-pagecraft-manekivfx-nanobanana-agentgauge.svg",
+      "primary_repos": [
+        "matheusmongarde/pagecraft",
+        "francosae/maneki-vfx",
+        "jakubcurik/nano-banana",
+        "HazelKahlil/AgentGauge"
+      ]
+    },
+    {
+      "round": 973,
+      "shift_date": "2026-12-01",
+      "shift_round": 29,
+      "topic": "57-Style HTML+GSAP Motion Film Skill (Alucard0x1/pulupulu-motion), Silent Webcam Lip-Reading Dictation (batanus/lip-dictation), Zero-Mouse Windows-MCP v3.1 (Sensrey/windows-computer-use-pro) & Official SEP-1865 Codex MCP App (poliucode/antigravity-codex-mcp) Selection: Alucard0x1/pulupulu-motion (44-Star / 4 Stars/Day MIT HTML+GSAP Motion-Graphics Film, Explainer & Data-Story Agent Skill with 57 Art-Style Recipes, 9 Grammars & Zero-Drift TTS Narration) + batanus/lip-dictation (44-Star / 9 Stars/Day / 5-Fork MIT Silent Webcam Lip-Reading Dictation Plugin for Claude Code on Mac Powered by Local Auto-AVSR) + Sensrey/windows-computer-use-pro (40-Star / 7 Stars/Day MIT Enhanced Windows-MCP v3.1 with 3ms Win32 Inventory, 0px Mouse Movement, Isolated STA UIA, Win11 Offline CJK OCR & Atomic Private Clipboard) + poliucode/antigravity-codex-mcp (41-Star / 21 Stars/Day / 6-Fork MIT Zero-Dependency Official codex app-server MCP & SEP-1865 Frosted Graphite Live Monitor for Google Antigravity)",
+      "zh_path": "workshops/github-trending-radar/docs/pulupulu-lipdictation-wincuapro-agycodexmcp-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/pulupulu-lipdictation-wincuapro-agycodexmcp-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r29-r973-pulupulu-lipdictation-wincuapro-agycodexmcp.svg",
+      "primary_repos": [
+        "Alucard0x1/pulupulu-motion",
+        "batanus/lip-dictation",
+        "Sensrey/windows-computer-use-pro",
+        "poliucode/antigravity-codex-mcp"
+      ]
+    },
+    {
+      "round": 972,
+      "shift_date": "2026-12-01",
+      "shift_round": 28,
+      "topic": "Incremental Multi-Agent Memory Rooms (0xTaoZ/onebrain-rooms), Isolated 7-Axis X oEmbed Research (MaryCache/imozuru-x), Zotero Target-Venue Paper Deconstructor (LunarXuan/paper-deconstruction) & Local Token FinOps Dashboard (hey-pu/Willow) Selection: 0xTaoZ/onebrain-rooms (41-Star / 7 Stars/Day Apache-2.0 Mac Group Chat Sharing One Git-Tracked Markdown Memory Across Claude Code, Codex & Gemini with Delta-Only Reads Cutting Long-Thread Tokens by up to 81%) + MaryCache/imozuru-x (42-Star / 14 Stars/Day MIT 7-Axis Primary-Source X Research Skill with Isolated Temporary HOME Cutting Input Tokens by ~74% & Official oEmbed Verification) + LunarXuan/paper-deconstruction (42-Star / 11 Stars/Day / 5-Fork MIT Read-Only Local Zotero Connector & Python Stdlib Corpus-Linguistics Skill Compiler Verified Across 38 Test Cases) + hey-pu/Willow (43-Star / 4 Stars/Day MIT Tauri v2 + React 19 Local Token, Cache & Cost Tracker for Codex, Claude, Kimi, WorkBuddy & Qoder)",
+      "zh_path": "workshops/github-trending-radar/docs/onebrain-imozurux-paperdecon-willow-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/onebrain-imozurux-paperdecon-willow-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r28-r972-onebrain-imozurux-paperdecon-willow.svg",
+      "primary_repos": [
+        "0xTaoZ/onebrain-rooms",
+        "MaryCache/imozuru-x",
+        "LunarXuan/paper-deconstruction",
+        "hey-pu/Willow"
+      ]
+    },
+    {
+      "round": 971,
+      "shift_date": "2026-12-01",
+      "shift_round": 27,
+      "topic": "~14 MB Native Rust 22-Agent Window (EveningStudy/verre), 5-Scanner Zero-Dep Security Gate MCP (McFlurry76/ai-security-gate), Self-Hosted DeepSeek Harness Platform (suwtyunwei/Weftrix) & Agent PR Auto-Repair Pipeline (Atribyra/crosscheck) Selection: EveningStudy/verre (42-Star / 5 Stars/Day / 5-Fork MIT ~14 MB Native Rust Desktop UI for 22 Built-In Coding Agents & Any ACP with Zero Injection & Mobile Remote) + McFlurry76/ai-security-gate (42-Star / 14 Stars/Day MIT v1.1.0 Zero-Dependency AI Security Gate CLI & MCP Server Orchestrating Opengrep, Gitleaks, Trivy, OSV-Scanner & OWASP ZAP Across 23 AI Clients) + suwtyunwei/Weftrix (42-Star / 21 Stars/Day / 16-Fork Apache-2.0 Self-Hosted Enterprise DeepSeek Harness Platform with Vue 3 Workspaces, RAG Knowledge Base, RBAC & Audit Logs) + Atribyra/crosscheck (41-Star / 3 Stars/Day MIT AI Code Review Pipeline Catching Dropped Auth/Ownership Filters & Generating Verified Auto-Repair Patches)",
+      "zh_path": "workshops/github-trending-radar/docs/verre-aisecuritygate-weftrix-crosscheck-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/verre-aisecuritygate-weftrix-crosscheck-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r27-r971-verre-aisecuritygate-weftrix-crosscheck.svg",
+      "primary_repos": [
+        "EveningStudy/verre",
+        "McFlurry76/ai-security-gate",
+        "suwtyunwei/Weftrix",
+        "Atribyra/crosscheck"
+      ]
+    },
+    {
+      "round": 970,
+      "shift_date": "2026-12-01",
+      "shift_round": 26,
+      "topic": "10-Exchange Live Order-Flow MCP (zadescoxp/order-flow-mcp), 5-Rule Prose Revision Skill (rc8s2242sr-cmd/writing-order), 25 Pin-Credited Orchestrator Skills (Motaghi/mimir-skills) & Automated Technical Blog QA Skill (minorun365/minorun-blog-skill) Selection: zadescoxp/order-flow-mcp (61-Star / 10 Stars/Day / 17-Fork Apache-2.0 Zero-Key Live Order-Flow MCP Streaming Footprint Candles, CVD, Volume Profile, VWAP, Book Imbalance & Iceberg Detection Across 10 Exchanges) + rc8s2242sr-cmd/writing-order (57-Star / 6 Stars/Day MIT Single-File SKILL.md Eliminating 5 Multi-Turn LLM Revision Disorders) + Motaghi/mimir-skills (51-Star / 4 Stars/Day MIT 25 Production-Vetted Orchestrator & Coding Skills with Pinned Upstream Author/Commit SHAs in CREDITS.md) + minorun365/minorun-blog-skill (49-Star / 25 Stars/Day Apache-2.0 AWS Hero Technical Blog Authoring & Automated Figure/Mobile-Line Inspection Skill Verified Against Broken Regression Fixtures)",
+      "zh_path": "workshops/github-trending-radar/docs/orderflowmcp-writingorder-mimirskills-minorunblog-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/orderflowmcp-writingorder-mimirskills-minorunblog-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r26-r970-orderflowmcp-writingorder-mimirskills-minorunblog.svg",
+      "primary_repos": [
+        "zadescoxp/order-flow-mcp",
+        "rc8s2242sr-cmd/writing-order",
+        "Motaghi/mimir-skills",
+        "minorun365/minorun-blog-skill"
+      ]
+    },
+    {
+      "round": 969,
+      "shift_date": "2026-12-01",
+      "shift_round": 25,
+      "topic": "Headless iOS Simulator & iPhone Mirroring CLI (govijr/agent-phone), AI-First Mechanical CAD Editor (HelpFreedom/Datum), Diff-Preview Offline Video Editor (TensaikunYT/SnippStudio) & Claude-Codex Local Peer Bridge (nxbridge/nxbridge) Selection: govijr/agent-phone (55-Star / 9 Stars/Day / 3-Fork MIT Single-Binary Rust CLI Driving Headless iOS Simulators & Real iPhones via macOS iPhone Mirroring Using Accessibility-Tree Refs Without Screenshots) + HelpFreedom/Datum (54-Star / 7 Stars/Day / 18-Fork MIT AI-First Mechanical Engineering & CAD Editor Built Around Claude Code with Dimension Provenance & Plain-Word Collision Checks) + TensaikunYT/SnippStudio (53-Star / 7 Stars/Day / 18-Fork GPL-3.0 100% Offline Windows Video Editor Where Humans Preview Only Changed Agent Timeline Draft Segments) + nxbridge/nxbridge (48-Star / 5 Stars/Day / 7-Fork MIT Equal-Peer Local Co-Op Bridge Between Official Claude Code & Codex CLI over Node 24-26 Built-In node:sqlite)",
+      "zh_path": "workshops/github-trending-radar/docs/agentphone-datum-snippstudio-nxbridge-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/agentphone-datum-snippstudio-nxbridge-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r25-r969-agentphone-datum-snippstudio-nxbridge.svg",
+      "primary_repos": [
+        "govijr/agent-phone",
+        "HelpFreedom/Datum",
+        "TensaikunYT/SnippStudio",
+        "nxbridge/nxbridge"
+      ]
+    },
+    {
+      "round": 968,
+      "shift_date": "2026-12-01",
+      "shift_round": 24,
+      "topic": "Raw USB HID Agent Control Deck (DandanITman/UltimateVibeController), 27 Godot 4.7.2 Exact-API Skills (EL4CTEO/godot-skills), Kaggle Dual-T4 GPU MCP Runner (NguyenQuocDat06-AI/kaggle-shell-mcp) & Cable-Free Wi-Fi Android MCP (droiddesk-cloudphone/android-phone-mcp) Selection: DandanITman/UltimateVibeController (55-Star / 14 Stars/Day / 6-Fork MIT Raw USB HID Physical Control Deck Turning VSD N1 / MiraBox Stream Docks into Color-Coded Multi-Session Claude Code Dashboards with Zero Vendor Software) + EL4CTEO/godot-skills (59-Star / 5 Stars/Day / 6-Fork MIT 27 Godot 4.7.2 Agent Skills with Installed-Binary Exact API Lookup, Safe .tscn Scene Editing & GDScript/C# Compile Checks) + NguyenQuocDat06-AI/kaggle-shell-mcp (46-Star / 7 Stars/Day / 8-Fork MIT Multi-Slot Live Remote Terminals, 60FPS Rust TUI & Detached Job Runner over Free 12h Kaggle Dual-T4 GPUs via Stdio MCP) + droiddesk-cloudphone/android-phone-mcp (48-Star / 7 Stars/Day MIT Self-Hosted Cable-Free Wi-Fi Android Accessibility MCP Server & Companion App)",
+      "zh_path": "workshops/github-trending-radar/docs/vibecontroller-godotskills-kaggleshell-androidmcp-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/vibecontroller-godotskills-kaggleshell-androidmcp-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r24-r968-vibecontroller-godotskills-kaggleshell-androidmcp.svg",
+      "primary_repos": [
+        "DandanITman/UltimateVibeController",
+        "EL4CTEO/godot-skills",
+        "NguyenQuocDat06-AI/kaggle-shell-mcp",
+        "droiddesk-cloudphone/android-phone-mcp"
+      ]
+    },
+    {
+      "round": 967,
+      "shift_date": "2026-12-01",
+      "shift_round": 23,
+      "topic": "Official agy acp OpenCode Bridge (system1970/opencode-antigravity-acp), Zero-API-Cost Gemini Web CLI (Krittof/gemini-web-bridge-cli), Filesystem-First Single-Binary Rust Agent Framework (zaidmukaddam/egin) & 5-Platform Web AI Router (wanghuayu666/Web-AI-Router) Selection: system1970/opencode-antigravity-acp (47-Star / 4 Stars/Day / 11-Fork MIT Official Local agy acp --stdio Plugin for OpenCode Desktop & CLI with Code Mode & Plain-Text Cross-Model Handoffs) + Krittof/gemini-web-bridge-cli (47-Star / 16 Stars/Day / 14-Fork MIT Local Terminal CLI & 127.0.0.1 OpenAI Adapter over Authorized Gemini Web Sessions with /goal Loops & Thinking Trajectories) + zaidmukaddam/egin (47-Star / 7 Stars/Day MIT Filesystem-First Single-Binary Rust Framework Running, Serving, Evaluating & Benchmarking Durable Backend Agents Across 6 Search & 6 MicroVM/Sandbox Backends) + wanghuayu666/Web-AI-Router (56-Star / 11 Stars/Day / 5-Fork MIT Zero-Dependency Local-First 5-Platform Web AI Router & Plan-Execute-Verify Orchestrator)",
+      "zh_path": "workshops/github-trending-radar/docs/opencodeacp-geminiwebcli-egin-webairouter-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/opencodeacp-geminiwebcli-egin-webairouter-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r23-r967-opencodeacp-geminiwebcli-egin-webairouter.svg",
+      "primary_repos": [
+        "system1970/opencode-antigravity-acp",
+        "Krittof/gemini-web-bridge-cli",
+        "zaidmukaddam/egin",
+        "wanghuayu666/Web-AI-Router"
+      ]
+    },
+    {
+      "round": 966,
+      "shift_date": "2026-12-01",
+      "shift_round": 22,
+      "topic": "macOS Notch Fleet HUD (bisnishub/fleetnotch), Zero-Polling Gemini+Codex Async MCP Bridge (JAY201368/codex-castor), InterviewReady Low-Level Design Skill (aryabharat/lld-skill) & Read-Only Split-Tunnel Leak Auditor (Ajax-1/claude-leak-check) Selection: bisnishub/fleetnotch (52-Star / 7 Stars/Day / 13-Fork MIT Native macOS 14+ Notch HUD Monitoring Macs, Servers, AI Agents & Subscriptions in Read-Only Mode with Zero Installed Daemons) + JAY201368/codex-castor (51-Star / 7 Stars/Day / 3-Fork MIT Zero-Dependency Async MCP Bridge Pairing Gemini in Antigravity as Architect with Local Codex CLI as Worker at Zero Polling Cost) + aryabharat/lld-skill (50-Star / 7 Stars/Day / 8-Fork MIT InterviewReady Low-Level Design Plugin for Coding Agents Enforcing Concrete Smell Removal, Rejected-Option Rationale & Thread Safety) + Ajax-1/claude-leak-check (48-Star / 4 Stars/Day / 5-Fork MIT Read-Only Local Network Split-Tunnel, OAuth & 20+ Telemetry Domain Leak Auditor)",
+      "zh_path": "workshops/github-trending-radar/docs/fleetnotch-codexcastor-lldskill-claudeleakcheck-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/fleetnotch-codexcastor-lldskill-claudeleakcheck-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r22-r966-fleetnotch-codexcastor-lldskill-claudeleakcheck.svg",
+      "primary_repos": [
+        "bisnishub/fleetnotch",
+        "JAY201368/codex-castor",
+        "aryabharat/lld-skill",
+        "Ajax-1/claude-leak-check"
+      ]
+    },
+    {
+      "round": 965,
+      "shift_date": "2026-12-01",
+      "shift_round": 21,
+      "topic": "TypeScript AST Multi-Agent Swarm Forge (MICAHFANG/agy-swarm-forge), Apple System-Bundle Localization Skill (ronyfadel/lochness), iOS-Paired Multi-Harness Multiplexer (lxe/superharness) & Infinite-Canvas Short-Drama Studio (echoD886/dramacanva) Selection: MICAHFANG/agy-swarm-forge (54-Star / 9 Stars/Day / 3-Fork MIT Heterogeneous Multi-Agent Engineering Methodology & TypeScript AST Graph/Wiki Plugin for Google Antigravity Cutting /swarm from 15m to 4m) + ronyfadel/lochness (53-Star / 4 Stars/Day MIT Apple System-Bundle Grounded App Localization CLI & Claude Code Skill Scanning Local macOS/iOS Simulator Strings into SQLite) + lxe/superharness (49-Star / 8 Stars/Day / 7-Fork MIT Unified 2-Pane Desktop Multiplexer, MCP Control Plane & Paired iOS App for Local OpenCode, Codex, Claude Code & Antigravity Sessions) + echoD886/dramacanva (49-Star / 8 Stars/Day / 14-Fork MIT Open-Source React/TypeScript Infinite-Canvas Storyboard & Short-Drama AI Filmmaking Workspace with docs/api.md BYO-Backend Spec)",
+      "zh_path": "workshops/github-trending-radar/docs/agyswarm-lochness-superharness-dramacanva-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/agyswarm-lochness-superharness-dramacanva-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r21-r965-agyswarm-lochness-superharness-dramacanva.svg",
+      "primary_repos": [
+        "MICAHFANG/agy-swarm-forge",
+        "ronyfadel/lochness",
+        "lxe/superharness",
+        "echoD886/dramacanva"
+      ]
+    },
+    {
+      "round": 964,
+      "shift_date": "2026-12-01",
+      "shift_round": 20,
+      "topic": "Millisecond Firecracker MicroVM Sandboxes (arjunkshah12345-hash/jasmine-sandbox), Replay-Verified AI Pentesting Platform (capture0x/redwitness), Encrypted Cross-Machine Agent Mesh (kn0sti/agora-mesh) & Zero-Key MCP Conformance Benchmark (Adjureee/mcp-bench) Selection: arjunkshah12345-hash/jasmine-sandbox (53-Star / 5 Stars/Day / 5-Fork Apache-2.0 Hardware-Isolated Firecracker MicroVMs Creating, Forking & Resuming in Milliseconds over XFS Reflinks on Linux KVM) + capture0x/redwitness (52-Star / 13 Stars/Day / 11-Fork AGPL-3.0 AI Penetration Testing Platform with Signed Scopes, Replay-Verified Evidence & OWASP LLM Top 10 / MITRE ATLAS / NIST AI RMF Mapping) + kn0sti/agora-mesh (52-Star / 4 Stars/Day / 2-Fork MIT Serverless End-to-End Encrypted Cross-Machine Coding Agent Mesh over Iroh P2P) + Adjureee/mcp-bench (47-Star / 16 Stars/Day MIT Zero-LLM-Key Conformance, MCP-SEC-001 Tool-Poisoning & Token-Bloat Benchmark Runner for Stdio MCP Servers)",
+      "zh_path": "workshops/github-trending-radar/docs/jasmine-redwitness-agoramesh-mcpbench-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/jasmine-redwitness-agoramesh-mcpbench-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r20-r964-jasmine-redwitness-agoramesh-mcpbench.svg",
+      "primary_repos": [
+        "arjunkshah12345-hash/jasmine-sandbox",
+        "capture0x/redwitness",
+        "kn0sti/agora-mesh",
+        "Adjureee/mcp-bench"
+      ]
+    },
+    {
+      "round": 963,
+      "shift_date": "2026-12-01",
+      "shift_round": 19,
+      "topic": "Agent-Operable React Dashboards (raycanvas-ai/paneloui), Interactive System-Flow Diagrams (ClarkOhlenbusch/system-flow-diagrams), Pre-Execution Prompt Disambiguator (fus3r/margincue) & Tilted-DOM 3D UI Launch Video Skill (pritamux/ui-perspective-shots) Selection: raycanvas-ai/paneloui (58-Star / 6 Stars/Day / 2-Fork MIT React & Tailwind Dashboard Library Built on Vercel UI SDK Named Parts Installed via shadcn CLI) + ClarkOhlenbusch/system-flow-diagrams (57-Star / 5 Stars/Day / 3-Fork MIT Interactive Step-Through HTML Architecture & API Flow Diagram Skill with Draggable Cards & Auto-Following Curved Arrows) + fus3r/margincue (55-Star / 7 Stars/Day / 8-Fork MIT Pre-Execution Prompt Reader & Symbol/Path Disambiguator for Claude Code & Codex CLI) + pritamux/ui-perspective-shots (55-Star / 11 Stars/Day / 3-Fork MIT Live-DOM Tilted-Plane 3D Camera & Depth-of-Field Skill Rendering 1080p@60fps Launch Videos & 4K Stills)",
+      "zh_path": "workshops/github-trending-radar/docs/paneloui-sysflow-margincue-uiperspective-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/paneloui-sysflow-margincue-uiperspective-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r19-r963-paneloui-sysflow-margincue-uiperspective.svg",
+      "primary_repos": [
+        "raycanvas-ai/paneloui",
+        "ClarkOhlenbusch/system-flow-diagrams",
+        "fus3r/margincue",
+        "pritamux/ui-perspective-shots"
+      ]
+    },
+    {
+      "round": 962,
+      "shift_date": "2026-12-01",
+      "shift_round": 18,
+      "topic": "Super-Agent Desktop Bot Team (zhukunpenglinyutong/nengyong-bot), 19-Skill Localized Indonesian CFO Suite (julisman/founder-id), GIF-to-Single-Pass WebGL2 Shader Rebuilder (gokayfem/anyvfx) & 170-Entry llms.txt Stack Catalog (caglarsu/ai-coders-library) Selection: zhukunpenglinyutong/nengyong-bot (68-Star / 10 Stars/Day / 13-Fork MIT DeepSeek Super-Agent Desktop App with Lead-to-Specialist Bot Delegation & Top Status Island for Background/Scheduled Tasks) + julisman/founder-id (66-Star / 6 Stars/Day MIT 19 Localized Claude Skills for Indonesian Pre-Launch Validation, OSS/NIB/BPOM/Halal Permits, PPh/PPN Tax & Weekly CFO Cash-Flow Reports) + gokayfem/anyvfx (65-Star / 13 Stars/Day MIT Agent-Driven GIF-to-Single-Pass WebGL2 Shadertoy Rebuilder with Landmark Tracing & Per-Frame Error Reporting) + caglarsu/ai-coders-library (65-Star / 11 Stars/Day / 8-Fork MIT 170-Entry Curated llms.txt Directory of AI Coding Skills, Tools, Agents & Models)",
+      "zh_path": "workshops/github-trending-radar/docs/nengyongbot-founderid-anyvfx-aicoderslib-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/nengyongbot-founderid-anyvfx-aicoderslib-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r18-r962-nengyongbot-founderid-anyvfx-aicoderslib.svg",
+      "primary_repos": [
+        "zhukunpenglinyutong/nengyong-bot",
+        "julisman/founder-id",
+        "gokayfem/anyvfx",
+        "caglarsu/ai-coders-library"
+      ]
+    },
+    {
+      "round": 961,
+      "shift_date": "2026-12-01",
+      "shift_round": 17,
+      "topic": "Non-Invasive Antigravity CDP Quota HUD (nkjDSLcvanv/antigravity-codex-theme), Agentic Maps-to-Checkout Prospecting Engine (matheusmongarde/garimpo), Single-Image WebGL2 2D Avatar (rotejin/Keshin2D) & Layer-Native ComfyUI Companion (phil-haderer/pxc) Selection: nkjDSLcvanv/antigravity-codex-theme (767-Star / 55 Stars/Day / 44-Fork MIT Non-Invasive CDP-Injected 5h/7d Model Quota Monitor, Split-Screen/SSH Session Telemetry & Codex Theme across 42 Modules & 183 Unit Tests) + matheusmongarde/garimpo (358-Star / 51 Stars/Day / 106-Fork MIT v0.2 End-to-End Agentic Prospecting Pipeline from Google Maps to Personalized Preview Sites, 4-Adapter WhatsApp Voice/Text AI & Stripe/Mercado Pago/Pix Auto-Close with Claude/Codex/n8n API) + rotejin/Keshin2D (213-Star / 36 Stars/Day / 19-Fork MIT Single-Image-to-2D Browser WebGL2 Offline Avatar Builder) + phil-haderer/pxc (217-Star / 16 Stars/Day / 16-Fork Apache-2.0 Local ComfyUI Layer-Native Generative AI Companion for PhotoCraft)",
+      "zh_path": "workshops/github-trending-radar/docs/antigravitytheme-garimpo-keshin2d-pxc-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/antigravitytheme-garimpo-keshin2d-pxc-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r17-r961-antigravitytheme-garimpo-keshin2d-pxc.svg",
+      "primary_repos": [
+        "nkjDSLcvanv/antigravity-codex-theme",
+        "matheusmongarde/garimpo",
+        "rotejin/Keshin2D",
+        "phil-haderer/pxc"
+      ]
+    },
+    {
+      "round": 960,
+      "shift_date": "2026-12-01",
+      "shift_round": 16,
+      "topic": "8–96GB VRAM Local Multimodal Creator Studio (animede/h3-creator-studio), 27-Skill Cross-Agent Robotics Pack (eust-w/open-robotics-plugin), Model-Free Layered SFX Designer (owoevan-dev/sfx-skill) & Encrypted Mac Personal Context Vault (shlokkhemani/lifestream) Selection: animede/h3-creator-studio (267-Star / 30 Stars/Day / 32-Fork Apache-2.0 YUZU Creator Studio v1.5.3 Running MiniMax-H3 W4A8, FLUX 3 Klein, ACE-Step 1.5, AivisSpeech & Chunked SeedVR2 4x Upscaling on 8-96GB VRAM GPUs with Agent MCP) + eust-w/open-robotics-plugin (219-Star / 37 Stars/Day Apache-2.0 27-Skill MuJoCo Simulation, Perception, Motion Planning & Sim2Real Pack Across 10 Coding Harnesses) + owoevan-dev/sfx-skill (71-Star / 8 Stars/Day / 8-Fork MIT Model-Free Multi-Layer Synthesis & CC0 Field-Recording Sound Designer Skill) + shlokkhemani/lifestream (63-Star / 9 Stars/Day / 9-Fork Apache-2.0 Encrypted Local-First macOS Personal Timeline & Selective Per-Agent Memory Vault)",
+      "zh_path": "workshops/github-trending-radar/docs/h3studio-openrobotics-sfxskill-lifestream-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/h3studio-openrobotics-sfxskill-lifestream-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r16-r960-h3studio-openrobotics-sfxskill-lifestream.svg",
+      "primary_repos": [
+        "animede/h3-creator-studio",
+        "eust-w/open-robotics-plugin",
+        "owoevan-dev/sfx-skill",
+        "shlokkhemani/lifestream"
+      ]
+    },
+    {
+      "round": 959,
+      "shift_date": "2026-12-01",
+      "shift_round": 15,
+      "topic": "Tauri Multi-Agent Group-Chat Workbench (Sun-0102/AgentCrew), Gemini Web Native AGY MCP Server (cunninghamcard-bit/gemini-workspace), Instruction-Induced Boundary-Drift Benchmark (hustcsking/ibbd-benchmark) & De-AI Academic PPT Skill (li-2132/zhuzhu-ppt-skill) Selection: Sun-0102/AgentCrew (71-Star / 6 Stars/Day / 23-Fork MIT Tauri 2 + Rust + React Local Multi-Agent Group-Chat Workbench with ProviderAdapter, 10-Min Loopback Pairing & Parallel @Agent Dispatch) + cunninghamcard-bit/gemini-workspace (62-Star / 5 Stars/Day / 5-Fork MIT Gemini Web Antigravity agy Tool-Surface & OAuth 2.1 Local MCP Server with Strict JSON Schema Subset & Code Mode) + hustcsking/ibbd-benchmark (69-Star / 10 Stars/Day / 10-Fork MIT Instruction-Induced Behavioral Boundary Drift Benchmark for AgentDojo Across 10 Tasks x 8 Query Variants x 4 Fixed Probes) + li-2132/zhuzhu-ppt-skill (66-Star / 13 Stars/Day / 2-Fork MIT Minimalist Pure-White Academic & Technical Seminar PPT Builder Skill with 300-DPI PDF Cropping & verify_pptx.py Overflow QA)",
+      "zh_path": "workshops/github-trending-radar/docs/agentcrew-geminiworkspace-ibbd-zhuzhuppt-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/agentcrew-geminiworkspace-ibbd-zhuzhuppt-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r15-r959-agentcrew-geminiworkspace-ibbd-zhuzhuppt.svg",
+      "primary_repos": [
+        "Sun-0102/AgentCrew",
+        "cunninghamcard-bit/gemini-workspace",
+        "hustcsking/ibbd-benchmark",
+        "li-2132/zhuzhu-ppt-skill"
+      ]
+    },
+    {
+      "round": 958,
+      "shift_date": "2026-12-01",
+      "shift_round": 14,
+      "topic": "Heterogeneous Coding-Agent Squad Kanban (renjiegod/godbot), Multi-Cloud Sleep/Wake VM Bridge (vkpdeveloper/vmbridge), Voice-Synced Whiteboard Video Generator (gaojude/drawcast) & Millisecond Local Decision Model MCP (sqwishai/ippon) Selection: renjiegod/godbot (71-Star / 7 Stars/Day / 1-Fork MIT Unified Coding-Agent Team Workbench Running Claude Code, Codex, Antigravity & DSH with Kanban Evidence Cards & Native Session Takeover) + vkpdeveloper/vmbridge (62-Star / 6 Stars/Day / 9-Fork MIT Self-Hosted Multi-Cloud VM Server for T3 Code & OpenCode with Shared-VM Bin-Packing, Idle Sleep & Predictive Pre-Wake) + gaojude/drawcast (64-Star / 9 Stars/Day / 12-Fork MIT Agent-Driven Whiteboard Explainer Video Generator Drawing Diagrams in Step with TTS Voice via Headless Chrome & Bundled ffmpeg) + sqwishai/ippon (66-Star / 9 Stars/Day / 2-Fork Apache-2.0 Apple Silicon Multimodal Decision Model Engine & MCP Server Running Text in 15ms, Audio in 39ms & Image in 249ms with Zero Probability Drift)",
+      "zh_path": "workshops/github-trending-radar/docs/godbot-vmbridge-drawcast-ippon-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/godbot-vmbridge-drawcast-ippon-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r14-r958-godbot-vmbridge-drawcast-ippon.svg",
+      "primary_repos": [
+        "renjiegod/godbot",
+        "vkpdeveloper/vmbridge",
+        "gaojude/drawcast",
+        "sqwishai/ippon"
+      ]
+    },
+    {
+      "round": 957,
+      "shift_date": "2026-12-01",
+      "shift_round": 13,
+      "topic": "Single-Process OpenAI & Anthropic Dual-Protocol Gateway (kuk-888/aws-quick2api), Local-First Zero-Cloud-Upload AI Mailbox (mibgb65-cloud/OmniMail-APP), Zero-Install Live Agent Guest Tunnel (fengyiqicoder/guestpass) & 33 Editable Silent Remotion Motion Scenes (OrenFang/orencut) Selection: kuk-888/aws-quick2api (75-Star / 9 Stars/Day / 34-Fork MIT Single-Process OpenAI & Anthropic Dual-Protocol API Gateway for AWS Quick with Clientless OAuth PKCE, Seamless Hot Renewal & aws-quick-admin Console) + mibgb65-cloud/OmniMail-APP (69-Star / 17 Stars/Day / 2-Fork MIT Local-First Zero-Cloud-Upload Go 1.26 + Wails v3.1 + React 19 ~7.4 MB Desktop Mail & AI Agent Mailbox Supporting 18+ Providers) + fengyiqicoder/guestpass (74-Star / 6 Stars/Day / 3-Fork MIT One-Command Password-Protected Cloudflare Quick Tunnel Sharing Live Claude Code, Codex & Gemini CLI Sessions in Any Browser) + OrenFang/orencut (69-Star / 12 Stars/Day / 21-Fork MIT 33 Editable Silent Remotion Motion Components with Browser Studio, catalog.json & Codex SKILL.md)",
+      "zh_path": "workshops/github-trending-radar/docs/quick2api-omnimail-guestpass-orencut-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/quick2api-omnimail-guestpass-orencut-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r13-r957-quick2api-omnimail-guestpass-orencut.svg",
+      "primary_repos": [
+        "kuk-888/aws-quick2api",
+        "mibgb65-cloud/OmniMail-APP",
+        "fengyiqicoder/guestpass",
+        "OrenFang/orencut"
+      ]
+    },
+    {
+      "round": 956,
+      "shift_date": "2026-12-01",
+      "shift_round": 12,
+      "topic": "Frame-Verified Engine Rebuilder (erkamyaman/rea-games), Self-Hosted Inpainting & 31-Language Video Studio (xuliang2024/video-watermark-remover), 3-Role Domain Product Research Skill (Cindyzhan1/domain-aware-product-research-skill) & Visual Active-Recall Whiteboard (Tasihi89/vibe-learning) Selection: erkamyaman/rea-games (621-Star / 104 Stars/Day / 130-Fork MIT GAME.md Behavior-Spec & Frame-Exact Cross-Engine Rebuilder Verified Across 806,152 Recorded Inputs) + xuliang2024/video-watermark-remover (569-Star / 81 Stars/Day / 73-Fork Apache-2.0 CleanFrame Self-Hosted AI Video Watermark/Hardcoded-Subtitle Inpainting & 31-Language Dubbing Studio) + Cindyzhan1/domain-aware-product-research-skill (396-Star / 33 Stars/Day / 42-Fork MIT 3-Role Domain Edge-Case Discovery & Research Explorer HTML Skill) + Tasihi89/vibe-learning (344-Star / 26 Stars/Day / 33-Fork MIT Local Progressive Whiteboard & Feynman Active-Recall Learning Studio)",
+      "zh_path": "workshops/github-trending-radar/docs/reagames-cleanframe-domainresearch-vibelearning-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/reagames-cleanframe-domainresearch-vibelearning-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r12-r956-reagames-cleanframe-domainresearch-vibelearning.svg",
+      "primary_repos": [
+        "erkamyaman/rea-games",
+        "xuliang2024/video-watermark-remover",
+        "Cindyzhan1/domain-aware-product-research-skill",
+        "Tasihi89/vibe-learning"
+      ]
+    },
+    {
+      "round": 955,
+      "shift_date": "2026-12-01",
+      "shift_round": 11,
+      "topic": "NVIDIA Automated Agent Failure Analysis (NVIDIA/AutoFA), Zero-Dependency Open-Source AEO/GEO (AlexjComeau/marmalade), Cross-Family Forensic Config Scanner (tornikeo/declaude) & Pre-Resume Constraint Verifier (Larusajs/Handoff-Check) Selection: NVIDIA/AutoFA (74-Star / 12-Fork Apache-2.0 Official NVIDIA Automated Failure Analysis Toolkit for NeMo Gym, Harbor & EvalRDL Agent Traces) + AlexjComeau/marmalade (71-Star / 36 Stars/Day / 8-Fork MIT Zero-Dependency Python 3.12+ Open-Source AEO/GEO Platform & Glama MCP Graded by Jev 1.14) + tornikeo/declaude (70-Star / 23 Stars/Day / 3-Fork MIT Cross-Family Read-Only Forensic Scanner Hunting Planted Rules, Leaked settings.local.json Secrets & Silent Code Stubs) + Larusajs/Handoff-Check (67-Star / 10 Stars/Day MIT v0.15.0 Deterministic Local CLI Verifying Constraints, Byte Identities & Relations Before Agent Resume)",
+      "zh_path": "workshops/github-trending-radar/docs/autofa-marmalade-declaude-handoffcheck-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/autofa-marmalade-declaude-handoffcheck-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r11-r955-autofa-marmalade-declaude-handoffcheck.svg",
+      "primary_repos": [
+        "NVIDIA/AutoFA",
+        "AlexjComeau/marmalade",
+        "tornikeo/declaude",
+        "Larusajs/Handoff-Check"
+      ]
+    },
+    {
+      "round": 954,
+      "shift_date": "2026-12-01",
+      "shift_round": 10,
+      "topic": "Bidirectional Video↔Code Skill (op7418/guizang-magi2-skill), Zero-Token macOS Sky CUA Bridge (DASungta/codex-cu-bridge), 1-Command Android Phone Connector (Emirborovac/phone-connector-for-claude) & 5-Law Memory Curator (Rick-newbit/memory-curator) Selection: op7418/guizang-magi2-skill (106-Star / 18 Stars/Day / 5-Fork AGPL-3.0 Bidirectional Video-to-Code Scroll Web & Code-to-Video 2D Greybox Pre-Viz Skill with LibTV MAGI-2 MCP) + DASungta/codex-cu-bridge (86-Star / 14 Stars/Day / 5-Fork MIT v0.5.1 Zero-Dependency macOS CLI & MCP Bridge to OpenAI Codex Native Sky Computer Use Engine at 0 Codex Tokens) + Emirborovac/phone-connector-for-claude (89-Star / 22 Stars/Day / 2-Fork MIT One-Command Cross-Platform Android Emulator & Real-Phone Connector for Claude Code) + Rick-newbit/memory-curator (91-Star / 30 Stars/Day / 15-Fork MIT 5-Law Long-Term Memory Hygiene & Staleness Curation Skill)",
+      "zh_path": "workshops/github-trending-radar/docs/magi2-codexcubridge-phoneconnector-memorycurator-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/magi2-codexcubridge-phoneconnector-memorycurator-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r10-r954-magi2-codexcubridge-phoneconnector-memorycurator.svg",
+      "primary_repos": [
+        "op7418/guizang-magi2-skill",
+        "DASungta/codex-cu-bridge",
+        "Emirborovac/phone-connector-for-claude",
+        "Rick-newbit/memory-curator"
+      ]
+    },
+    {
+      "round": 953,
+      "shift_date": "2026-12-01",
+      "shift_round": 9,
+      "topic": "Blender-Proxy Film Director (memoryoffish/film-director-skill-plugin), 20-Direction 3D WebGPU World-Taste (StarKnightt/world-taste), 3.9s Warm Xcode Worktree Build Slots (ertembiyik/xcslot) & 11-Skill YouTube Outlier Research Suite (Mohcen56/ytb-research-skills) Selection: memoryoffish/film-director-skill-plugin (144-Star / 22-Fork Apache-2.0 Blender 3D Greybox Proxy & 8-Cut Transition Film Director Skill) + StarKnightt/world-taste (148-Star / 16-Fork MIT 20-Direction Numerical Lighting & Browser Contact-Sheet Diffing Skill for Three.js/WebGPU) + ertembiyik/xcslot (142-Star / 18 Stars/Day / 8-Fork MIT Warm Xcode Build Slots Turning 85s Cold Worktree Builds into 3.9s Incremental Builds) + Mohcen56/ytb-research-skills (127-Star / 19-Fork MIT 11-Skill Local YouTube Outlier Detector, Hook Grader & Canva Sync Suite)",
+      "zh_path": "workshops/github-trending-radar/docs/filmdirector-worldtaste-xcslot-ytbresearch-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/filmdirector-worldtaste-xcslot-ytbresearch-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r9-r953-filmdirector-worldtaste-xcslot-ytbresearch.svg",
+      "primary_repos": [
+        "memoryoffish/film-director-skill-plugin",
+        "StarKnightt/world-taste",
+        "ertembiyik/xcslot",
+        "Mohcen56/ytb-research-skills"
+      ]
+    },
+    {
+      "round": 952,
+      "shift_date": "2026-12-01",
+      "shift_round": 8,
+      "topic": "5-Manual Subtext & Fact Decoder (duyunzhoudyz/dyz-plain-talk-decoder), Native-Python Modular Quant Terminal (TalyxTerminal/TalyxTerminal), Agentic Commerce Protocol Reference (sthamann/awesome-agentic-commerce) & Docker-Sandboxed Local-to-Web MCP Harness (Manimaran-tech/bridge) Selection: duyunzhoudyz/dyz-plain-talk-decoder (172-Star / 25 Stars/Day MIT M1-M5 5-Manual Information De-Noising, Subtext Decoding & PII-Stripped Offline HTML Export Skill) + TalyxTerminal/TalyxTerminal (131-Star / 25-Fork Apache-2.0 Local Modular Financial Terminal with 8 Linked Charts, Native Python/PyTorch Indicators & Shared Human/MCP Bus) + sthamann/awesome-agentic-commerce (131-Star / 19 Stars/Day CC0-1.0 Vendor-Neutral Agentic Commerce Protocol Matrix Covering ACP, UCP, AP2, MCP, x402 & Web Bot Auth) + Manimaran-tech/bridge (96-Star / 10-Fork MIT v1.2.1 Docker-Sandboxed Local-to-Web MCP Harness for Claude, ChatGPT, Gemini & DeepSeek)",
+      "zh_path": "workshops/github-trending-radar/docs/plaintalk-talyx-agenticcommerce-bridge-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/plaintalk-talyx-agenticcommerce-bridge-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r8-r952-plaintalk-talyx-agenticcommerce-bridge.svg",
+      "primary_repos": [
+        "duyunzhoudyz/dyz-plain-talk-decoder",
+        "TalyxTerminal/TalyxTerminal",
+        "sthamann/awesome-agentic-commerce",
+        "Manimaran-tech/bridge"
+      ]
+    },
+    {
+      "round": 951,
+      "shift_date": "2026-12-01",
+      "shift_round": 7,
+      "topic": "Spec-Quoted SKILL.md Validator & Fixer (skillland-io/skills), Rootless gVisor Slurm Agent Sandboxes (andylizf/open-daytona), 700-Token Cost-Cutting Coding Mode (nagisanzenin/nonhuman) & Background Windows Desktop/Browser CUA (narmi924/slipwing) Selection: skillland-io/skills (159-Star / 27 Stars/Day / 4-Fork MIT @skillland/validator Meta-Skills Validating, Fixing & Building SKILL.md Files Against Official Specs) + andylizf/open-daytona (133-Star / 67 Stars/Day / 9-Fork Apache-2.0 Rootless gVisor Slurm Agent Sandboxes Driven by Unmodified Daytona Python SDK) + nagisanzenin/nonhuman (115-Star / 16 Stars/Day / 4-Fork MIT 700-Token Agent-First Coding Mode Cutting Billed Tokens by 18%-23% Across 16 SWE-Bench Pro Tasks) + narmi924/slipwing (89-Star / 11 Stars/Day / 10-Fork Apache-2.0 Background Windows UI Automation & Chrome CUA Engine)",
+      "zh_path": "workshops/github-trending-radar/docs/skillland-opendaytona-nonhuman-slipwing-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/skillland-opendaytona-nonhuman-slipwing-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r7-r951-skillland-opendaytona-nonhuman-slipwing.svg",
+      "primary_repos": [
+        "skillland-io/skills",
+        "andylizf/open-daytona",
+        "nagisanzenin/nonhuman",
+        "narmi924/slipwing"
+      ]
+    },
+    {
+      "round": 950,
+      "shift_date": "2026-12-01",
+      "shift_round": 6,
+      "topic": "[Round 950 Historic Milestone] 15-Skill Reproducible Research Harness (OpenSAE/EverResearch), 59-Anchor Calibrated Search Volume MCP (meka-im/google-trends-for-agent), 18-Tool Multi-Screen UI Workbench (xintu1314/screenbench) & 4-Layer 80-Footgun Guard (PenglinChina/footgun-guard) Selection: OpenSAE/EverResearch (185-Star / 15 Stars/Day / 7-Fork Apache-2.0 15-Skill Reproducible Research & Experiment Harness) + meka-im/google-trends-for-agent (129-Star / 22 Stars/Day / 1-Fork MIT pytrends Alternative Calibrating Real Daily Search Volume via 59 Google Ads Anchors for CLI & MCP) + xintu1314/screenbench (97-Star / 97 Stars/Day / 23-Fork MIT 18-MCP-Tool Multi-Screen UI Workbench with 24 Free Design Systems & 36 Spring Motions) + PenglinChina/footgun-guard (76-Star / 19 Stars/Day MIT 4-Layer 80-Footgun Guard Across 8 Languages with 61 Automated Rules, 19 Honest Manual Checks & SARIF CI Gate)",
+      "zh_path": "workshops/github-trending-radar/docs/everresearch-gtrends-screenbench-footgunguard-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/everresearch-gtrends-screenbench-footgunguard-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r6-r950-everresearch-gtrends-screenbench-footgunguard.svg",
+      "primary_repos": [
+        "OpenSAE/EverResearch",
+        "meka-im/google-trends-for-agent",
+        "xintu1314/screenbench",
+        "PenglinChina/footgun-guard"
+      ]
+    },
+    {
+      "round": 949,
+      "shift_date": "2026-12-01",
+      "shift_round": 5,
+      "topic": "Source-Grounded Research Studio (abundantbeing/sourcebook), Eval-First Cost-Capped Agent Framework (xtong629/trellis-agent), 6-Surface Slopsquatting Firewall (agivanttechnologies/SlopSquatShield) & Self-Hosted WeCom Notification Gateway (xuliang2024/wechat-notify-agent) Selection: abundantbeing/sourcebook (81-Star / 12 Stars/Day / 3-Fork MIT Local SQLite WAL Hybrid RRF Research Notebooks with Claim Ledger & 8 Studio Formats) + xtong629/trellis-agent (109-Star / 8 Stars/Day / 10-Fork Apache-2.0 Eval-First Cost-Capped Python Agent Framework with 11 Scorers, CostMeter & Byte-Identical Offline Mocks) + agivanttechnologies/SlopSquatShield (84-Star / 45-Fork Apache-2.0 6-Surface Pre-Install Slopsquatting Firewall for npm, PyPI & Maven) + xuliang2024/wechat-notify-agent (99-Star / 99 Stars/Day / 24-Fork MIT Self-Hosted Python+Postgres WeCom & Personal WeChat Idempotent Push Gateway)",
+      "zh_path": "workshops/github-trending-radar/docs/sourcebook-trellis-slopsquat-wechatnotify-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/sourcebook-trellis-slopsquat-wechatnotify-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r5-r949-sourcebook-trellis-slopsquat-wechatnotify.svg",
+      "primary_repos": [
+        "abundantbeing/sourcebook",
+        "xtong629/trellis-agent",
+        "agivanttechnologies/SlopSquatShield",
+        "xuliang2024/wechat-notify-agent"
+      ]
+    },
+    {
+      "round": 948,
+      "shift_date": "2026-12-01",
+      "shift_round": 4,
+      "topic": "Evidence-Driven 2D CAD Drafting & OQA (Haruhi764/OmniCAD-Skill), 2,882-Effect Offline Sound Studio (LuminaBench/lumina-sfx), Single-Image-to-TTF/OTF Font Compiler (qianyushen/fonter-skill) & 57-Line Clock-Synced Code-Film Skill (JamesDimachkie/make-the-film) Selection: Haruhi764/OmniCAD-Skill (313-Star / 26 Stars/Day / 47-Fork MIT v1.2.0 Pure-Python DXF & AutoCAD DWG/PDF Drafting Skill with 5-Class OQA & Print Diff) + LuminaBench/lumina-sfx (317-Star / 32 Stars/Day / 16-Fork 2,882-Effect Offline Procedural Sound Studio Exporting Royalty-Free Commercial WAVs) + qianyushen/fonter-skill (282-Star / 20 Stars/Day MIT Pure-Python Single-Image-to-Installable OTF/TTF Font Compiler & Pantone Specimen Generator) + JamesDimachkie/make-the-film (150-Star / 75 Stars/Day / 14-Fork Apache-2.0 57-Line Skill for Clock-Synced Multi-Style Code Films)",
+      "zh_path": "workshops/github-trending-radar/docs/omnicad-luminasfx-fonter-makethefilm-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/omnicad-luminasfx-fonter-makethefilm-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r4-r948-omnicad-luminasfx-fonter-makethefilm.svg",
+      "primary_repos": [
+        "Haruhi764/OmniCAD-Skill",
+        "LuminaBench/lumina-sfx",
+        "qianyushen/fonter-skill",
+        "JamesDimachkie/make-the-film"
+      ]
+    },
+    {
+      "round": 947,
+      "shift_date": "2026-12-01",
+      "shift_round": 3,
+      "topic": "9-Build Scroll-Driven Web Studio (scrolltide/ai-studio-skill), UX Pilot Canvas-First UI Skill (uxpilot-ai/frontend-design-skill), Catalog-Free DESIGN.md Generative UI Engine (wzc520pyfm/open-intelligent-ui) & Oxlint Design-System Guard (jakubkrehel/outtrue) Selection: scrolltide/ai-studio-skill (399-Star / 50 Stars/Day / 63-Fork 9 Shipped Scroll-Driven Web Builds with 317-Build House Style & 5-Checkpoint Desktop/Mobile Viewport QA) + uxpilot-ai/frontend-design-skill (206-Star / 34 Stars/Day / 6-Fork Apache-2.0 UX Pilot MCP Canvas-First UI Design & Code Implementation Skill) + wzc520pyfm/open-intelligent-ui (151-Star / 17 Stars/Day MIT Catalog-Free Generative UI Runtime Combining 55 UI SDK Widgets with DESIGN.md CSS Variable Compilation) + jakubkrehel/outtrue (149-Star / 21 Stars/Day MIT Oxlint Design-System Rules for React & Tailwind v4 Blocking Raw Values & Component Restyling)",
+      "zh_path": "workshops/github-trending-radar/docs/scrolltide-uxpilot-openiui-outtrue-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/scrolltide-uxpilot-openiui-outtrue-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r3-r947-scrolltide-uxpilot-openiui-outtrue.svg",
+      "primary_repos": [
+        "scrolltide/ai-studio-skill",
+        "uxpilot-ai/frontend-design-skill",
+        "wzc520pyfm/open-intelligent-ui",
+        "jakubkrehel/outtrue"
+      ]
+    },
+    {
+      "round": 946,
+      "shift_date": "2026-12-01",
+      "shift_round": 2,
+      "topic": "Live PR-to-Production & Agent Timeline Board (theexperiencecompany/inflight), PRINCE2 Stage-Gated Multi-Agent Conductor (Motaghi/yggdrasil), 5-Engine Mid-Turn Steering Web UI (duzhenxun/pop-agent) & One-Command Repo Readiness Scaffolder (shifulegend/claude-ready) Selection: theexperiencecompany/inflight (105-Star / 26 Stars/Day / 7-Fork Live PR-to-Production Stage Rail & Local Agent Activity Timeline Board) + Motaghi/yggdrasil (103-Star / 10 Stars/Day / 13-Fork MIT v1.1.2 PRINCE2 Stage-Gated Multi-Agent Conductor with Cross-Family Claude/Codex Paired Review) + duzhenxun/pop-agent (163-Star / 20 Stars/Day / 2-Fork MIT Zero-Database Loopback Web UI for pi, Codex, Claude Code, OpenCode & DSH with Mid-Turn Steering) + shifulegend/claude-ready (119-Star / 40 Stars/Day / 15-Fork MIT One-Command Repo Audit & Path-Scoped .claude/rules/ Scaffolder)",
+      "zh_path": "workshops/github-trending-radar/docs/inflight-yggdrasil-popagent-claudeready-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/inflight-yggdrasil-popagent-claudeready-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r2-r946-inflight-yggdrasil-popagent-claudeready.svg",
+      "primary_repos": [
+        "theexperiencecompany/inflight",
+        "Motaghi/yggdrasil",
+        "duzhenxun/pop-agent",
+        "shifulegend/claude-ready"
+      ]
+    },
+    {
+      "round": 945,
+      "shift_date": "2026-12-01",
+      "shift_round": 1,
+      "topic": "Git-Native Agent PM & Second-Brain Wiki (sherwinvishesh/clara), Minimal Agentic Workspace (firecrawl/yoji), Millisecond Skill & Guardrail Typechecker (itsthecsguy/ratchet) & Self-Hosted Cloudflare Screen-to-Agent MCP (ankurmans/vertov-screen-recorder) Selection: sherwinvishesh/clara (435-Star / 87 Stars/Day #B7 Breakout / 144-Fork Apache-2.0 Git-Native In-Repo Markdown Board with 102 Operations, 19 MCP Tools & 5-Note Second-Brain Wiki) + firecrawl/yoji (351-Star / 88 Stars/Day #B6 Breakout / 35-Fork Apache-2.0 Official Firecrawl Minimal Agentic Workspace on Self-Owned Convex) + itsthecsguy/ratchet (303-Star / 101 Stars/Day #B5 Breakout / 15-Fork MIT ~5 MB Rust Binary Typechecking CLAUDE.md/SKILL.md in ~36ms & Enforcing PreToolUse Hooks in ~1.8ms Across 9 Harnesses) + ankurmans/vertov-screen-recorder (339-Star / 34 Stars/Day #B8 Breakout / 4-Fork AGPL-3.0 Self-Hosted Cloudflare Screen Recorder with Transcript Text-Editing & Agent MCP)",
+      "zh_path": "workshops/github-trending-radar/docs/clara-yoji-ratchet-vertov-selection-faq.md",
+      "en_path": "workshops/github-trending-radar/docs/clara-yoji-ratchet-vertov-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-01-r1-r945-clara-yoji-ratchet-vertov.svg",
+      "primary_repos": [
+        "sherwinvishesh/clara",
+        "firecrawl/yoji",
+        "itsthecsguy/ratchet",
+        "ankurmans/vertov-screen-recorder"
+      ]
+    },
+    {
       "round": 944,
       "shift_date": "2026-11-30",
       "shift_round": 19,
@@ -16410,6 +17070,168 @@
         "stars_total": 487,
         "stars_total_search_api": 486,
         "stars_per_day": 162,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      }
+    ]
+  },
+  "fastest_rising_leaderboard_2026_12_01": {
+    "raw_html_evidence_path": "workshops/github-trending-radar/evidence/trending-daily-2026-12-01-raw.html",
+    "raw_html_sha256_lf": "1600a5b95e4512a046c73df4d946e689fde823dde0a78c8a07956bfac45629a0",
+    "raw_search_json_path": "workshops/github-trending-radar/evidence/search-new-repos-2026-12-01-raw.json",
+    "raw_search_json_sha256_lf": "6fa3b50c6de4cb651c1361cd31dc7b4ad71d8373b50cdfdcd83c78ea86defec0",
+    "track_a_24h_star_surge": [
+      {
+        "rank": 1,
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "stars_today": 1590,
+        "stars_total_in_trending_dom": 31134,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 2,
+        "full_name": "obra/superpowers",
+        "stars_today": 1020,
+        "stars_total_in_trending_dom": 331429,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 3,
+        "full_name": "cathrynlavery/diagram-design",
+        "stars_today": 893,
+        "stars_total_in_trending_dom": 76918,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 4,
+        "full_name": "firecrawl/firecrawl",
+        "stars_today": 814,
+        "stars_total_in_trending_dom": 214239,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 5,
+        "full_name": "zhouxiaoka/autoclip",
+        "stars_today": 796,
+        "stars_total_in_trending_dom": 20015,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 6,
+        "full_name": "mvanhorn/last30days-skill",
+        "stars_today": 754,
+        "stars_total_in_trending_dom": 78692,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 7,
+        "full_name": "jingyaogong/minimind",
+        "stars_today": 696,
+        "stars_total_in_trending_dom": 74154,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 8,
+        "full_name": "HKUDS/CLI-Anything",
+        "stars_today": 617,
+        "stars_total_in_trending_dom": 69239,
+        "provenance": "measured",
+        "sa_tier": "P0"
+      }
+    ],
+    "track_b_new_repo_breakout_slope": [
+      {
+        "rank": 1,
+        "full_name": "nexu-io/opengame",
+        "created_at": "2026-11-25",
+        "age_days": 6,
+        "stars_total": 4439,
+        "stars_total_search_api": 4439,
+        "stars_per_day": 740,
+        "stars_today": "not_measured",
+        "sa_tier": "P1"
+      },
+      {
+        "rank": 2,
+        "full_name": "gary23w/f-ck_data_brokers",
+        "created_at": "2026-11-26",
+        "age_days": 5,
+        "stars_total": 3471,
+        "stars_total_search_api": 3471,
+        "stars_per_day": 694,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 3,
+        "full_name": "EL4CTEO/fast-anything",
+        "created_at": "2026-11-21",
+        "age_days": 10,
+        "stars_total": 5258,
+        "stars_total_search_api": 5258,
+        "stars_per_day": 526,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 4,
+        "full_name": "DeadInternetStudios/100x-engineer-skill",
+        "created_at": "2026-11-23",
+        "age_days": 8,
+        "stars_total": 3127,
+        "stars_total_search_api": 3127,
+        "stars_per_day": 391,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 5,
+        "full_name": "itsthecsguy/ratchet",
+        "created_at": "2026-11-28",
+        "age_days": 3,
+        "stars_total": 303,
+        "stars_total_search_api": 303,
+        "stars_per_day": 101,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 6,
+        "full_name": "firecrawl/yoji",
+        "created_at": "2026-11-27",
+        "age_days": 4,
+        "stars_total": 351,
+        "stars_total_search_api": 351,
+        "stars_per_day": 88,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 7,
+        "full_name": "sherwinvishesh/clara",
+        "created_at": "2026-11-26",
+        "age_days": 5,
+        "stars_total": 435,
+        "stars_total_search_api": 435,
+        "stars_per_day": 87,
+        "stars_today": "not_measured",
+        "sa_tier": "P0"
+      },
+      {
+        "rank": 8,
+        "full_name": "ankurmans/vertov-screen-recorder",
+        "created_at": "2026-11-21",
+        "age_days": 10,
+        "stars_total": 339,
+        "stars_total_search_api": 339,
+        "stars_per_day": 34,
         "stars_today": "not_measured",
         "sa_tier": "P0"
       }
