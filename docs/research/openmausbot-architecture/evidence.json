@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "topic_slug": "openmausbot-architecture",
+  "audit_date": "2026-12-02",
+  "upstream_repo": "milind-soni/OpenMausBot",
+  "upstream_url": "https://github.com/milind-soni/OpenMausBot",
+  "pinned_commit_sha": "b210c07d0e8d588122c064cf8bd76b9e02bf7765",
+  "pinned_commit_date": "2026-12-02T07:37:08Z",
+  "package_version": "0.1.192",
+  "license": "Apache-2.0",
+  "observed_metrics": {
+    "github_stars": 29874,
+    "github_forks": 4255,
+    "primary_language": "TypeScript",
+    "node_engine": ">=24",
+    "package_manager": "pnpm@10.33.0",
+    "bot_box_overhead_ms": 5,
+    "bot_box_overhead_mb": 3,
+    "local_vm_default_ram_gib": 4,
+    "local_vm_default_vcpu": 2,
+    "max_concurrent_threads_per_bot": 3,
+    "writer_checker_max_rounds": 3,
+    "voice_live_progress_heartbeat_sec": 30,
+    "voice_note_max_chars": 1000,
+    "decider_target_latency_ms": 300,
+    "jev_calibrated_threshold": 0.6,
+    "temp_secret_file_ttl_hours": 24
+  },
+  "key_dependencies_verified": {
+    "@trycua/cua-driver": "0.45.4",
+    "@novnc/novnc": "1.7.0",
+    "@duckdb/node-api": "1.5.6-r.1",
+    "@1password/sdk": "0.5.0",
+    "@hpke/core": "1.9.0",
+    "@fishaudio/agent-client": "1.0.0",
+    "@muse-code/sdk": "1.4.6"
+  },
+  "verified_source_files": [
+    "README.md",
+    "DESIGN.md",
+    "package.json",
+    "docs/bot-box.md",
+    "docs/decision-model.md",
+    ".oss-scanner/threat_model.md",
+    "apps/docs/content/docs/concepts/voice-and-memory.mdx",
+    "apps/docs/content/docs/concepts/bots-and-tasks.mdx",
+    "apps/docs/content/docs/concepts/chat-and-teams.mdx",
+    "apps/docs/content/docs/computers/index.mdx",
+    "apps/docs/content/docs/computers/local-vm.mdx",
+    "apps/docs/content/docs/computers/lend.mdx",
+    "apps/docs/content/docs/providers/index.mdx",
+    "apps/docs/content/docs/providers/custom-acp.mdx",
+    "apps/docs/content/docs/mobile/android.mdx",
+    "apps/docs/content/docs/mobile/ios.mdx",
+    "apps/docs/content/docs/security/permissions.mdx"
+  ],
+  "security_boundaries_verified": {
+    "harness_bind_address": "127.0.0.1",
+    "browser_loopback_trust": "zero (rejects Sec-Fetch-* and WebSocket Origin)",
+    "desktop_auth_header": "x-openmausbot-desktop-owner",
+    "companion_sidecar_policy": "default-deny allowlist with SHA-256 device token digest",
+    "egress_gate_proxy": "127.0.0.1:3128 HTTP CONNECT + browser SOCKS5",
+    "blocked_metadata_and_private_ranges": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.169.254",
+      "fd00:ec2::254",
+      "100.100.100.200",
+      "fc00::/7"
+    ],
+    "copilot_acp_stripped_env": [
+      "GH_TOKEN",
+      "GITHUB_TOKEN",
+      "COPILOT_ALLOW_ALL"
+    ]
+  },
+  "provenance": "static_source_audit_against_pinned_commit",
+  "independently_executed_runtime_benchmark": false
+}
