@@ -1,0 +1,2062 @@
+{
+  "audit_version": "3.0.0",
+  "generated_at_cst": "2026-12-07T23:18:00+08:00",
+  "raw_trending_html_evidence": {
+    "repo_path": "workshops/github-trending-radar/evidence/trending-daily-2026-12-07-raw.html",
+    "source_url": "https://github.com/trending?since=daily",
+    "scraped_at_cst": "2026-12-07T23:12:00+08:00",
+    "sha256_lf": "d25455feca39ac0b44edddc00d2d6b07b296e6d2554aec9c7ce6c6adb6d5176c"
+  },
+  "raw_track_b_search_api_evidence": {
+    "repo_path": "workshops/github-trending-radar/evidence/search-new-repos-2026-12-07-raw.json",
+    "source_query": "gh api search/repositories?q=created:>2026-11-23+stars:>50&sort=stars&order=desc&per_page=50",
+    "captured_at_cst": "2026-12-07T23:12:30+08:00",
+    "sha256_lf": "ae6aad1f81c5799f50ddf42c912e4b99ce677d831281388f6a3c8a9552e82c53",
+    "metric_definition": "stars_per_day = round(stars_total / age_days); stars_today = not_measured"
+  },
+  "parsed_daily_trending_rows": [
+    {
+      "trending_rank": 1,
+      "full_name": "RinDig/icm-architect",
+      "stars_today_measured": 1292,
+      "stars_total_in_trending_dom": 8170
+    },
+    {
+      "trending_rank": 2,
+      "full_name": "Niko1221/Strata",
+      "stars_today_measured": 2847,
+      "stars_total_in_trending_dom": 55695
+    },
+    {
+      "trending_rank": 3,
+      "full_name": "bitcoin/bitcoin",
+      "stars_today_measured": 573,
+      "stars_total_in_trending_dom": 91993
+    },
+    {
+      "trending_rank": 4,
+      "full_name": "thesysdev/openui",
+      "stars_today_measured": 1306,
+      "stars_total_in_trending_dom": 20195
+    },
+    {
+      "trending_rank": 5,
+      "full_name": "Infisical/infisical",
+      "stars_today_measured": 582,
+      "stars_total_in_trending_dom": 32905
+    },
+    {
+      "trending_rank": 6,
+      "full_name": "jesdga95/basalt",
+      "stars_today_measured": 304,
+      "stars_total_in_trending_dom": 3856
+    },
+    {
+      "trending_rank": 7,
+      "full_name": "magnitudedev/magnitude",
+      "stars_today_measured": 1026,
+      "stars_total_in_trending_dom": 11292
+    },
+    {
+      "trending_rank": 8,
+      "full_name": "unslothai/unsloth",
+      "stars_today_measured": 483,
+      "stars_total_in_trending_dom": 81971
+    },
+    {
+      "trending_rank": 9,
+      "full_name": "jundot/omlx",
+      "stars_today_measured": 305,
+      "stars_total_in_trending_dom": 24945
+    },
+    {
+      "trending_rank": 10,
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "stars_today_measured": 1076,
+      "stars_total_in_trending_dom": 53751
+    },
+    {
+      "trending_rank": 11,
+      "full_name": "flectar/mail",
+      "stars_today_measured": 268,
+      "stars_total_in_trending_dom": 2661
+    },
+    {
+      "trending_rank": 12,
+      "full_name": "jackwener/OpenCLI",
+      "stars_today_measured": 138,
+      "stars_total_in_trending_dom": 32018
+    },
+    {
+      "trending_rank": 13,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "stars_today_measured": 432,
+      "stars_total_in_trending_dom": 61649
+    },
+    {
+      "trending_rank": 14,
+      "full_name": "avelino/awesome-go",
+      "stars_today_measured": 210,
+      "stars_total_in_trending_dom": 198050
+    },
+    {
+      "trending_rank": 15,
+      "full_name": "tt-a1i/archify",
+      "stars_today_measured": 713,
+      "stars_total_in_trending_dom": 105041
+    },
+    {
+      "trending_rank": 16,
+      "full_name": "BitterSecurity/Decepticon",
+      "stars_today_measured": 751,
+      "stars_total_in_trending_dom": 8298
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1065,
+      "shift_round": 1,
+      "shift_date": "2026-12-07",
+      "milestone": "R1065",
+      "topic": "[R1065 Milestone] 10-Type Interactive Architecture & PR Walkthrough Skill (tt-a1i/archify) + Official Google Chrome DevTools Telemetry MCP (ChromeDevTools/chrome-devtools-mcp) + Logged-In Web-to-CLI Bridge (jackwener/OpenCLI) + Tri-Tier GPU+RAM+SSD MoE Inference Engine (magnitudedev/magnitude)",
+      "primary_repos": [
+        "tt-a1i/archify",
+        "ChromeDevTools/chrome-devtools-mcp",
+        "jackwener/OpenCLI",
+        "magnitudedev/magnitude"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/archify-devtools-opencli-magnitude-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/archify-devtools-opencli-magnitude-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r1-r1065-archify-devtools-opencli-magnitude.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1066,
+      "shift_round": 2,
+      "shift_date": "2026-12-07",
+      "topic": "Local LLM Training & Sandboxed Desktop Studio (unslothai/unsloth) + 1.7MB Pure-Rust Headless 3D B-Rep MCP (wrong-nebula/sculta) + Baidu 0.5B Active-MoE Long-Context Image-to-SVG Model (baidu/Unlimited-SVG) + HKU Interactive Gamified Learning Engine (HKUDS/Game-Anything)",
+      "primary_repos": [
+        "unslothai/unsloth",
+        "wrong-nebula/sculta",
+        "baidu/Unlimited-SVG",
+        "HKUDS/Game-Anything"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/unsloth-sculta-unlimitedsvg-gameanything-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/unsloth-sculta-unlimitedsvg-gameanything-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r2-r1066-unsloth-sculta-unlimitedsvg-gameanything.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,250.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,630.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1067,
+      "shift_round": 3,
+      "shift_date": "2026-12-07",
+      "topic": "Enterprise Google Terminal Agent (google-gemini/gemini-cli) + Private Anthropic-Compatible RAG & Tool API Layer (zylon-ai/private-gpt) + ByteDance Volcengine viking:// Context Filesystem DB (volcengine/OpenViking) + Microsoft Accessibility-Tree Browser MCP (microsoft/playwright-mcp)",
+      "primary_repos": [
+        "google-gemini/gemini-cli",
+        "zylon-ai/private-gpt",
+        "volcengine/OpenViking",
+        "microsoft/playwright-mcp"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/geminicli-privategpt-openviking-playwrightmcp-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/geminicli-privategpt-openviking-playwrightmcp-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r3-r1067-geminicli-privategpt-openviking-playwrightmcp.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1068,
+      "shift_round": 4,
+      "shift_date": "2026-12-07",
+      "topic": "Chromium-Free Rust Headless Browser (h4ckf0r0day/obscura) + 95% Recall@15 Self-Hosted Context & Profile Engine (supermemoryai/supermemory) + LangChain Batteries-Included Agent Harness (langchain-ai/deepagents) + 54-Tool Zero-DB Coding Agent Memory (rohitg00/agentmemory)",
+      "primary_repos": [
+        "h4ckf0r0day/obscura",
+        "supermemoryai/supermemory",
+        "langchain-ai/deepagents",
+        "rohitg00/agentmemory"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/obscura-supermemory-deepagents-agentmemory-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/obscura-supermemory-deepagents-agentmemory-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r4-r1068-obscura-supermemory-deepagents-agentmemory.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1069,
+      "shift_round": 5,
+      "shift_date": "2026-12-07",
+      "topic": "Parallel-Spaces Agent Browser (citrolabs/ego-lite) + Credential-Safe Self-Healing Web SDK (browserbase/stagehand) + 2.7x Lower-Token Single-Binary Rust Search & MCP (xerj-org/xerj) + Self-Writing Helper Browser Harness (browser-use/browser-harness)",
+      "primary_repos": [
+        "citrolabs/ego-lite",
+        "browserbase/stagehand",
+        "xerj-org/xerj",
+        "browser-use/browser-harness"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/egolite-stagehand-xerj-browserharness-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/egolite-stagehand-xerj-browserharness-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r5-r1069-egolite-stagehand-xerj-browserharness.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1070,
+      "shift_round": 6,
+      "shift_date": "2026-12-07",
+      "milestone": "R1070",
+      "topic": "[R1070 Milestone] AI-Native Business System Core (nocobase/nocobase) + Structure-First On-Demand Layout Rust Browser (lexmount/moli) + YC Multiplayer Team Agent Harness (yc-software/qm) + 18-Source to 22-Target Skill Compiler (yusufkaraaslan/Skill_Seekers)",
+      "primary_repos": [
+        "nocobase/nocobase",
+        "lexmount/moli",
+        "yc-software/qm",
+        "yusufkaraaslan/Skill_Seekers"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/nocobase-moli-qm-skillseekers-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/nocobase-moli-qm-skillseekers-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r6-r1070-nocobase-moli-qm-skillseekers.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1071,
+      "shift_round": 7,
+      "shift_date": "2026-12-07",
+      "topic": "Enterprise MIT Approval-Gated AI Coworker (CopilotKit/OpenBot) vs 12-CLI Local Workspace (nightly-labs/openbot) + 500-Line Skill-Distilling Wiki Memory (NevaMind-AI/memU) + 63% Faster Tab-Group Agent Browser (browseros-ai/BrowserOS)",
+      "primary_repos": [
+        "CopilotKit/OpenBot",
+        "nightly-labs/openbot",
+        "NevaMind-AI/memU",
+        "browseros-ai/BrowserOS"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/openbot-copilotopenbot-memu-browseros-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/openbot-copilotopenbot-memu-browseros-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r7-r1071-openbot-copilotopenbot-memu-browseros.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "rework_cost_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.8",
+          "ops_cost_usd": "780.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1072,
+      "shift_round": 8,
+      "shift_date": "2026-12-07",
+      "topic": "In-Browser Side-Panel Agent (nanobrowser/nanobrowser) + 2M-User Windows 10/11 Native UIA MCP (CursorTouch/Windows-MCP) + 4-Surface Official MCP v2 Inspector (modelcontextprotocol/inspector) + Self-Hosted React Generative UI SDK (tambo-ai/tambo)",
+      "primary_repos": [
+        "nanobrowser/nanobrowser",
+        "CursorTouch/Windows-MCP",
+        "modelcontextprotocol/inspector",
+        "tambo-ai/tambo"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/nanobrowser-windowsmcp-mcpinspector-tambo-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/nanobrowser-windowsmcp-mcpinspector-tambo-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r8-r1072-nanobrowser-windowsmcp-mcpinspector-tambo.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1073,
+      "shift_round": 9,
+      "shift_date": "2026-12-07",
+      "topic": "Queen-Colony Agent Runtime (aden-hive/hive) + Tencent Borrow-and-Return Browser Bridge (Tencent/BrowserSkill) + Paginated Terminal & Native Office MCP (wonderwhy-er/DesktopCommanderMCP) + Cross-Harness Review Engine (mdiri-ai/SoduWork)",
+      "primary_repos": [
+        "aden-hive/hive",
+        "Tencent/BrowserSkill",
+        "wonderwhy-er/DesktopCommanderMCP",
+        "mdiri-ai/SoduWork"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/hive-browserskill-desktopcommander-soduwork-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/hive-browserskill-desktopcommander-soduwork-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r9-r1073-hive-browserskill-desktopcommander-soduwork.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1074,
+      "shift_round": 10,
+      "shift_date": "2026-12-07",
+      "topic": "18-Agent Deterministic Engineering Environment (Gentleman-Programming/gentle-ai) + Bundled-SearXNG Generative UI Search Engine (miurla/morphic) + YAML Multi-Harness Agent Rigs (mvschwarz/openrig) + Checkpoint-Resumable Agentic Vulnerability Scanner (vercel-labs/deepsec)",
+      "primary_repos": [
+        "Gentleman-Programming/gentle-ai",
+        "miurla/morphic",
+        "mvschwarz/openrig",
+        "vercel-labs/deepsec"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/gentleai-morphic-openrig-deepsec-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/gentleai-morphic-openrig-deepsec-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r10-r1074-gentleai-morphic-openrig-deepsec.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,410.00",
+          "pct_savings_vs_path_a": "97.01%"
+        }
+      }
+    },
+    {
+      "round": 1075,
+      "shift_round": 11,
+      "shift_date": "2026-12-07",
+      "milestone": "R1075",
+      "topic": "[R1075 Milestone] Peer-Centric Reasoning Memory (plastic-labs/honcho) + Cross-Device Jev & DeepSeek-Harness Hub (YaoApp/yao) + Self-Hosted Stealth Browser API (steel-dev/steel-browser) + 16-Specialist Desktop Commander (Orkas-AI/Orkas)",
+      "primary_repos": [
+        "plastic-labs/honcho",
+        "YaoApp/yao",
+        "steel-dev/steel-browser",
+        "Orkas-AI/Orkas"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/honcho-yao-steelbrowser-orkas-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/honcho-yao-steelbrowser-orkas-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r11-r1075-honcho-yao-steelbrowser-orkas.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1076,
+      "shift_round": 12,
+      "shift_date": "2026-12-07",
+      "topic": "Self-Hosted WhatsApp HTTP API (devlikeapro/waha) + Enterprise DeepSeek-Harness Collaboration Suite (Devin-AXIS/iPolloWork) + Official MCP Server Registry (modelcontextprotocol/registry) + Zero-Fork Hermes Swarm Control Plane (outsourc-e/hermes-workspace)",
+      "primary_repos": [
+        "devlikeapro/waha",
+        "Devin-AXIS/iPolloWork",
+        "modelcontextprotocol/registry",
+        "outsourc-e/hermes-workspace"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/waha-ipollowork-mcpregistry-hermesworkspace-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/waha-ipollowork-mcpregistry-hermesworkspace-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r12-r1076-waha-ipollowork-mcpregistry-hermesworkspace.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "rework_cost_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,630.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1077,
+      "shift_round": 13,
+      "shift_date": "2026-12-07",
+      "topic": "Rust Unified LLM/MCP/A2A Proxy (agentgateway/agentgateway) + -99% Token CPU Code Search (MinishLab/semble) + Recursive Self-Improving Host Harness (EverMind-AI/Raven) + Interview-First Seed Spec Gate (Q00/ouroboros)",
+      "primary_repos": [
+        "agentgateway/agentgateway",
+        "MinishLab/semble",
+        "EverMind-AI/Raven",
+        "Q00/ouroboros"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/agentgateway-semble-raven-ouroboros-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/agentgateway-semble-raven-ouroboros-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r13-r1077-agentgateway-semble-raven-ouroboros.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1078,
+      "shift_round": 14,
+      "shift_date": "2026-12-07",
+      "topic": "98-Token 3-Way Zotero Research MCP (54yyyu/zotero-mcp) + NetEase Youdao DSH Office & 7-IM Desktop Agent (netease-youdao/LobsterAI) + Official DSH Context & Fleet Insights (bowenliang123/dsh-context) + 10-Platform Mobile/TV Device Layer (callstack/agent-device)",
+      "primary_repos": [
+        "54yyyu/zotero-mcp",
+        "netease-youdao/LobsterAI",
+        "bowenliang123/dsh-context",
+        "callstack/agent-device"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/zoteromcp-lobsterai-dshcontext-agentdevice-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/zoteromcp-lobsterai-dshcontext-agentdevice-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r14-r1078-zoteromcp-lobsterai-dshcontext-agentdevice.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1079,
+      "shift_round": 15,
+      "shift_date": "2026-12-07",
+      "topic": "Cross-Agent Local Delegation Bridge (Waishnav/devspace) + Focus-Safe macOS 15+ Window-Pinned UI Automation & MCP (openclaw/Peekaboo) + Zero-Code Any-SDK Go AI Gateway (looplj/axonhub) + Pre-Translated 10+ Harness Formal Verification Skill Stack (michael-denyer/pstack-claude)",
+      "primary_repos": [
+        "Waishnav/devspace",
+        "openclaw/Peekaboo",
+        "looplj/axonhub",
+        "michael-denyer/pstack-claude"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/devspace-peekaboo-axonhub-pstackclaude-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/devspace-peekaboo-axonhub-pstackclaude-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r15-r1079-devspace-peekaboo-axonhub-pstackclaude.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1080,
+      "shift_round": 16,
+      "shift_date": "2026-12-07",
+      "milestone": "R1080",
+      "topic": "[R1080 Milestone] Microsoft AI Red-Teaming Toolkit (microsoft/PyRIT) + ~200-Word Frontier Agent Harness (microsoft/FreeHand) + Official Kubernetes SIG Apps Agent Sandbox Controller (kubernetes-sigs/agent-sandbox) + GitOps Policy Decision Point (cerbos/cerbos)",
+      "primary_repos": [
+        "microsoft/PyRIT",
+        "microsoft/FreeHand",
+        "kubernetes-sigs/agent-sandbox",
+        "cerbos/cerbos"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/pyrit-freehand-agentsandbox-cerbos-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/pyrit-freehand-agentsandbox-cerbos-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r16-r1080-pyrit-freehand-agentsandbox-cerbos.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1081,
+      "shift_round": 17,
+      "shift_date": "2026-12-07",
+      "topic": "2-Tool Secret-Safe Code Integration Layer (UsefulSoftwareCo/executor) + Self-Healing Agent Observability & Dispatch (latitude-dev/latitude-llm) + Declarative YAML & OCI-Packaged Agent Runtime (docker/docker-agent) + JetBrains Kotlin/JVM Multiplatform Agent Framework (JetBrains/koog)",
+      "primary_repos": [
+        "UsefulSoftwareCo/executor",
+        "latitude-dev/latitude-llm",
+        "docker/docker-agent",
+        "JetBrains/koog"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/executor-latitude-dockeragent-koog-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/executor-latitude-dockeragent-koog-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r17-r1081-executor-latitude-dockeragent-koog.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "rework_cost_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,630.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1082,
+      "shift_round": 18,
+      "shift_date": "2026-12-07",
+      "topic": "Kubernetes-Native AI Agent Framework (kagent-dev/kagent) + 31-Harness Unified Protocol Router (HarnessRouter/harnessrouter) + 52-Type 5-Backend AI Visualization Compiler (microsoft/flint-chart) + Agent Supply-Chain Package Manager (microsoft/apm)",
+      "primary_repos": [
+        "kagent-dev/kagent",
+        "HarnessRouter/harnessrouter",
+        "microsoft/flint-chart",
+        "microsoft/apm"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/kagent-harnessrouter-flintchart-apm-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/kagent-harnessrouter-flintchart-apm-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r18-r1082-kagent-harnessrouter-flintchart-apm.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1083,
+      "shift_round": 19,
+      "shift_date": "2026-12-07",
+      "topic": "Unified Local Hybrid Search (zvec-ai/zvec-grep) + Official NVIDIA-Verified Agent Skills & Plugins (NVIDIA/skills) + Entra ID/OIDC Enterprise MCP & A2A Gateway (ascending-llc/jarvis-registry) + E2EE P2P Remote DeepSeek Harness & ACP Bridge (liguobao/ds-harness-remote)",
+      "primary_repos": [
+        "zvec-ai/zvec-grep",
+        "NVIDIA/skills",
+        "ascending-llc/jarvis-registry",
+        "liguobao/ds-harness-remote"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/zvecgrep-nvidiaskills-jarvisregistry-dsharnessremote-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/zvecgrep-nvidiaskills-jarvisregistry-dsharnessremote-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r19-r1083-zvecgrep-nvidiaskills-jarvisregistry-dsharnessremote.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1084,
+      "shift_round": 20,
+      "shift_date": "2026-12-07",
+      "topic": "Official DingTalk Zero-Trust Workspace CLI (DingTalk-Real-AI/dingtalk-workspace-cli) + 56+ Tool Multi-Device Token Monitor (Javis603/token-monitor) + Logged-In Chrome Stateful Playwright Sandbox (remorses/playwriter) + Self-Hosted Agentic Resource Registry (AgenticResourceRegistry/AgenticResourceRegistry)",
+      "primary_repos": [
+        "DingTalk-Real-AI/dingtalk-workspace-cli",
+        "Javis603/token-monitor",
+        "remorses/playwriter",
+        "AgenticResourceRegistry/AgenticResourceRegistry"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/dingtalkcli-tokenmonitor-playwriter-agenticregistry-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/dingtalkcli-tokenmonitor-playwriter-agenticregistry-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r20-r1084-dingtalkcli-tokenmonitor-playwriter-agenticregistry.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1085,
+      "shift_round": 21,
+      "shift_date": "2026-12-07",
+      "milestone": "R1085",
+      "topic": "[R1085 Milestone] 261-Token 7-Database MCP Server (bytebase/dbhub) + Self-Improving Git-Backed Coding Harness (letta-ai/letta-code) + Rust Context Gateway with Delivery Evidence (yvgude/lean-ctx) + Pluggable Forward Deployed Engineering Harness (AgnesAI-Labs/agnes-harness)",
+      "primary_repos": [
+        "bytebase/dbhub",
+        "letta-ai/letta-code",
+        "yvgude/lean-ctx",
+        "AgnesAI-Labs/agnes-harness"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/dbhub-lettacode-leanctx-agnesharness-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/dbhub-lettacode-leanctx-agnesharness-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r21-r1085-dbhub-lettacode-leanctx-agnesharness.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1086,
+      "shift_round": 22,
+      "shift_date": "2026-12-07",
+      "topic": "Official AWS Agent Toolkit (aws/agent-toolkit-for-aws) + All-in-One Model & Stress Evaluation (modelscope/evalscope) + NVIDIA Labs Evidence-Preserving Harness Efficiency (NVlabs/SoL-Pi) + OpenTelemetry Agent GPA Evaluation (truera/trulens)",
+      "primary_repos": [
+        "aws/agent-toolkit-for-aws",
+        "modelscope/evalscope",
+        "NVlabs/SoL-Pi",
+        "truera/trulens"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/awstoolkit-evalscope-solpi-trulens-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/awstoolkit-evalscope-solpi-trulens-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r22-r1086-awstoolkit-evalscope-solpi-trulens.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1087,
+      "shift_round": 23,
+      "shift_date": "2026-12-07",
+      "topic": "Outbound Secret-Attaching Agent Vault (onecli/onecli) + 10-App Telemetry-Free Google Workspace MCP & Code Mode (taylorwilsdon/google_workspace_mcp) + Multi-CLI Skill Syncer with Security Audit (runkids/skillshare) + Multi-Engine SERP & Web Crawler (any4ai/AnyCrawl)",
+      "primary_repos": [
+        "onecli/onecli",
+        "taylorwilsdon/google_workspace_mcp",
+        "runkids/skillshare",
+        "any4ai/AnyCrawl"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/onecli-googleworkspacemcp-skillshare-anycrawl-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/onecli-googleworkspacemcp-skillshare-anycrawl-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r23-r1087-onecli-googleworkspacemcp-skillshare-anycrawl.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1088,
+      "shift_round": 24,
+      "shift_date": "2026-12-07",
+      "topic": "Official GitHub 7-Client Agent Teams (github/squad) + Linux Foundation Python/TS Multi-Agent Framework (i-am-bee/beeai-framework) + Connect/gRPC Baseline Regression Harness (N4darae/shrt) + Modular Type-Safe TypeScript AI SDK (TanStack/ai)",
+      "primary_repos": [
+        "github/squad",
+        "i-am-bee/beeai-framework",
+        "N4darae/shrt",
+        "TanStack/ai"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/githubsquad-beeai-shrt-tanstackai-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/githubsquad-beeai-shrt-tanstackai-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r24-r1088-githubsquad-beeai-shrt-tanstackai.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "rework_cost_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,630.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1089,
+      "shift_round": 25,
+      "shift_date": "2026-12-07",
+      "topic": "40M+ LOC Codebase Intelligence (giancarloerra/SocratiCode) + 15-CLI Local API & Context-Diff Inspector (liaohch3/claude-tap) + Snyk Agent & Skill Security Scanner (snyk/agent-scan) + App Profiling & OCR Visual Regression MCP (software-mansion/argent)",
+      "primary_repos": [
+        "giancarloerra/SocratiCode",
+        "liaohch3/claude-tap",
+        "snyk/agent-scan",
+        "software-mansion/argent"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/socraticode-claudetap-snykagentscan-argent-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/socraticode-claudetap-snykagentscan-argent-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r25-r1089-socraticode-claudetap-snykagentscan-argent.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1090,
+      "shift_round": 26,
+      "shift_date": "2026-12-07",
+      "milestone": "R1090",
+      "topic": "[R1090 Milestone] OceanBase 1,523 QPS & COW FORK/MERGE Agent State Store (oceanbase/seekdb) + OpenTelemetry AI ROI & GPU Observability (openlit/openlit) + Zero-ETL Federated AI Search (swirlai/swirl-search) + Zilliz 8-Harness Procedural Skill Memory (zilliztech/memsearch)",
+      "primary_repos": [
+        "oceanbase/seekdb",
+        "openlit/openlit",
+        "swirlai/swirl-search",
+        "zilliztech/memsearch"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/seekdb-openlit-swirlsearch-memsearch-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/seekdb-openlit-swirlsearch-memsearch-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r26-r1090-seekdb-openlit-swirlsearch-memsearch.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1091,
+      "shift_round": 27,
+      "shift_date": "2026-12-07",
+      "topic": "Gateway-Enforced Phone HITL Control (DIYgod/pinky) + Pi-Native Controlled Coding Workspace (Gentleman-Programming/gentle-shell) + -70% Token AST Semantic Code Search (cocoindex-io/cocoindex-code) + TiDB Vector + DSPy GraphRAG (pingcap/autoflow)",
+      "primary_repos": [
+        "DIYgod/pinky",
+        "Gentleman-Programming/gentle-shell",
+        "cocoindex-io/cocoindex-code",
+        "pingcap/autoflow"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/pinky-gentleshell-cocoindexcode-autoflow-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/pinky-gentleshell-cocoindexcode-autoflow-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r27-r1091-pinky-gentleshell-cocoindexcode-autoflow.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1092,
+      "shift_round": 28,
+      "shift_date": "2026-12-07",
+      "topic": "Rust Sandboxed Personal Agent Server (moltis-org/moltis) + CompozyOS Multi-CLI Control Plane (compozy/compozy) + Signed Agent Microservices (Agent-Field/agentfield) + Infisical Agent Vault Consolidation Alert (Infisical/agent-vault)",
+      "primary_repos": [
+        "moltis-org/moltis",
+        "compozy/compozy",
+        "Agent-Field/agentfield",
+        "Infisical/agent-vault"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/moltis-compozy-agentfield-agentvault-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/moltis-compozy-agentfield-agentvault-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r28-r1092-moltis-compozy-agentfield-agentvault.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1093,
+      "shift_round": 29,
+      "shift_date": "2026-12-07",
+      "topic": "7-Harness Cloud/Local Session Teleport (davidondrej/cloudroom) + Pre-Execution CLI Command Guard (kenryu42/cc-safety-net) + 22+ Format Partitioned Cited RAG Platform (agentset-ai/agentset) + OceanBase -32.57% Token Governed Context Service (oceanbase/powercontext)",
+      "primary_repos": [
+        "davidondrej/cloudroom",
+        "kenryu42/cc-safety-net",
+        "agentset-ai/agentset",
+        "oceanbase/powercontext"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/cloudroom-ccsafetynet-agentset-powercontext-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/cloudroom-ccsafetynet-agentset-powercontext-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r29-r1093-cloudroom-ccsafetynet-agentset-powercontext.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "rework_cost_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,630.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1094,
+      "shift_round": 30,
+      "shift_date": "2026-12-07",
+      "topic": "Git-for-Data HSTAP Database (matrixorigin/matrixone) + Ed25519 WAL & Compiled GUI Verification (OpenAdaptAI/OpenAdapt) + E2EE P2P Team Agent Mesh (reason-machines/reason-network) + Official Google ADK for Java (google/adk-java)",
+      "primary_repos": [
+        "matrixorigin/matrixone",
+        "OpenAdaptAI/OpenAdapt",
+        "reason-machines/reason-network",
+        "google/adk-java"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/matrixone-openadapt-reasonnetwork-adkjava-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/matrixone-openadapt-reasonnetwork-adkjava-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r30-r1094-matrixone-openadapt-reasonnetwork-adkjava.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1095,
+      "shift_round": 31,
+      "shift_date": "2026-12-07",
+      "milestone": "R1095",
+      "topic": "[R1095 Milestone] Bright Software Factory CLI (spec-kitty/spec-kitty) + 0.7ms $0 53-Agent Local Memory (vshulcz/deja-vu) + Single-File Multimodal DB & Serving (pixeltable/pixeltable) + Durable Actor Sandbox Infrastructure (rivet-dev/agents)",
+      "primary_repos": [
+        "spec-kitty/spec-kitty",
+        "vshulcz/deja-vu",
+        "pixeltable/pixeltable",
+        "rivet-dev/agents"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/speckitty-dejavu-pixeltable-rivetagents-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/speckitty-dejavu-pixeltable-rivetagents-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r31-r1095-speckitty-dejavu-pixeltable-rivetagents.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1096,
+      "shift_round": 32,
+      "shift_date": "2026-12-07",
+      "topic": "Official Google ADK for TypeScript (google/adk-js) + 2-Way Visual & TypeScript Agent Builder (inkeep/agents) + YAML Agent Koordination Topology (nrslib/takt) + 5-Surface Adaptive Browser Review UI (tomasz-tomczyk/crit)",
+      "primary_repos": [
+        "google/adk-js",
+        "inkeep/agents",
+        "nrslib/takt",
+        "tomasz-tomczyk/crit"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/adkjs-inkeepagents-takt-crit-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/adkjs-inkeepagents-takt-crit-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r32-r1096-adkjs-inkeepagents-takt-crit.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1097,
+      "shift_round": 33,
+      "shift_date": "2026-12-07",
+      "topic": "Group-Chat Multi-Agent Orchestrator (ChesterRa/cccc) + Runtime Browser/Desktop Proof Layer (reticlehq/reticle) + PyTorch-Free Rust Vector Streaming Pipeline (StarlightSearch/EmbedAnything) + Official Neo4j GraphRAG Python Package (neo4j/neo4j-graphrag-python)",
+      "primary_repos": [
+        "ChesterRa/cccc",
+        "reticlehq/reticle",
+        "StarlightSearch/EmbedAnything",
+        "neo4j/neo4j-graphrag-python"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/cccc-reticle-embedanything-neo4jgraphrag-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/cccc-reticle-embedanything-neo4jgraphrag-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r33-r1097-cccc-reticle-embedanything-neo4jgraphrag.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1098,
+      "shift_round": 34,
+      "shift_date": "2026-12-07",
+      "topic": "Recursive Self-Improving Playbook Harness (greyhaven-ai/autocontext) + Multi-Device MCP Runtime (uvwt/agentdock) + SPEC-Driven Factory Mode & Claude×GLM Harness (modu-ai/moai-adk) + 120fps Native iOS/Android/HarmonyOS A2UI Renderer (AGenUI/AGenUI)",
+      "primary_repos": [
+        "greyhaven-ai/autocontext",
+        "uvwt/agentdock",
+        "modu-ai/moai-adk",
+        "AGenUI/AGenUI"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/autocontext-agentdock-moaiadk-agenui-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/autocontext-agentdock-moaiadk-agenui-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r34-r1098-autocontext-agentdock-moaiadk-agenui.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,250.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1099,
+      "shift_round": 35,
+      "shift_date": "2026-12-07",
+      "topic": "11-CLI Zero-DB ADE & Worktree Orchestrator (open-mercato/cezar) + DeepSeek Harness Layered Memory & Skill Backtester (omdsh-dev/dsh-mnemon) + IBM Sovereign Policy-Controlled Agent Harness (cuga-project/cuga-agent) + Volcengine AI Search & Tuning CLI (volcengine/SearchCLI)",
+      "primary_repos": [
+        "open-mercato/cezar",
+        "omdsh-dev/dsh-mnemon",
+        "cuga-project/cuga-agent",
+        "volcengine/SearchCLI"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/cezar-dshmnemon-cugaagent-searchcli-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/cezar-dshmnemon-cugaagent-searchcli-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r35-r1099-cezar-dshmnemon-cugaagent-searchcli.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1100,
+      "shift_round": 36,
+      "shift_date": "2026-12-07",
+      "milestone": "R1100",
+      "topic": "[R1100 Historic Milestone] Official Microsoft Azure Agent Landing Zone (Azure/agent-landing-zone) + EMNLP 2026 281-Task Live-Web Browser Benchmark (TIGER-AI-Lab/ClawBench) + Zero-LLM-Token HTML-to-Spreadsheet Browser Agent (platonai/Browser4) + SOX/ISO27001/COBIT Evidence-Grounded Audit Workbench (Ricky-7-Yan/intelligent-audit-system)",
+      "primary_repos": [
+        "Azure/agent-landing-zone",
+        "TIGER-AI-Lab/ClawBench",
+        "platonai/Browser4",
+        "Ricky-7-Yan/intelligent-audit-system"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/agentlandingzone-clawbench-browser4-auditpilot-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/agentlandingzone-clawbench-browser4-auditpilot-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r36-r1100-agentlandingzone-clawbench-browser4-auditpilot.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1101,
+      "shift_round": 37,
+      "shift_date": "2026-12-07",
+      "topic": "Built-In Retrieval Low-Latency Inference (usemoss/moss) + <20ms Unikraft Unikernel Browser Images (kernel/kernel-images) + Audited Source-Built Autonomous AI Pentester (failsafe-security/artex) + Offline-Verifiable Signed-Receipt PR Factory (asklokesh/loki-mode)",
+      "primary_repos": [
+        "usemoss/moss",
+        "kernel/kernel-images",
+        "failsafe-security/artex",
+        "asklokesh/loki-mode"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/moss-kernelimages-artex-lokimode-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/moss-kernelimages-artex-lokimode-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r37-r1101-moss-kernelimages-artex-lokimode.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1102,
+      "shift_round": 38,
+      "shift_date": "2026-12-07",
+      "topic": "CNCF Rust AI-Native POSIX File System (CurvineIO/curvine) + 8-Type Local Editable Artifacts Studio (openartifactsai/open-artifacts) + 6-Target Streaming MDC Markdown Engine (comarkdown/comark) + Tauri 2 Local MCP Hub with $smart Bilingual Routing (skrstop/MCPHub-Desktop)",
+      "primary_repos": [
+        "CurvineIO/curvine",
+        "openartifactsai/open-artifacts",
+        "comarkdown/comark",
+        "skrstop/MCPHub-Desktop"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/curvine-openartifacts-comark-mcphubdesktop-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/curvine-openartifacts-comark-mcphubdesktop-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r38-r1102-curvine-openartifacts-comark-mcphubdesktop.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1103,
+      "shift_round": 39,
+      "shift_date": "2026-12-07",
+      "topic": "7-Protocol Single-Binary Local Debug & MCP Server (buggregator/server) + Zero-Dependency 0.3ms Embeddable Go Vector DB (philippgille/chromem-go) + Lazy-Loaded Enterprise Agent/RAG Orchestrator (dynamiq-ai/dynamiq) + Tokio-Free Local Rust ONNX Embedding/Reranking Library (anush008/fastembed-rs)",
+      "primary_repos": [
+        "buggregator/server",
+        "philippgille/chromem-go",
+        "dynamiq-ai/dynamiq",
+        "anush008/fastembed-rs"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/buggregator-chromemgo-dynamiq-fastembedrs-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/buggregator-chromemgo-dynamiq-fastembedrs-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r39-r1103-buggregator-chromemgo-dynamiq-fastembedrs.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,250.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,210.00",
+          "pct_savings_vs_path_a": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1104,
+      "shift_round": 40,
+      "shift_date": "2026-12-07",
+      "topic": "Portable Team Agent Cloud (kody-hq/kody) + Knowledge-Intensive AI Skill Runtime (LazyAGI/LazyMind) + Quota-Failover Multi-Vendor Agent Squad (sno-ai/sno-station) + Local-First Dual-Review Teammate Workspace (ling-stack-org/ling-stack)",
+      "primary_repos": [
+        "kody-hq/kody",
+        "LazyAGI/LazyMind",
+        "sno-ai/sno-station",
+        "ling-stack-org/ling-stack"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/kody-lazymind-snostation-lingstack-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/kody-lazymind-snostation-lingstack-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r40-r1104-kody-lazymind-snostation-lingstack.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1105,
+      "shift_round": 41,
+      "shift_date": "2026-12-07",
+      "milestone": "R1105",
+      "topic": "[R1105 Milestone] 15-Agent SQLite Session & Subagent Archive (tommy0103/obelisk) + Pre-Validated Agentic RL & Post-Training CLI (AgileRL/AgileRL) + One-Command 30+ Tool Self-Hosted AI Stack (kossakovsky/selfhost-ai) + Pass^3 300-Task Human-Verified Agent Benchmark (claw-eval/claw-eval)",
+      "primary_repos": [
+        "tommy0103/obelisk",
+        "AgileRL/AgileRL",
+        "kossakovsky/selfhost-ai",
+        "claw-eval/claw-eval"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/obelisk-agilerl-selfhostai-claweval-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/obelisk-agilerl-selfhostai-claweval-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r41-r1105-obelisk-agilerl-selfhostai-claweval.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "rework_cost_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,750.00",
+          "ops_hours": "8.0",
+          "ops_cost_usd": "800.00",
+          "monthly_total_usd": "2,550.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,500.00",
+          "pct_savings_vs_path_a": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1106,
+      "shift_round": 42,
+      "shift_date": "2026-12-07",
+      "topic": "macOS 16-Agent Quota Meter & Session Resumer (jazzyalex/agent-sessions) + 10-Engine Worktree & 5-Forge Checkpoint Workbench (caveman-ai/caveman-code) + Pinned Claude/Codex Operating Layer (SethGammon/Citadel) + Self-Hosted Linear/Slack/GitLab Issue Agent (cyrusagents/cyrus)",
+      "primary_repos": [
+        "jazzyalex/agent-sessions",
+        "caveman-ai/caveman-code",
+        "SethGammon/Citadel",
+        "cyrusagents/cyrus"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/agentsessions-cavemancode-citadel-cyrus-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/agentsessions-cavemancode-citadel-cyrus-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r42-r1106-agentsessions-cavemancode-citadel-cyrus.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1107,
+      "shift_round": 43,
+      "shift_date": "2026-12-07",
+      "topic": "Enterprise Agent OS with Decoupled Sandbox Nodes (nuwax-ai/nuwax) + #1 DeepSWE Open-Model Software Factory (Agent-Field/CodeAF) + Daemon-Backed Go Coding Harness (context-labs/whip) + 3-Surface Bidirectional PII/Secret Privacy Proxy (sgasser/pasteguard)",
+      "primary_repos": [
+        "nuwax-ai/nuwax",
+        "Agent-Field/CodeAF",
+        "context-labs/whip",
+        "sgasser/pasteguard"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/nuwax-codeaf-whip-pasteguard-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/nuwax-codeaf-whip-pasteguard-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r43-r1107-nuwax-codeaf-whip-pasteguard.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 45,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "ops_cost_usd": "770.00",
+          "monthly_total_usd": "2,450.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "maintenance_cost_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "monthly_savings_vs_path_a_usd": "9,400.00",
+          "pct_savings_vs_path_a": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1108,
+      "shift_round": 44,
+      "shift_date": "2026-12-07",
+      "topic": "Hermes Lossless Memory Engine (electricsheephq/lcm-x) + Dual-Agent Spec-Verified Software Factory (pullboard-dev/pullboard) + Zero-Dependency ~150ms MCP Browser Video Editor (ronak-create/FableCut) + Grade-A Pentested Enterprise Agent OS (Abilityai/trinity)",
+      "primary_repos": [
+        "electricsheephq/lcm-x",
+        "pullboard-dev/pullboard",
+        "ronak-create/FableCut",
+        "Abilityai/trinity"
+      ],
+      "zh_faq": "workshops/github-trending-radar/docs/lcmx-pullboard-fablecut-trinity-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/lcmx-pullboard-fablecut-trinity-selection-faq.en.md",
+      "svg_path": "assets/github-ai-radar-2026-12-07-r44-r1108-lcmx-pullboard-fablecut-trinity.svg",
+      "finops_model": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "team_size": 40,
+        "hourly_rate_usd": "100.00",
+        "stars_today_track_b": "not_measured",
+        "path_a": {
+          "saas_and_infra_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "rework_cost_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "ops_cost_usd": "760.00",
+          "monthly_total_usd": "2,400.00"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "maintenance_cost_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "monthly_savings_vs_path_a_usd": "9,310.00",
+          "pct_savings_vs_path_a": "96.98%"
+        }
+      }
+    }
+  ]
+}

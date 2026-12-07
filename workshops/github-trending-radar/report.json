@@ -14653,6 +14653,807 @@
       "tco_path_b_monthly_usd": 2450,
       "tco_path_c_monthly_usd": 290,
       "tco_savings_pct": 97.01
+    },
+    {
+      "round": 1065,
+      "shift_date": "2026-12-07",
+      "shift_round": 1,
+      "milestone": "R1065",
+      "zh": "workshops/github-trending-radar/docs/archify-devtools-opencli-magnitude-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/archify-devtools-opencli-magnitude-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r1-r1065-archify-devtools-opencli-magnitude.svg",
+      "repos": [
+        "tt-a1i/archify",
+        "ChromeDevTools/chrome-devtools-mcp",
+        "jackwener/OpenCLI",
+        "magnitudedev/magnitude"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1066,
+      "shift_date": "2026-12-07",
+      "shift_round": 2,
+      "zh": "workshops/github-trending-radar/docs/unsloth-sculta-unlimitedsvg-gameanything-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/unsloth-sculta-unlimitedsvg-gameanything-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r2-r1066-unsloth-sculta-unlimitedsvg-gameanything.svg",
+      "repos": [
+        "unslothai/unsloth",
+        "wrong-nebula/sculta",
+        "baidu/Unlimited-SVG",
+        "HKUDS/Game-Anything"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1067,
+      "shift_date": "2026-12-07",
+      "shift_round": 3,
+      "zh": "workshops/github-trending-radar/docs/geminicli-privategpt-openviking-playwrightmcp-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/geminicli-privategpt-openviking-playwrightmcp-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r3-r1067-geminicli-privategpt-openviking-playwrightmcp.svg",
+      "repos": [
+        "google-gemini/gemini-cli",
+        "zylon-ai/private-gpt",
+        "volcengine/OpenViking",
+        "microsoft/playwright-mcp"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1068,
+      "shift_date": "2026-12-07",
+      "shift_round": 4,
+      "zh": "workshops/github-trending-radar/docs/obscura-supermemory-deepagents-agentmemory-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/obscura-supermemory-deepagents-agentmemory-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r4-r1068-obscura-supermemory-deepagents-agentmemory.svg",
+      "repos": [
+        "h4ckf0r0day/obscura",
+        "supermemoryai/supermemory",
+        "langchain-ai/deepagents",
+        "rohitg00/agentmemory"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1069,
+      "shift_date": "2026-12-07",
+      "shift_round": 5,
+      "zh": "workshops/github-trending-radar/docs/egolite-stagehand-xerj-browserharness-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/egolite-stagehand-xerj-browserharness-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r5-r1069-egolite-stagehand-xerj-browserharness.svg",
+      "repos": [
+        "citrolabs/ego-lite",
+        "browserbase/stagehand",
+        "xerj-org/xerj",
+        "browser-use/browser-harness"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1070,
+      "shift_date": "2026-12-07",
+      "shift_round": 6,
+      "milestone": "R1070",
+      "zh": "workshops/github-trending-radar/docs/nocobase-moli-qm-skillseekers-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/nocobase-moli-qm-skillseekers-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r6-r1070-nocobase-moli-qm-skillseekers.svg",
+      "repos": [
+        "nocobase/nocobase",
+        "lexmount/moli",
+        "yc-software/qm",
+        "yusufkaraaslan/Skill_Seekers"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1071,
+      "shift_date": "2026-12-07",
+      "shift_round": 7,
+      "zh": "workshops/github-trending-radar/docs/openbot-copilotopenbot-memu-browseros-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/openbot-copilotopenbot-memu-browseros-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r7-r1071-openbot-copilotopenbot-memu-browseros.svg",
+      "repos": [
+        "CopilotKit/OpenBot",
+        "nightly-labs/openbot",
+        "NevaMind-AI/memU",
+        "browseros-ai/BrowserOS"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1072,
+      "shift_date": "2026-12-07",
+      "shift_round": 8,
+      "zh": "workshops/github-trending-radar/docs/nanobrowser-windowsmcp-mcpinspector-tambo-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/nanobrowser-windowsmcp-mcpinspector-tambo-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r8-r1072-nanobrowser-windowsmcp-mcpinspector-tambo.svg",
+      "repos": [
+        "nanobrowser/nanobrowser",
+        "CursorTouch/Windows-MCP",
+        "modelcontextprotocol/inspector",
+        "tambo-ai/tambo"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1073,
+      "shift_date": "2026-12-07",
+      "shift_round": 9,
+      "zh": "workshops/github-trending-radar/docs/hive-browserskill-desktopcommander-soduwork-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/hive-browserskill-desktopcommander-soduwork-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r9-r1073-hive-browserskill-desktopcommander-soduwork.svg",
+      "repos": [
+        "aden-hive/hive",
+        "Tencent/BrowserSkill",
+        "wonderwhy-er/DesktopCommanderMCP",
+        "mdiri-ai/SoduWork"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1074,
+      "shift_date": "2026-12-07",
+      "shift_round": 10,
+      "zh": "workshops/github-trending-radar/docs/gentleai-morphic-openrig-deepsec-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/gentleai-morphic-openrig-deepsec-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r10-r1074-gentleai-morphic-openrig-deepsec.svg",
+      "repos": [
+        "Gentleman-Programming/gentle-ai",
+        "miurla/morphic",
+        "mvschwarz/openrig",
+        "vercel-labs/deepsec"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 97.01
+    },
+    {
+      "round": 1075,
+      "shift_date": "2026-12-07",
+      "shift_round": 11,
+      "milestone": "R1075",
+      "zh": "workshops/github-trending-radar/docs/honcho-yao-steelbrowser-orkas-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/honcho-yao-steelbrowser-orkas-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r11-r1075-honcho-yao-steelbrowser-orkas.svg",
+      "repos": [
+        "plastic-labs/honcho",
+        "YaoApp/yao",
+        "steel-dev/steel-browser",
+        "Orkas-AI/Orkas"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1076,
+      "shift_date": "2026-12-07",
+      "shift_round": 12,
+      "zh": "workshops/github-trending-radar/docs/waha-ipollowork-mcpregistry-hermesworkspace-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/waha-ipollowork-mcpregistry-hermesworkspace-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r12-r1076-waha-ipollowork-mcpregistry-hermesworkspace.svg",
+      "repos": [
+        "devlikeapro/waha",
+        "Devin-AXIS/iPolloWork",
+        "modelcontextprotocol/registry",
+        "outsourc-e/hermes-workspace"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1077,
+      "shift_date": "2026-12-07",
+      "shift_round": 13,
+      "zh": "workshops/github-trending-radar/docs/agentgateway-semble-raven-ouroboros-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/agentgateway-semble-raven-ouroboros-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r13-r1077-agentgateway-semble-raven-ouroboros.svg",
+      "repos": [
+        "agentgateway/agentgateway",
+        "MinishLab/semble",
+        "EverMind-AI/Raven",
+        "Q00/ouroboros"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1078,
+      "shift_date": "2026-12-07",
+      "shift_round": 14,
+      "zh": "workshops/github-trending-radar/docs/zoteromcp-lobsterai-dshcontext-agentdevice-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/zoteromcp-lobsterai-dshcontext-agentdevice-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r14-r1078-zoteromcp-lobsterai-dshcontext-agentdevice.svg",
+      "repos": [
+        "54yyyu/zotero-mcp",
+        "netease-youdao/LobsterAI",
+        "bowenliang123/dsh-context",
+        "callstack/agent-device"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1079,
+      "shift_date": "2026-12-07",
+      "shift_round": 15,
+      "zh": "workshops/github-trending-radar/docs/devspace-peekaboo-axonhub-pstackclaude-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/devspace-peekaboo-axonhub-pstackclaude-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r15-r1079-devspace-peekaboo-axonhub-pstackclaude.svg",
+      "repos": [
+        "Waishnav/devspace",
+        "openclaw/Peekaboo",
+        "looplj/axonhub",
+        "michael-denyer/pstack-claude"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1080,
+      "shift_date": "2026-12-07",
+      "shift_round": 16,
+      "milestone": "R1080",
+      "zh": "workshops/github-trending-radar/docs/pyrit-freehand-agentsandbox-cerbos-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/pyrit-freehand-agentsandbox-cerbos-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r16-r1080-pyrit-freehand-agentsandbox-cerbos.svg",
+      "repos": [
+        "microsoft/PyRIT",
+        "microsoft/FreeHand",
+        "kubernetes-sigs/agent-sandbox",
+        "cerbos/cerbos"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1081,
+      "shift_date": "2026-12-07",
+      "shift_round": 17,
+      "zh": "workshops/github-trending-radar/docs/executor-latitude-dockeragent-koog-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/executor-latitude-dockeragent-koog-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r17-r1081-executor-latitude-dockeragent-koog.svg",
+      "repos": [
+        "UsefulSoftwareCo/executor",
+        "latitude-dev/latitude-llm",
+        "docker/docker-agent",
+        "JetBrains/koog"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1082,
+      "shift_date": "2026-12-07",
+      "shift_round": 18,
+      "zh": "workshops/github-trending-radar/docs/kagent-harnessrouter-flintchart-apm-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/kagent-harnessrouter-flintchart-apm-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r18-r1082-kagent-harnessrouter-flintchart-apm.svg",
+      "repos": [
+        "kagent-dev/kagent",
+        "HarnessRouter/harnessrouter",
+        "microsoft/flint-chart",
+        "microsoft/apm"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1083,
+      "shift_date": "2026-12-07",
+      "shift_round": 19,
+      "zh": "workshops/github-trending-radar/docs/zvecgrep-nvidiaskills-jarvisregistry-dsharnessremote-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/zvecgrep-nvidiaskills-jarvisregistry-dsharnessremote-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r19-r1083-zvecgrep-nvidiaskills-jarvisregistry-dsharnessremote.svg",
+      "repos": [
+        "zvec-ai/zvec-grep",
+        "NVIDIA/skills",
+        "ascending-llc/jarvis-registry",
+        "liguobao/ds-harness-remote"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1084,
+      "shift_date": "2026-12-07",
+      "shift_round": 20,
+      "zh": "workshops/github-trending-radar/docs/dingtalkcli-tokenmonitor-playwriter-agenticregistry-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/dingtalkcli-tokenmonitor-playwriter-agenticregistry-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r20-r1084-dingtalkcli-tokenmonitor-playwriter-agenticregistry.svg",
+      "repos": [
+        "DingTalk-Real-AI/dingtalk-workspace-cli",
+        "Javis603/token-monitor",
+        "remorses/playwriter",
+        "AgenticResourceRegistry/AgenticResourceRegistry"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1085,
+      "shift_date": "2026-12-07",
+      "shift_round": 21,
+      "milestone": "R1085",
+      "zh": "workshops/github-trending-radar/docs/dbhub-lettacode-leanctx-agnesharness-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/dbhub-lettacode-leanctx-agnesharness-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r21-r1085-dbhub-lettacode-leanctx-agnesharness.svg",
+      "repos": [
+        "bytebase/dbhub",
+        "letta-ai/letta-code",
+        "yvgude/lean-ctx",
+        "AgnesAI-Labs/agnes-harness"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1086,
+      "shift_date": "2026-12-07",
+      "shift_round": 22,
+      "zh": "workshops/github-trending-radar/docs/awstoolkit-evalscope-solpi-trulens-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/awstoolkit-evalscope-solpi-trulens-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r22-r1086-awstoolkit-evalscope-solpi-trulens.svg",
+      "repos": [
+        "aws/agent-toolkit-for-aws",
+        "modelscope/evalscope",
+        "NVlabs/SoL-Pi",
+        "truera/trulens"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1087,
+      "shift_date": "2026-12-07",
+      "shift_round": 23,
+      "zh": "workshops/github-trending-radar/docs/onecli-googleworkspacemcp-skillshare-anycrawl-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/onecli-googleworkspacemcp-skillshare-anycrawl-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r23-r1087-onecli-googleworkspacemcp-skillshare-anycrawl.svg",
+      "repos": [
+        "onecli/onecli",
+        "taylorwilsdon/google_workspace_mcp",
+        "runkids/skillshare",
+        "any4ai/AnyCrawl"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1088,
+      "shift_date": "2026-12-07",
+      "shift_round": 24,
+      "zh": "workshops/github-trending-radar/docs/githubsquad-beeai-shrt-tanstackai-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/githubsquad-beeai-shrt-tanstackai-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r24-r1088-githubsquad-beeai-shrt-tanstackai.svg",
+      "repos": [
+        "github/squad",
+        "i-am-bee/beeai-framework",
+        "N4darae/shrt",
+        "TanStack/ai"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1089,
+      "shift_date": "2026-12-07",
+      "shift_round": 25,
+      "zh": "workshops/github-trending-radar/docs/socraticode-claudetap-snykagentscan-argent-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/socraticode-claudetap-snykagentscan-argent-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r25-r1089-socraticode-claudetap-snykagentscan-argent.svg",
+      "repos": [
+        "giancarloerra/SocratiCode",
+        "liaohch3/claude-tap",
+        "snyk/agent-scan",
+        "software-mansion/argent"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1090,
+      "shift_date": "2026-12-07",
+      "shift_round": 26,
+      "milestone": "R1090",
+      "zh": "workshops/github-trending-radar/docs/seekdb-openlit-swirlsearch-memsearch-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/seekdb-openlit-swirlsearch-memsearch-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r26-r1090-seekdb-openlit-swirlsearch-memsearch.svg",
+      "repos": [
+        "oceanbase/seekdb",
+        "openlit/openlit",
+        "swirlai/swirl-search",
+        "zilliztech/memsearch"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1091,
+      "shift_date": "2026-12-07",
+      "shift_round": 27,
+      "zh": "workshops/github-trending-radar/docs/pinky-gentleshell-cocoindexcode-autoflow-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/pinky-gentleshell-cocoindexcode-autoflow-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r27-r1091-pinky-gentleshell-cocoindexcode-autoflow.svg",
+      "repos": [
+        "DIYgod/pinky",
+        "Gentleman-Programming/gentle-shell",
+        "cocoindex-io/cocoindex-code",
+        "pingcap/autoflow"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1092,
+      "shift_date": "2026-12-07",
+      "shift_round": 28,
+      "zh": "workshops/github-trending-radar/docs/moltis-compozy-agentfield-agentvault-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/moltis-compozy-agentfield-agentvault-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r28-r1092-moltis-compozy-agentfield-agentvault.svg",
+      "repos": [
+        "moltis-org/moltis",
+        "compozy/compozy",
+        "Agent-Field/agentfield",
+        "Infisical/agent-vault"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1093,
+      "shift_date": "2026-12-07",
+      "shift_round": 29,
+      "zh": "workshops/github-trending-radar/docs/cloudroom-ccsafetynet-agentset-powercontext-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/cloudroom-ccsafetynet-agentset-powercontext-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r29-r1093-cloudroom-ccsafetynet-agentset-powercontext.svg",
+      "repos": [
+        "davidondrej/cloudroom",
+        "kenryu42/cc-safety-net",
+        "agentset-ai/agentset",
+        "oceanbase/powercontext"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1094,
+      "shift_date": "2026-12-07",
+      "shift_round": 30,
+      "zh": "workshops/github-trending-radar/docs/matrixone-openadapt-reasonnetwork-adkjava-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/matrixone-openadapt-reasonnetwork-adkjava-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r30-r1094-matrixone-openadapt-reasonnetwork-adkjava.svg",
+      "repos": [
+        "matrixorigin/matrixone",
+        "OpenAdaptAI/OpenAdapt",
+        "reason-machines/reason-network",
+        "google/adk-java"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1095,
+      "shift_date": "2026-12-07",
+      "shift_round": 31,
+      "milestone": "R1095",
+      "zh": "workshops/github-trending-radar/docs/speckitty-dejavu-pixeltable-rivetagents-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/speckitty-dejavu-pixeltable-rivetagents-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r31-r1095-speckitty-dejavu-pixeltable-rivetagents.svg",
+      "repos": [
+        "spec-kitty/spec-kitty",
+        "vshulcz/deja-vu",
+        "pixeltable/pixeltable",
+        "rivet-dev/agents"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1096,
+      "shift_date": "2026-12-07",
+      "shift_round": 32,
+      "zh": "workshops/github-trending-radar/docs/adkjs-inkeepagents-takt-crit-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/adkjs-inkeepagents-takt-crit-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r32-r1096-adkjs-inkeepagents-takt-crit.svg",
+      "repos": [
+        "google/adk-js",
+        "inkeep/agents",
+        "nrslib/takt",
+        "tomasz-tomczyk/crit"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1097,
+      "shift_date": "2026-12-07",
+      "shift_round": 33,
+      "zh": "workshops/github-trending-radar/docs/cccc-reticle-embedanything-neo4jgraphrag-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/cccc-reticle-embedanything-neo4jgraphrag-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r33-r1097-cccc-reticle-embedanything-neo4jgraphrag.svg",
+      "repos": [
+        "ChesterRa/cccc",
+        "reticlehq/reticle",
+        "StarlightSearch/EmbedAnything",
+        "neo4j/neo4j-graphrag-python"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1098,
+      "shift_date": "2026-12-07",
+      "shift_round": 34,
+      "zh": "workshops/github-trending-radar/docs/autocontext-agentdock-moaiadk-agenui-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/autocontext-agentdock-moaiadk-agenui-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r34-r1098-autocontext-agentdock-moaiadk-agenui.svg",
+      "repos": [
+        "greyhaven-ai/autocontext",
+        "uvwt/agentdock",
+        "modu-ai/moai-adk",
+        "AGenUI/AGenUI"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1099,
+      "shift_date": "2026-12-07",
+      "shift_round": 35,
+      "zh": "workshops/github-trending-radar/docs/cezar-dshmnemon-cugaagent-searchcli-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/cezar-dshmnemon-cugaagent-searchcli-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r35-r1099-cezar-dshmnemon-cugaagent-searchcli.svg",
+      "repos": [
+        "open-mercato/cezar",
+        "omdsh-dev/dsh-mnemon",
+        "cuga-project/cuga-agent",
+        "volcengine/SearchCLI"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1100,
+      "shift_date": "2026-12-07",
+      "shift_round": 36,
+      "milestone": "R1100",
+      "zh": "workshops/github-trending-radar/docs/agentlandingzone-clawbench-browser4-auditpilot-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/agentlandingzone-clawbench-browser4-auditpilot-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r36-r1100-agentlandingzone-clawbench-browser4-auditpilot.svg",
+      "repos": [
+        "Azure/agent-landing-zone",
+        "TIGER-AI-Lab/ClawBench",
+        "platonai/Browser4",
+        "Ricky-7-Yan/intelligent-audit-system"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1101,
+      "shift_date": "2026-12-07",
+      "shift_round": 37,
+      "zh": "workshops/github-trending-radar/docs/moss-kernelimages-artex-lokimode-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/moss-kernelimages-artex-lokimode-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r37-r1101-moss-kernelimages-artex-lokimode.svg",
+      "repos": [
+        "usemoss/moss",
+        "kernel/kernel-images",
+        "failsafe-security/artex",
+        "asklokesh/loki-mode"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1102,
+      "shift_date": "2026-12-07",
+      "shift_round": 38,
+      "zh": "workshops/github-trending-radar/docs/curvine-openartifacts-comark-mcphubdesktop-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/curvine-openartifacts-comark-mcphubdesktop-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r38-r1102-curvine-openartifacts-comark-mcphubdesktop.svg",
+      "repos": [
+        "CurvineIO/curvine",
+        "openartifactsai/open-artifacts",
+        "comarkdown/comark",
+        "skrstop/MCPHub-Desktop"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1103,
+      "shift_date": "2026-12-07",
+      "shift_round": 39,
+      "zh": "workshops/github-trending-radar/docs/buggregator-chromemgo-dynamiq-fastembedrs-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/buggregator-chromemgo-dynamiq-fastembedrs-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r39-r1103-buggregator-chromemgo-dynamiq-fastembedrs.svg",
+      "repos": [
+        "buggregator/server",
+        "philippgille/chromem-go",
+        "dynamiq-ai/dynamiq",
+        "anush008/fastembed-rs"
+      ],
+      "tco_path_a_monthly_usd": 9500,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.95
+    },
+    {
+      "round": 1104,
+      "shift_date": "2026-12-07",
+      "shift_round": 40,
+      "zh": "workshops/github-trending-radar/docs/kody-lazymind-snostation-lingstack-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/kody-lazymind-snostation-lingstack-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r40-r1104-kody-lazymind-snostation-lingstack.svg",
+      "repos": [
+        "kody-hq/kody",
+        "LazyAGI/LazyMind",
+        "sno-ai/sno-station",
+        "ling-stack-org/ling-stack"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1105,
+      "shift_date": "2026-12-07",
+      "shift_round": 41,
+      "milestone": "R1105",
+      "zh": "workshops/github-trending-radar/docs/obelisk-agilerl-selfhostai-claweval-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/obelisk-agilerl-selfhostai-claweval-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r41-r1105-obelisk-agilerl-selfhostai-claweval.svg",
+      "repos": [
+        "tommy0103/obelisk",
+        "AgileRL/AgileRL",
+        "kossakovsky/selfhost-ai",
+        "claw-eval/claw-eval"
+      ],
+      "tco_path_a_monthly_usd": 9800,
+      "tco_path_b_monthly_usd": 2550,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.94
+    },
+    {
+      "round": 1106,
+      "shift_date": "2026-12-07",
+      "shift_round": 42,
+      "zh": "workshops/github-trending-radar/docs/agentsessions-cavemancode-citadel-cyrus-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/agentsessions-cavemancode-citadel-cyrus-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r42-r1106-agentsessions-cavemancode-citadel-cyrus.svg",
+      "repos": [
+        "jazzyalex/agent-sessions",
+        "caveman-ai/caveman-code",
+        "SethGammon/Citadel",
+        "cyrusagents/cyrus"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
+    },
+    {
+      "round": 1107,
+      "shift_date": "2026-12-07",
+      "shift_round": 43,
+      "zh": "workshops/github-trending-radar/docs/nuwax-codeaf-whip-pasteguard-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/nuwax-codeaf-whip-pasteguard-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r43-r1107-nuwax-codeaf-whip-pasteguard.svg",
+      "repos": [
+        "nuwax-ai/nuwax",
+        "Agent-Field/CodeAF",
+        "context-labs/whip",
+        "sgasser/pasteguard"
+      ],
+      "tco_path_a_monthly_usd": 9700,
+      "tco_path_b_monthly_usd": 2450,
+      "tco_path_c_monthly_usd": 300,
+      "tco_savings_pct": 96.91
+    },
+    {
+      "round": 1108,
+      "shift_date": "2026-12-07",
+      "shift_round": 44,
+      "zh": "workshops/github-trending-radar/docs/lcmx-pullboard-fablecut-trinity-selection-faq.md",
+      "en": "workshops/github-trending-radar/docs/lcmx-pullboard-fablecut-trinity-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-07-r44-r1108-lcmx-pullboard-fablecut-trinity.svg",
+      "repos": [
+        "electricsheephq/lcm-x",
+        "pullboard-dev/pullboard",
+        "ronak-create/FableCut",
+        "Abilityai/trinity"
+      ],
+      "tco_path_a_monthly_usd": 9600,
+      "tco_path_b_monthly_usd": 2400,
+      "tco_path_c_monthly_usd": 290,
+      "tco_savings_pct": 96.98
     }
   ],
   "fastest_rising_leaderboard_2026_11_09": {
