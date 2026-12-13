@@ -1,0 +1,3984 @@
+{
+  "audit_version": "3.0.0",
+  "generated_at_cst": "2026-12-13T23:05:00+08:00",
+  "raw_trending_html_evidence": {
+    "repo_path": "workshops/github-trending-radar/evidence/trending-daily-2026-12-13-raw.html",
+    "source_url": "https://github.com/trending?since=daily",
+    "scraped_at_cst": "2026-12-13T23:00:00+08:00",
+    "sha256_lf": "baf8d849a8f94ae3429ef4a6a56ab42e6784be624f0c12e1780c13e8e7942c4b"
+  },
+  "raw_track_b_search_api_evidence": {
+    "repo_path": "workshops/github-trending-radar/evidence/search-new-repos-2026-12-13-raw.json",
+    "source_query": "gh api search/repositories?q=created:>2026-11-29+stars:>50&sort=stars&order=desc&per_page=100",
+    "captured_at_cst": "2026-12-13T23:00:30+08:00",
+    "sha256_lf": "86871adb817e2bb717b1b5715a3aa13d10b2492525a3eeb2afebbe440d5a6c5b",
+    "metric_definition": "stars_per_day = round(stars_total / age_days); stars_today = not_measured"
+  },
+  "parsed_daily_trending_rows": [
+    {
+      "trending_rank": 1,
+      "full_name": "mksglu/context-mode",
+      "stars_today_measured": 1067,
+      "stars_total_in_trending_dom": 38553
+    },
+    {
+      "trending_rank": 2,
+      "full_name": "DietrichGebert/ponytail",
+      "stars_today_measured": 1323,
+      "stars_total_in_trending_dom": 211397
+    },
+    {
+      "trending_rank": 3,
+      "full_name": "cloudflare/security-audit-skill",
+      "stars_today_measured": 835,
+      "stars_total_in_trending_dom": 86723
+    },
+    {
+      "trending_rank": 4,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "stars_today_measured": 1651,
+      "stars_total_in_trending_dom": 11041
+    },
+    {
+      "trending_rank": 5,
+      "full_name": "koala73/worldmonitor",
+      "stars_today_measured": 606,
+      "stars_total_in_trending_dom": 93885
+    },
+    {
+      "trending_rank": 6,
+      "full_name": "KeygraphHQ/shannon",
+      "stars_today_measured": 78,
+      "stars_total_in_trending_dom": 53169
+    },
+    {
+      "trending_rank": 7,
+      "full_name": "AlexsJones/llmfit",
+      "stars_today_measured": 193,
+      "stars_total_in_trending_dom": 40040
+    },
+    {
+      "trending_rank": 8,
+      "full_name": "NousResearch/hermes-agent",
+      "stars_today_measured": 579,
+      "stars_total_in_trending_dom": 271437
+    },
+    {
+      "trending_rank": 9,
+      "full_name": "shiyu-coder/Kronos",
+      "stars_today_measured": 65,
+      "stars_total_in_trending_dom": 48919
+    },
+    {
+      "trending_rank": 10,
+      "full_name": "MervinPraison/PraisonAI",
+      "stars_today_measured": 27,
+      "stars_total_in_trending_dom": 10178
+    },
+    {
+      "trending_rank": 11,
+      "full_name": "antoniaci/blackbird",
+      "stars_today_measured": 61,
+      "stars_total_in_trending_dom": 10624
+    },
+    {
+      "trending_rank": 12,
+      "full_name": "abhinavxd/libredesk",
+      "stars_today_measured": 169,
+      "stars_total_in_trending_dom": 3903
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1126,
+      "shift_round": 1,
+      "shift_date": "2026-12-13",
+      "milestone": "R1126",
+      "topic_zh": "反过度设计编码精简技能（DietrichGebert/ponytail）、Cloudflare官方6阶段安全审计技能（cloudflare/security-audit-skill）、内置经验转技能循环的自演进智能体（NousResearch/hermes-agent）及单二进制自托管全渠道AI客服工作台（abhinavxd/libredesk）选型与集成架构FAQ",
+      "topic_en": "Anti-Overengineering Coding Skill (DietrichGebert/ponytail), Cloudflare Official 6-Phase Security Audit Skill (cloudflare/security-audit-skill), Self-Improving Skill-Synthesizing Agent Runtime (NousResearch/hermes-agent) & Single-Binary Omnichannel AI Helpdesk (abhinavxd/libredesk) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/ponytail-securityaudit-hermes-libredesk-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/ponytail-securityaudit-hermes-libredesk-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r1-r1126-ponytail-securityaudit-hermes-libredesk.svg",
+      "repos": [
+        {
+          "full_name": "DietrichGebert/ponytail",
+          "stars_total": 211397,
+          "forks": 12647,
+          "stars_today": 1323,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "stars_total": 86723,
+          "forks": 6285,
+          "stars_today": 835,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "NousResearch/hermes-agent",
+          "stars_total": 271437,
+          "forks": 62289,
+          "stars_today": 579,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "abhinavxd/libredesk",
+          "stars_total": 3903,
+          "forks": 455,
+          "stars_today": 169,
+          "provenance": "measured",
+          "license": "AGPL-3.0",
+          "language": "Go"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1127,
+      "shift_round": 2,
+      "shift_date": "2026-12-13",
+      "milestone": "R1127",
+      "topic_zh": "实时全球供应链与地缘风险MCP态势中心（koala73/worldmonitor）、无利用不报告的自主AI渗透测试器（KeygraphHQ/shannon）、单命令私有化大模型硬件容量选型器（AlexsJones/llmfit）及高监管行业离线可回退多智能体框架（MervinPraison/PraisonAI）选型与集成架构FAQ",
+      "topic_en": "Real-Time Global Risk & Supply-Chain MCP Dashboard (koala73/worldmonitor), Exploit-Proving Autonomous AI Pentester (KeygraphHQ/shannon), Hardware-Aware LLM Capacity Planner (AlexsJones/llmfit) & Offline Multi-Agent Framework for Regulated Teams (MervinPraison/PraisonAI) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/worldmonitor-shannon-llmfit-praisonai-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/worldmonitor-shannon-llmfit-praisonai-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r2-r1127-worldmonitor-shannon-llmfit-praisonai.svg",
+      "repos": [
+        {
+          "full_name": "koala73/worldmonitor",
+          "stars_total": 93885,
+          "forks": 14851,
+          "stars_today": 606,
+          "provenance": "measured",
+          "license": "AGPL-3.0",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "KeygraphHQ/shannon",
+          "stars_total": 53169,
+          "forks": 6323,
+          "stars_today": 78,
+          "provenance": "measured",
+          "license": "AGPL-3.0",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "AlexsJones/llmfit",
+          "stars_total": 40040,
+          "forks": 2668,
+          "stars_today": 193,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "MervinPraison/PraisonAI",
+          "stars_total": 10178,
+          "forks": 1808,
+          "stars_today": 27,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1128,
+      "shift_round": 3,
+      "shift_date": "2026-12-13",
+      "milestone": "R1128",
+      "topic_zh": "Warp声明式软件工厂规范（warpdotdev/open-factory-spec）、确定性并发与状态仿真测试引擎（anomalyco/tear）、夜间闲置Token额度自动构建器（erkamyaman/sleepytoken）及原生编译TypeScript终端UI框架（vercel-labs/tui）选型与集成架构FAQ",
+      "topic_en": "Declarative Software Factory Specification (warpdotdev/open-factory-spec), Deterministic Concurrency & Simulation Testing (anomalyco/tear), Overnight Unused-Token Backlog Scheduler (erkamyaman/sleepytoken) & Native-Compiled TypeScript Terminal UI (vercel-labs/tui) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/openfactoryspec-tear-sleepytoken-verceltui-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/openfactoryspec-tear-sleepytoken-verceltui-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r3-r1128-openfactoryspec-tear-sleepytoken-verceltui.svg",
+      "repos": [
+        {
+          "full_name": "warpdotdev/open-factory-spec",
+          "stars_total": 1184,
+          "forks": 78,
+          "stars_today": "not_measured",
+          "stars_per_day": 296,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Markdown"
+        },
+        {
+          "full_name": "anomalyco/tear",
+          "stars_total": 1714,
+          "forks": 46,
+          "stars_today": "not_measured",
+          "stars_per_day": 571,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "erkamyaman/sleepytoken",
+          "stars_total": 1150,
+          "forks": 108,
+          "stars_today": "not_measured",
+          "stars_per_day": 230,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "vercel-labs/tui",
+          "stars_total": 837,
+          "forks": 36,
+          "stars_today": "not_measured",
+          "stars_per_day": 93,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1129,
+      "shift_round": 4,
+      "shift_date": "2026-12-13",
+      "milestone": "R1129",
+      "topic_zh": "阿里千问代码同源视觉/文字/音频SVG引擎（QwenLM/Qwen-SVG）、端侧超实时流式完整歌曲生成模型（ACE-Music/ACE-Music-V1-Flash）、零SDK本地隐私面捕WebGL2 Live2D数字人工作台（Misakago/langcore-live2d-studio）及“音频界Three.js” Rust/WASM程序化配乐引擎（DominikScholz/walzer）选型与集成架构FAQ",
+      "topic_en": "Code-Unified Multimodal SVG Engine (QwenLM/Qwen-SVG), Real-Time Local Streaming Song Generator (ACE-Music/ACE-Music-V1-Flash), Zero-SDK WebGL2 Live2D Digital Human Studio (Misakago/langcore-live2d-studio) & Rust/WASM Programmatic Audio Engine (DominikScholz/walzer) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/qwensvg-acemusic-langcorelive2d-walzer-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/qwensvg-acemusic-langcorelive2d-walzer-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r4-r1129-qwensvg-acemusic-langcorelive2d-walzer.svg",
+      "repos": [
+        {
+          "full_name": "QwenLM/Qwen-SVG",
+          "stars_total": 3041,
+          "forks": 131,
+          "stars_today": "not_measured",
+          "stars_per_day": 608,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        },
+        {
+          "full_name": "ACE-Music/ACE-Music-V1-Flash",
+          "stars_total": 1746,
+          "forks": 138,
+          "stars_today": "not_measured",
+          "stars_per_day": 873,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "Misakago/langcore-live2d-studio",
+          "stars_total": 3036,
+          "forks": 343,
+          "stars_today": "not_measured",
+          "stars_per_day": 759,
+          "provenance": "measured",
+          "license": "AGPL-3.0",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "DominikScholz/walzer",
+          "stars_total": 773,
+          "forks": 64,
+          "stars_today": "not_measured",
+          "stars_per_day": 129,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1130,
+      "shift_round": 5,
+      "shift_date": "2026-12-13",
+      "milestone": "R1130 Milestone",
+      "topic_zh": "云端Web AI连本地仓OAuth 2.1远程MCP桥（mingzi206-gh/GemBridge）、macOS零弹窗后台任务子代理MCP（hejingzhouai/geminidock）、8分支并行配额容灾自托管多Agent中枢（coytx/gora）及交互式下钻代码盒与变更地图插件（papapitufo/atlas）选型与集成架构FAQ",
+      "topic_en": "OAuth 2.1 Remote MCP Bridge (mingzi206-gh/GemBridge), Zero-Popup macOS Background Subagent (hejingzhouai/geminidock), 8-Branch Self-Hosted Multi-Agent Orchestrator (coytx/gora) & Interactive Codebase Box Map Plugin (papapitufo/atlas) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/gembridge-geminidock-gora-atlas-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/gembridge-geminidock-gora-atlas-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r5-r1130-gembridge-geminidock-gora-atlas.svg",
+      "repos": [
+        {
+          "full_name": "mingzi206-gh/GemBridge",
+          "stars_total": 554,
+          "forks": 60,
+          "stars_today": "not_measured",
+          "stars_per_day": 79,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "hejingzhouai/geminidock",
+          "stars_total": 651,
+          "forks": 78,
+          "stars_today": "not_measured",
+          "stars_per_day": 651,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "coytx/gora",
+          "stars_total": 495,
+          "forks": 30,
+          "stars_today": "not_measured",
+          "stars_per_day": 62,
+          "provenance": "measured",
+          "license": "AGPL-3.0",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "papapitufo/atlas",
+          "stars_total": 725,
+          "forks": 52,
+          "stars_today": "not_measured",
+          "stars_per_day": 121,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1131,
+      "shift_round": 6,
+      "shift_date": "2026-12-13",
+      "milestone": "R1131",
+      "topic_zh": "Windows容器隔离与深度记忆图谱智能体（sarvarbekabdupattoyev/dictator-win）、编码智能体磁盘快照清道夫（sidharthrajaram/walle）、自托管WhatsApp多模型AI CRM（matheusmongarde/zapflow）及面向智能体编程的形式化契约语言（finiteloop/truss）选型与集成架构FAQ",
+      "topic_en": "Windows Hermes Agent with Deep Memory Graph (sarvarbekabdupattoyev/dictator-win), Local Coding-Agent Exhaust Cleaner (sidharthrajaram/walle), Self-Hosted WhatsApp Multi-Model AI CRM (matheusmongarde/zapflow) & Contract-Verified Agent Programming Language (finiteloop/truss) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/dictatorwin-walle-zapflow-truss-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/dictatorwin-walle-zapflow-truss-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r6-r1131-dictatorwin-walle-zapflow-truss.svg",
+      "repos": [
+        {
+          "full_name": "sarvarbekabdupattoyev/dictator-win",
+          "stars_total": 828,
+          "forks": 8,
+          "stars_today": "not_measured",
+          "stars_per_day": 83,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "sidharthrajaram/walle",
+          "stars_total": 628,
+          "forks": 57,
+          "stars_today": "not_measured",
+          "stars_per_day": 52,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Swift"
+        },
+        {
+          "full_name": "matheusmongarde/zapflow",
+          "stars_total": 535,
+          "forks": 165,
+          "stars_today": "not_measured",
+          "stars_per_day": 45,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "finiteloop/truss",
+          "stars_total": 915,
+          "forks": 63,
+          "stars_today": "not_measured",
+          "stars_per_day": 70,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Rust"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1132,
+      "shift_round": 7,
+      "shift_date": "2026-12-13",
+      "milestone": "R1132",
+      "topic_zh": "光学对齐校验图标设计技能（Jaksenc/icon-design）、原生透明分层与8K视觉资产SDK（bunnymarcus/nano-banana-3-api）、零形变RGBA 60帧2.5D视差短视频技能（maobao-ai/banana3-25d-parallax）及端侧自适应视差WebComponent（antfu/img-auto-parallax）选型与集成架构FAQ",
+      "topic_en": "Optical-Verified UI Icon Design Skill (Jaksenc/icon-design), Multi-Layer RGBA & 8K Asset SDK (bunnymarcus/nano-banana-3-api), Zero-Morphing 60fps 2.5D Parallax Video Skill (maobao-ai/banana3-25d-parallax) & On-Device Parallax WebComponent (antfu/img-auto-parallax) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/icondesign-nanobanana3-banana3parallax-imgautoparallax-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/icondesign-nanobanana3-banana3parallax-imgautoparallax-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r7-r1132-icondesign-nanobanana3-banana3parallax-imgautoparallax.svg",
+      "repos": [
+        {
+          "full_name": "Jaksenc/icon-design",
+          "stars_total": 720,
+          "forks": 44,
+          "stars_today": "not_measured",
+          "stars_per_day": 180,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "bunnymarcus/nano-banana-3-api",
+          "stars_total": 804,
+          "forks": 134,
+          "stars_today": "not_measured",
+          "stars_per_day": 161,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "maobao-ai/banana3-25d-parallax",
+          "stars_total": 1071,
+          "forks": 111,
+          "stars_today": "not_measured",
+          "stars_per_day": 268,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "antfu/img-auto-parallax",
+          "stars_total": 1084,
+          "forks": 50,
+          "stars_today": "not_measured",
+          "stars_per_day": 83,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1133,
+      "shift_round": 8,
+      "shift_date": "2026-12-13",
+      "milestone": "R1133",
+      "topic_zh": "金融K线时序基座大模型（shiyu-coder/Kronos）、10级50公式零幻觉量化数学库（51bodila/quant-trading-math）、内置多空辩论委员会的智能体交易工作台（51bodila/awesome-chatgpt-trading）及跨600+平台反欺诈KYC尽调引擎（antoniaci/blackbird）选型与集成架构FAQ",
+      "topic_en": "Financial K-Line Foundation Model (shiyu-coder/Kronos), 50-Formula Verified Quant Math Library (51bodila/quant-trading-math), Bull-vs-Bear Multi-Agent Trading Workbench (51bodila/awesome-chatgpt-trading) & 600-Platform KYC/OSINT Engine (antoniaci/blackbird) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/kronos-quantmath-chatgpttrading-blackbird-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/kronos-quantmath-chatgpttrading-blackbird-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r8-r1133-kronos-quantmath-chatgpttrading-blackbird.svg",
+      "repos": [
+        {
+          "full_name": "shiyu-coder/Kronos",
+          "stars_total": 48919,
+          "forks": 8116,
+          "stars_today": 65,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "51bodila/quant-trading-math",
+          "stars_total": 3718,
+          "forks": 832,
+          "stars_today": "not_measured",
+          "stars_per_day": 930,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "51bodila/awesome-chatgpt-trading",
+          "stars_total": 963,
+          "forks": 109,
+          "stars_today": "not_measured",
+          "stars_per_day": 482,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        },
+        {
+          "full_name": "antoniaci/blackbird",
+          "stars_total": 10624,
+          "forks": 1584,
+          "stars_today": 61,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1134,
+      "shift_round": 9,
+      "shift_date": "2026-12-13",
+      "milestone": "R1134",
+      "topic_zh": "字节级溯源二进制安全审计MCP（sai2fast/zword）、10ms预编译防作弊Rust编码护栏（agnogad/ohmyrust）、降84% CPU的实时人声降噪引擎（suyash-singh101/fast-dpdfnet）及带步进快照的Blender AI桥（liebridunin1973/meshmuse）选型与集成架构FAQ",
+      "topic_en": "Byte-Backed Binary Reverse-Engineering MCP (sai2fast/zword), 10ms Pre-Compile Rust AI Guardrail (agnogad/ohmyrust), -84% CPU Real-Time Voice Denoiser (suyash-singh101/fast-dpdfnet) & Checkpointed Blender MCP Bridge (liebridunin1973/meshmuse) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/zword-ohmyrust-fastdpdfnet-meshmuse-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/zword-ohmyrust-fastdpdfnet-meshmuse-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r9-r1134-zword-ohmyrust-fastdpdfnet-meshmuse.svg",
+      "repos": [
+        {
+          "full_name": "sai2fast/zword",
+          "stars_total": 2738,
+          "forks": 340,
+          "stars_today": "not_measured",
+          "stars_per_day": 456,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Rust"
+        },
+        {
+          "full_name": "agnogad/ohmyrust",
+          "stars_total": 517,
+          "forks": 39,
+          "stars_today": "not_measured",
+          "stars_per_day": 65,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "suyash-singh101/fast-dpdfnet",
+          "stars_total": 723,
+          "forks": 59,
+          "stars_today": "not_measured",
+          "stars_per_day": 90,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "liebridunin1973/meshmuse",
+          "stars_total": 1439,
+          "forks": 24,
+          "stars_today": "not_measured",
+          "stars_per_day": 206,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1135,
+      "shift_round": 10,
+      "shift_date": "2026-12-13",
+      "milestone": "R1135 Milestone",
+      "topic_zh": "提速89倍纯Rust无头3D建模MCP（wrong-nebula/sculta）、单命令端侧离线大模型调优器（51bodila/all-uncensored-ai）、港大万物游戏化交互实训引擎（HKUDS/Game-Anything）及纯本地数据驻留AI学习副驾（Donglai-Wang/scholar-board）选型与集成架构FAQ",
+      "topic_en": "89x Faster Pure-Rust Headless 3D B-Rep MCP (wrong-nebula/sculta), One-Command Offline Ollama Auto-Tuner (51bodila/all-uncensored-ai), Gamified Interactive Training Agent (HKUDS/Game-Anything) & Local-First LMS Study Copilot (Donglai-Wang/scholar-board) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/sculta-alluncensoredai-gameanything-scholarboard-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/sculta-alluncensoredai-gameanything-scholarboard-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r10-r1135-sculta-alluncensoredai-gameanything-scholarboard.svg",
+      "repos": [
+        {
+          "full_name": "wrong-nebula/sculta",
+          "stars_total": 22375,
+          "forks": 1740,
+          "stars_today": "not_measured",
+          "stars_per_day": 2034,
+          "provenance": "measured",
+          "license": "GPL-3.0",
+          "language": "Rust"
+        },
+        {
+          "full_name": "51bodila/all-uncensored-ai",
+          "stars_total": 6084,
+          "forks": 620,
+          "stars_today": "not_measured",
+          "stars_per_day": 2028,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "HKUDS/Game-Anything",
+          "stars_total": 6881,
+          "forks": 656,
+          "stars_today": "not_measured",
+          "stars_per_day": 983,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "Donglai-Wang/scholar-board",
+          "stars_total": 624,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 48,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1136,
+      "shift_round": 11,
+      "shift_date": "2026-12-13",
+      "milestone": "R1136",
+      "topic_zh": "23ms免Root纯Go进程内Linux/OCI容器沙箱（goccy/go-linux）、0.5MB Tailscale原生远程桌面与CUA技能（LewisOrton/tailremote）、原生Rust智能体项目看板（igorsyrbu/openboard）及Windows 11灵动岛文件/剪贴板中转台（Rover1218/PixelPerch）选型与集成架构FAQ",
+      "topic_en": "23ms Rootless In-Process Go Linux/OCI Sandbox (goccy/go-linux), 0.5MB Tailscale Native Remote Desktop CUA (LewisOrton/tailremote), Native Rust Agent Kanban (igorsyrbu/openboard) & Windows 11 Dynamic Island Shelf (Rover1218/PixelPerch) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/golinux-tailremote-openboard-pixelperch-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/golinux-tailremote-openboard-pixelperch-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r11-r1136-golinux-tailremote-openboard-pixelperch.svg",
+      "repos": [
+        {
+          "full_name": "goccy/go-linux",
+          "stars_total": 495,
+          "forks": 10,
+          "stars_today": "not_measured",
+          "stars_per_day": 38,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Go"
+        },
+        {
+          "full_name": "LewisOrton/tailremote",
+          "stars_total": 806,
+          "forks": 82,
+          "stars_today": "not_measured",
+          "stars_per_day": 73,
+          "provenance": "measured",
+          "license": "AGPL-3.0",
+          "language": "C"
+        },
+        {
+          "full_name": "igorsyrbu/openboard",
+          "stars_total": 488,
+          "forks": 116,
+          "stars_today": "not_measured",
+          "stars_per_day": 49,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "Rover1218/PixelPerch",
+          "stars_total": 698,
+          "forks": 57,
+          "stars_today": "not_measured",
+          "stars_per_day": 116,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1137,
+      "shift_round": 12,
+      "shift_date": "2026-12-13",
+      "milestone": "R1137",
+      "topic_zh": "选区锁定零误伤Blender AI局部编辑插件（onuncapca1973/patchmind-free-api-for-blender）、一键四边面重拓扑引擎（righrasliastif1987/quadsmith）、十万级CC0合规3D资产与材质库（bigedpauprof1983/commonvault）及630种程序化3D影片风格库（petergpt/cpp-3d-styles）选型与集成架构FAQ",
+      "topic_en": "Region-Locked Blender AI Editor (onuncapca1973/patchmind-free-api-for-blender), One-Click Quad Topology Remesher (righrasliastif1987/quadsmith), 100k+ CC0/CC-BY Open Asset Vault (bigedpauprof1983/commonvault) & 630 Programmatic C++ 3D Film Styles (petergpt/cpp-3d-styles) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/patchmind-quadsmith-commonvault-cpp3dstyles-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/patchmind-quadsmith-commonvault-cpp3dstyles-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r12-r1137-patchmind-quadsmith-commonvault-cpp3dstyles.svg",
+      "repos": [
+        {
+          "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+          "stars_total": 716,
+          "forks": 8,
+          "stars_today": "not_measured",
+          "stars_per_day": 119,
+          "provenance": "measured",
+          "license": "GPL-3.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "righrasliastif1987/quadsmith",
+          "stars_total": 696,
+          "forks": 9,
+          "stars_today": "not_measured",
+          "stars_per_day": 116,
+          "provenance": "measured",
+          "license": "GPL-3.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "bigedpauprof1983/commonvault",
+          "stars_total": 680,
+          "forks": 9,
+          "stars_today": "not_measured",
+          "stars_per_day": 113,
+          "provenance": "measured",
+          "license": "GPL-3.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "petergpt/cpp-3d-styles",
+          "stars_total": 963,
+          "forks": 90,
+          "stars_today": "not_measured",
+          "stars_per_day": 482,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "C++"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1138,
+      "shift_round": 13,
+      "shift_date": "2026-12-13",
+      "milestone": "R1138",
+      "topic_zh": "口播人后大字与圆窗关系图视频技能（sakuraoxo-clio/weiyu-vibevideo-skills）、多机位定妆锚点与MAGI-2叙事短片技能（10291124jcjc-dotcom/guiji-wedding-mv）、45组件无障碍React 19风格化UI库（bruceblay/materia-ui）及Typst双语互动AI教材模板（aporiafox/AI-Xue）选型与集成架构FAQ",
+      "topic_en": "Talking-Head Video Packaging Skills (sakuraoxo-clio/weiyu-vibevideo-skills), Multi-Shot Anchored MAGI-2 MV Workflow (10291124jcjc-dotcom/guiji-wedding-mv), 45-Component React 19 UI Library (bruceblay/materia-ui) & Bilingual Typst AI Textbook Pipeline (aporiafox/AI-Xue) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/vibevideo-guijimv-materiaui-aixue-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/vibevideo-guijimv-materiaui-aixue-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r13-r1138-vibevideo-guijimv-materiaui-aixue.svg",
+      "repos": [
+        {
+          "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+          "stars_total": 526,
+          "forks": 78,
+          "stars_today": "not_measured",
+          "stars_per_day": 66,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "10291124jcjc-dotcom/guiji-wedding-mv",
+          "stars_total": 499,
+          "forks": 80,
+          "stars_today": "not_measured",
+          "stars_per_day": 83,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Markdown"
+        },
+        {
+          "full_name": "bruceblay/materia-ui",
+          "stars_total": 706,
+          "forks": 24,
+          "stars_today": "not_measured",
+          "stars_per_day": 101,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "aporiafox/AI-Xue",
+          "stars_total": 901,
+          "forks": 110,
+          "stars_today": "not_measured",
+          "stars_per_day": 100,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Typst"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1139,
+      "shift_round": 14,
+      "shift_date": "2026-12-13",
+      "milestone": "R1139",
+      "topic_zh": "长周期3D世界通用智能体（LumineResearch/Lumine2）、实时机器人控制智能体后训练框架（roboterax/Fast-RUA）、Meta循环前馈三维重建引擎（facebookresearch/loopmap）及单张8GB显卡全流程端侧小模型（luka0x12/Lyra）选型与集成架构FAQ",
+      "topic_en": "Long-Horizon 3D World Agent (LumineResearch/Lumine2), Real-Time Robot-Use Agent Post-Training (roboterax/Fast-RUA), Meta FAIR Looped Transformer SfM (facebookresearch/loopmap) & Single-8GB-GPU End-to-End SLM Pipeline (luka0x12/Lyra) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/lumine2-fastrua-loopmap-lyra-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/lumine2-fastrua-loopmap-lyra-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r14-r1139-lumine2-fastrua-loopmap-lyra.svg",
+      "repos": [
+        {
+          "full_name": "LumineResearch/Lumine2",
+          "stars_total": 2123,
+          "forks": 265,
+          "stars_today": "not_measured",
+          "stars_per_day": 163,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "roboterax/Fast-RUA",
+          "stars_total": 633,
+          "forks": 31,
+          "stars_today": "not_measured",
+          "stars_per_day": 63,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "facebookresearch/loopmap",
+          "stars_total": 642,
+          "forks": 29,
+          "stars_today": "not_measured",
+          "stars_per_day": 71,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        },
+        {
+          "full_name": "luka0x12/Lyra",
+          "stars_total": 1974,
+          "forks": 248,
+          "stars_today": "not_measured",
+          "stars_per_day": 179,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1140,
+      "shift_round": 15,
+      "shift_date": "2026-12-13",
+      "milestone": "R1140 Milestone!",
+      "topic_zh": "LLaMA-3全栈中文训练与微调指南（l0K1ngg/how-to-train-your-gpt-zh）、神经网络权重空间基础模型（weightspacelabs/theta）、Claude Code爆款AI短片十步工业流（zahT3/china）及26模块可运行系统设计沙箱（mannietech15/system-design-mastery）选型与集成架构FAQ",
+      "topic_en": "Chinese LLaMA-3 Training & Alignment Guide (l0K1ngg/how-to-train-your-gpt-zh), Weight-Space Foundation Model (weightspacelabs/theta), Claude Code 10-Step AI Film Workflow (zahT3/china) & 26-Module Runnable System Design Sandbox (mannietech15/system-design-mastery) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/traingptzh-theta-chinafilm-sysdesign-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/traingptzh-theta-chinafilm-sysdesign-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r15-r1140-traingptzh-theta-chinafilm-sysdesign.svg",
+      "repos": [
+        {
+          "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+          "stars_total": 720,
+          "forks": 58,
+          "stars_today": "not_measured",
+          "stars_per_day": 60,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Jupyter Notebook"
+        },
+        {
+          "full_name": "weightspacelabs/theta",
+          "stars_total": 734,
+          "forks": 80,
+          "stars_today": "not_measured",
+          "stars_per_day": 147,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "zahT3/china",
+          "stars_total": 491,
+          "forks": 67,
+          "stars_today": "not_measured",
+          "stars_per_day": 55,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "mannietech15/system-design-mastery",
+          "stars_total": 483,
+          "forks": 132,
+          "stars_today": "not_measured",
+          "stars_per_day": 37,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1141,
+      "shift_round": 16,
+      "shift_date": "2026-12-13",
+      "milestone": "R1141",
+      "topic_zh": "12语言渐进式对账重写Go引擎（boracomet/go-anything）、自托管企微/微信Agent推送网关（xuliang2024/wechat-notify-agent）、盲审对标论文与架构校准器（mikutyan4/P-Accept）及<9ms纯ONNX实时人声分离引擎（vovanphuc/HarmoChrono）选型与集成架构FAQ",
+      "topic_en": "Step-by-Step Verified Go Rewriter (boracomet/go-anything), Self-Hosted WeCom/WeChat Agent Push Gateway (xuliang2024/wechat-notify-agent), Blind Peer-Anchored Paper/Architecture Calibrator (mikutyan4/P-Accept) & <9ms Pure-ONNX Real-Time Voice Isolator (vovanphuc/HarmoChrono) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/goanything-wechatnotify-paccept-harmochrono-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/goanything-wechatnotify-paccept-harmochrono-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r16-r1141-goanything-wechatnotify-paccept-harmochrono.svg",
+      "repos": [
+        {
+          "full_name": "boracomet/go-anything",
+          "stars_total": 472,
+          "forks": 40,
+          "stars_today": "not_measured",
+          "stars_per_day": 43,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Go"
+        },
+        {
+          "full_name": "xuliang2024/wechat-notify-agent",
+          "stars_total": 461,
+          "forks": 62,
+          "stars_today": "not_measured",
+          "stars_per_day": 35,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "mikutyan4/P-Accept",
+          "stars_total": 521,
+          "forks": 32,
+          "stars_today": "not_measured",
+          "stars_per_day": 104,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "vovanphuc/HarmoChrono",
+          "stars_total": 475,
+          "forks": 79,
+          "stars_today": "not_measured",
+          "stars_per_day": 79,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1142,
+      "shift_round": 17,
+      "shift_date": "2026-12-13",
+      "milestone": "R1142",
+      "topic_zh": "浏览器单图3D环绕重打光引擎（xikhar/playbanana3）、裸K线深度推理量化投研台（MobiusQuant/MobiusDM-Console）、受限沙箱热驻留无头Blender（anomalyco/baku）及数据驱动年度账单视频技能（Butter-Creatives/wrap-anything）选型与集成架构FAQ",
+      "topic_en": "Browser Single-Image 3D Relighting Engine (xikhar/playbanana3), Raw K-Line Deep-Think Quant Workbench (MobiusQuant/MobiusDM-Console), Confined-JS Headless Blender Daemon (anomalyco/baku) & Wrapped-Style Data Video Skill (Butter-Creatives/wrap-anything) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/playbanana3-mobiusdm-baku-wrapanything-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/playbanana3-mobiusdm-baku-wrapanything-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r17-r1142-playbanana3-mobiusdm-baku-wrapanything.svg",
+      "repos": [
+        {
+          "full_name": "xikhar/playbanana3",
+          "stars_total": 421,
+          "forks": 44,
+          "stars_today": "not_measured",
+          "stars_per_day": 84,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "MobiusQuant/MobiusDM-Console",
+          "stars_total": 412,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 32,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "anomalyco/baku",
+          "stars_total": 402,
+          "forks": 24,
+          "stars_today": "not_measured",
+          "stars_per_day": 80,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Rust"
+        },
+        {
+          "full_name": "Butter-Creatives/wrap-anything",
+          "stars_total": 398,
+          "forks": 149,
+          "stars_today": "not_measured",
+          "stars_per_day": 31,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "HTML"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1143,
+      "shift_round": 18,
+      "shift_date": "2026-12-13",
+      "milestone": "R1143",
+      "topic_zh": "单图编译WebGPU Live2D管线（pengx17/live2d-forge）、受控确认的Agent主动学习技能（shuo4476-ship-it/muse-active-learning）、视频逆向反推与662代码视频技能包（zhenbai123/GPT-code-video-skills）及100+频道风格纯代码科普视频（kaomei/explainer-video）选型与集成架构FAQ",
+      "topic_en": "Single-Image-to-Live2D WebGPU Compiler (pengx17/live2d-forge), Human-Confirmed Agent Active-Learning Skill (shuo4476-ship-it/muse-active-learning), Video Reverse-Engineering & 662 Code-Video Skills (zhenbai123/GPT-code-video-skills) & 100+ Channel Pure-Code Explainer Video Skill (kaomei/explainer-video) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/live2dforge-muselearn-gptvideoskills-explainervideo-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/live2dforge-muselearn-gptvideoskills-explainervideo-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r18-r1143-live2dforge-muselearn-gptvideoskills-explainervideo.svg",
+      "repos": [
+        {
+          "full_name": "pengx17/live2d-forge",
+          "stars_total": 398,
+          "forks": 39,
+          "stars_today": "not_measured",
+          "stars_per_day": 36,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "shuo4476-ship-it/muse-active-learning",
+          "stars_total": 384,
+          "forks": 40,
+          "stars_today": "not_measured",
+          "stars_per_day": 55,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Markdown"
+        },
+        {
+          "full_name": "zhenbai123/GPT-code-video-skills",
+          "stars_total": 400,
+          "forks": 49,
+          "stars_today": "not_measured",
+          "stars_per_day": 400,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "kaomei/explainer-video",
+          "stars_total": 384,
+          "forks": 59,
+          "stars_today": "not_measured",
+          "stars_per_day": 55,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "HTML"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1144,
+      "shift_round": 19,
+      "shift_date": "2026-12-13",
+      "milestone": "R1144",
+      "topic_zh": "多屏UI设计系统本地MCP工作台（xintu1314/screenbench）、零依赖手绘草图SVG匹配引擎（antfu/sketch-svg-match）、单二进制Rust全球地理编码引擎（marselnenaj/tachyon）及跨异构数据库实时CDC同步平台（motease/tibridge-ce）选型与集成架构FAQ",
+      "topic_en": "Multi-Screen UI Design MCP Workbench (xintu1314/screenbench), Zero-Dependency Sketch-to-SVG Matcher (antfu/sketch-svg-match), Single-Binary Rust World Geocoder (marselnenaj/tachyon) & Heterogeneous Database CDC Platform (motease/tibridge-ce) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/screenbench-sketchsvg-tachyon-tibridge-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/screenbench-sketchsvg-tachyon-tibridge-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r19-r1144-screenbench-sketchsvg-tachyon-tibridge.svg",
+      "repos": [
+        {
+          "full_name": "xintu1314/screenbench",
+          "stars_total": 366,
+          "forks": 55,
+          "stars_today": "not_measured",
+          "stars_per_day": 28,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "HTML"
+        },
+        {
+          "full_name": "antfu/sketch-svg-match",
+          "stars_total": 367,
+          "forks": 17,
+          "stars_today": "not_measured",
+          "stars_per_day": 92,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "marselnenaj/tachyon",
+          "stars_total": 374,
+          "forks": 35,
+          "stars_today": "not_measured",
+          "stars_per_day": 94,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "motease/tibridge-ce",
+          "stars_total": 387,
+          "forks": 17,
+          "stars_today": "not_measured",
+          "stars_per_day": 43,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Go"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1145,
+      "shift_round": 20,
+      "shift_date": "2026-12-13",
+      "milestone": "R1145 Milestone!",
+      "topic_zh": "提示词与智能体软件工程实战指南（O2eg/prompt-and-agent-engineering）、跨会话记住计划并主动跟进的容器（hi-harness/hi-harness）、全球84家AI API网关比价榜单（lmdk321321/AI-API-Gateway-Rankings）及全渠道IM聚合Go MCP（ConnectChats/ConnectChats）选型与集成架构FAQ",
+      "topic_en": "Prompt & Agentic Software Engineering Guide (O2eg/prompt-and-agent-engineering), Proactive Plan-Tracking Agent Layer (hi-harness/hi-harness), 84-Provider AI API Gateway Rankings (lmdk321321/AI-API-Gateway-Rankings) & Multi-IM Go MCP Server (ConnectChats/ConnectChats) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/promptagenteng-hiharness-apigatewayrank-connectchats-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/promptagenteng-hiharness-apigatewayrank-connectchats-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r20-r1145-promptagenteng-hiharness-apigatewayrank-connectchats.svg",
+      "repos": [
+        {
+          "full_name": "O2eg/prompt-and-agent-engineering",
+          "stars_total": 375,
+          "forks": 2,
+          "stars_today": "not_measured",
+          "stars_per_day": 125,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "hi-harness/hi-harness",
+          "stars_total": 366,
+          "forks": 74,
+          "stars_today": "not_measured",
+          "stars_per_day": 28,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+          "stars_total": 362,
+          "forks": 25,
+          "stars_today": "not_measured",
+          "stars_per_day": 181,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "HTML"
+        },
+        {
+          "full_name": "ConnectChats/ConnectChats",
+          "stars_total": 261,
+          "forks": 14,
+          "stars_today": "not_measured",
+          "stars_per_day": 26,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Go"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1146,
+      "shift_round": 21,
+      "shift_date": "2026-12-13",
+      "milestone": "R1146",
+      "topic_zh": "极简PyTorch JEPA与潜空间世界模型（HappyFox001/CleanJepa）、代码生成视频可验证递归自改进（Steller-Chen/VideoRSI-code）、商汤实时流式交互数字人（OpenSenseNova/SenseNova-Realita）及240+模型自托管多模态工作台（synvia-corp/Open-Higgsfield）选型与集成架构FAQ",
+      "topic_en": "Minimal PyTorch JEPA & Latent World Models (HappyFox001/CleanJepa), Verifiable Self-Improvement for Code-to-Video (Steller-Chen/VideoRSI-code), Real-Time Streaming Digital Humans (OpenSenseNova/SenseNova-Realita) & 240+ Model Self-Hosted Multimodal Studio (synvia-corp/Open-Higgsfield) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/cleanjepa-videorsi-sensenovarealita-openhiggsfield-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/cleanjepa-videorsi-sensenovarealita-openhiggsfield-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r21-r1146-cleanjepa-videorsi-sensenovarealita-openhiggsfield.svg",
+      "repos": [
+        {
+          "full_name": "HappyFox001/CleanJepa",
+          "stars_total": 484,
+          "forks": 55,
+          "stars_today": "not_measured",
+          "stars_per_day": 37,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Steller-Chen/VideoRSI-code",
+          "stars_total": 344,
+          "forks": 6,
+          "stars_today": "not_measured",
+          "stars_per_day": 26,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "OpenSenseNova/SenseNova-Realita",
+          "stars_total": 306,
+          "forks": 21,
+          "stars_today": "not_measured",
+          "stars_per_day": 28,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "synvia-corp/Open-Higgsfield",
+          "stars_total": 291,
+          "forks": 69,
+          "stars_today": "not_measured",
+          "stars_per_day": 32,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1147,
+      "shift_round": 22,
+      "shift_date": "2026-12-13",
+      "milestone": "R1147",
+      "topic_zh": "Google Search Console审计技能（Ryze-AI-Adgent/seo-skills）、Google Ads买量与PMax优化技能（Ryze-AI-Adgent/google-ads-skills）、Shopify经营分析MCP（Ryze-AI-Adgent/shopify-mcp）及无UTM暗社交时序归因技能（sarwarner/dark-social-attribution）选型与集成架构FAQ",
+      "topic_en": "Google Search Console SEO Skills (Ryze-AI-Adgent/seo-skills), Google Ads & PMax Audit Skills (Ryze-AI-Adgent/google-ads-skills), Shopify Analytics MCP (Ryze-AI-Adgent/shopify-mcp) & Dark Social Time-Series Attribution (sarwarner/dark-social-attribution) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/seoskills-googleadsskills-shopifymcp-darksocial-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/seoskills-googleadsskills-shopifymcp-darksocial-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r22-r1147-seoskills-googleadsskills-shopifymcp-darksocial.svg",
+      "repos": [
+        {
+          "full_name": "Ryze-AI-Adgent/seo-skills",
+          "stars_total": 286,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 29,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/google-ads-skills",
+          "stars_total": 274,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 27,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/shopify-mcp",
+          "stars_total": 272,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 27,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "sarwarner/dark-social-attribution",
+          "stars_total": 280,
+          "forks": 24,
+          "stars_today": "not_measured",
+          "stars_per_day": 35,
+          "provenance": "measured",
+          "license": "Unlicense",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1148,
+      "shift_round": 23,
+      "shift_date": "2026-12-13",
+      "milestone": "R1148",
+      "topic_zh": "本地优先AI UGC广告工坊（machina-exm/machinas-ugc-studio）、参考引导视频配乐与对白混音技能（bmz404/ReelCue）、单图转电影级Three.js场景技能（michaelheina/threejs-cinematic-skill-for-agents）及免Blender对话式3D绑骨工作台（lurkar/just-add-z）选型与集成架构FAQ",
+      "topic_en": "Local-First AI UGC Ad Studio (machina-exm/machinas-ugc-studio), Reference-Guided Video Scoring & Mixing Skill (bmz404/ReelCue), Cinematic Three.js Scene Skill (michaelheina/threejs-cinematic-skill-for-agents) & Blender-Free /3d Character Workspace (lurkar/just-add-z) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/ugcstudio-reelcue-threejscinematic-justaddz-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/ugcstudio-reelcue-threejscinematic-justaddz-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r23-r1148-ugcstudio-reelcue-threejscinematic-justaddz.svg",
+      "repos": [
+        {
+          "full_name": "machina-exm/machinas-ugc-studio",
+          "stars_total": 254,
+          "forks": 61,
+          "stars_today": "not_measured",
+          "stars_per_day": 42,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "bmz404/ReelCue",
+          "stars_total": 243,
+          "forks": 36,
+          "stars_today": "not_measured",
+          "stars_per_day": 24,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "michaelheina/threejs-cinematic-skill-for-agents",
+          "stars_total": 287,
+          "forks": 36,
+          "stars_today": "not_measured",
+          "stars_per_day": 32,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "lurkar/just-add-z",
+          "stars_total": 235,
+          "forks": 38,
+          "stars_today": "not_measured",
+          "stars_per_day": 39,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1149,
+      "shift_round": 24,
+      "shift_date": "2026-12-13",
+      "milestone": "R1149",
+      "topic_zh": "受保护无状态MCP与远程工作台（ssesweb/local-mcp）、三体多Agent配额监工台（AFangTeam/TriBody-Agents）、VS Code远程SSH续接插件（AllWorldIT/omp-pilot）及6级自动回退免登录X情报套件（Jonnyhlkw/muse-xkit）选型与集成架构FAQ",
+      "topic_en": "Guarded Stateless LocalMCP Workbench (ssesweb/local-mcp), TriBody Multi-Agent Quota Cockpit (AFangTeam/TriBody-Agents), VS Code Remote Oh-My-Pi Extension (AllWorldIT/omp-pilot) & 6-Stage Fallback X Intelligence Toolkit (Jonnyhlkw/muse-xkit) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/localmcp-tribodyagents-omppilot-musexkit-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/localmcp-tribodyagents-omppilot-musexkit-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r24-r1149-localmcp-tribodyagents-omppilot-musexkit.svg",
+      "repos": [
+        {
+          "full_name": "ssesweb/local-mcp",
+          "stars_total": 212,
+          "forks": 27,
+          "stars_today": "not_measured",
+          "stars_per_day": 21,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "AFangTeam/TriBody-Agents",
+          "stars_total": 222,
+          "forks": 19,
+          "stars_today": "not_measured",
+          "stars_per_day": 44,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "AllWorldIT/omp-pilot",
+          "stars_total": 241,
+          "forks": 12,
+          "stars_today": "not_measured",
+          "stars_per_day": 19,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "Jonnyhlkw/muse-xkit",
+          "stars_total": 339,
+          "forks": 30,
+          "stars_today": "not_measured",
+          "stars_per_day": 113,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1150,
+      "shift_round": 25,
+      "shift_date": "2026-12-13",
+      "milestone": "R1150 Milestone!",
+      "topic_zh": "Meta 5模态通用脑科学基础模型（facebookresearch/universal-brain）、离线词盲小波论文AI检测器（chengqing198-lang/paper-ai-detector）、LLM推理优化知识库与只读API（lxe/inference-optimization）及科学发现递归自改进体系（TaoJinkai/Awesome-RSI4Science）选型与集成架构FAQ",
+      "topic_en": "Meta 5-Modality Universal Brain Model (facebookresearch/universal-brain), Offline Lexicon-Blind Paper AI Detector (chengqing198-lang/paper-ai-detector), LLM Inference Optimization Library (lxe/inference-optimization) & Recursive Self-Improvement for Science (TaoJinkai/Awesome-RSI4Science) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/universalbrain-paperaidetector-infopt-rsi4science-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/universalbrain-paperaidetector-infopt-rsi4science-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r25-r1150-universalbrain-paperaidetector-infopt-rsi4science.svg",
+      "repos": [
+        {
+          "full_name": "facebookresearch/universal-brain",
+          "stars_total": 1531,
+          "forks": 207,
+          "stars_today": "not_measured",
+          "stars_per_day": 383,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Jupyter Notebook"
+        },
+        {
+          "full_name": "chengqing198-lang/paper-ai-detector",
+          "stars_total": 282,
+          "forks": 26,
+          "stars_today": "not_measured",
+          "stars_per_day": 47,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "lxe/inference-optimization",
+          "stars_total": 278,
+          "forks": 35,
+          "stars_today": "not_measured",
+          "stars_per_day": 70,
+          "provenance": "measured",
+          "license": "CC0-1.0",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "TaoJinkai/Awesome-RSI4Science",
+          "stars_total": 268,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 27,
+          "provenance": "measured",
+          "license": "CC0-1.0",
+          "language": "TeX"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1151,
+      "shift_round": 26,
+      "shift_date": "2026-12-13",
+      "milestone": "R1151",
+      "topic_zh": "Grok同款视线跟随2.5D头像组件（Jaciezyt/bot-avatar）、零依赖确定性动态SVG头像库（AdityaKodez/winkfold）、本地优先1080p常亮指挥大屏（theNetworkChuck/the-burrow）及模型看图脚本画板视觉风格蒸馏技能（liangdabiao/glm-image-skills）选型与集成架构FAQ",
+      "topic_en": "Grok-Style 2.5D Cursor-Tracking Avatar (Jaciezyt/bot-avatar), Zero-Dependency Deterministic SVG Avatars (AdityaKodez/winkfold), Local-First 1080p Command Wall (theNetworkChuck/the-burrow) & VLM Visual Style Distillation Skills (liangdabiao/glm-image-skills) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/botavatar-winkfold-theburrow-glmimageskills-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/botavatar-winkfold-theburrow-glmimageskills-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r26-r1151-botavatar-winkfold-theburrow-glmimageskills.svg",
+      "repos": [
+        {
+          "full_name": "Jaciezyt/bot-avatar",
+          "stars_total": 437,
+          "forks": 20,
+          "stars_today": "not_measured",
+          "stars_per_day": 109,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "AdityaKodez/winkfold",
+          "stars_total": 335,
+          "forks": 12,
+          "stars_today": "not_measured",
+          "stars_per_day": 48,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "theNetworkChuck/the-burrow",
+          "stars_total": 433,
+          "forks": 112,
+          "stars_today": "not_measured",
+          "stars_per_day": 36,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "liangdabiao/glm-image-skills",
+          "stars_total": 242,
+          "forks": 43,
+          "stars_today": "not_measured",
+          "stars_per_day": 30,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1152,
+      "shift_round": 27,
+      "shift_date": "2026-12-13",
+      "milestone": "R1152",
+      "topic_zh": "Gemini双倍配额子代理网关（xsser/agx）、双隧道自动回退本地MCP桥（Sword-New-New/Gemini-Bridge）、Desktop Commander OAuth认证代理（kuraneko1/gemini-desktop-commander-mcp）及高定UI线框揭幕与景深音效技能（willdphan/willphan-skills）选型与集成架构FAQ",
+      "topic_en": "Gemini 2x Quota Subagent Bridge (xsser/agx), Dual-Tunnel Auto-Fallback MCP Bridge (Sword-New-New/Gemini-Bridge), Desktop Commander OAuth2 MCP Proxy (kuraneko1/gemini-desktop-commander-mcp) & High-Craft UI Reveal Skills (willdphan/willphan-skills) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/agx-geminibridge-desktopcommandermcp-willphanskills-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/agx-geminibridge-desktopcommandermcp-willphanskills-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r27-r1152-agx-geminibridge-desktopcommandermcp-willphanskills.svg",
+      "repos": [
+        {
+          "full_name": "xsser/agx",
+          "stars_total": 273,
+          "forks": 30,
+          "stars_today": "not_measured",
+          "stars_per_day": 273,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Sword-New-New/Gemini-Bridge",
+          "stars_total": 245,
+          "forks": 31,
+          "stars_today": "not_measured",
+          "stars_per_day": 20,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "kuraneko1/gemini-desktop-commander-mcp",
+          "stars_total": 202,
+          "forks": 18,
+          "stars_today": "not_measured",
+          "stars_per_day": 25,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "willdphan/willphan-skills",
+          "stars_total": 202,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 20,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1153,
+      "shift_round": 28,
+      "shift_date": "2026-12-13",
+      "milestone": "R1153",
+      "topic_zh": "照片逆向转纯Blender代码技能（chingswy/unrender）、《体验引擎》游戏与互动设计宪法（Justin-sky/experience-engine-skill）、Claude Code 23屏年度研发报告（nateherkai/claude-wrapped）及6平台聚合本地求职与人才分析工作台（banbanzhige/zeqi）选型与集成架构FAQ",
+      "topic_en": "Photo-to-Blender Cycles Code Skill (chingswy/unrender), Game Design Constitution Skill (Justin-sky/experience-engine-skill), 23-Slide Claude Code Year-in-Review (nateherkai/claude-wrapped) & 6-Platform Local AI Job Intelligence Workbench (banbanzhige/zeqi) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/unrender-experienceengine-claudewrapped-zeqi-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/unrender-experienceengine-claudewrapped-zeqi-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r28-r1153-unrender-experienceengine-claudewrapped-zeqi.svg",
+      "repos": [
+        {
+          "full_name": "chingswy/unrender",
+          "stars_total": 214,
+          "forks": 14,
+          "stars_today": "not_measured",
+          "stars_per_day": 31,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Justin-sky/experience-engine-skill",
+          "stars_total": 214,
+          "forks": 22,
+          "stars_today": "not_measured",
+          "stars_per_day": 36,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "PowerShell"
+        },
+        {
+          "full_name": "nateherkai/claude-wrapped",
+          "stars_total": 260,
+          "forks": 34,
+          "stars_today": "not_measured",
+          "stars_per_day": 20,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "HTML"
+        },
+        {
+          "full_name": "banbanzhige/zeqi",
+          "stars_total": 258,
+          "forks": 44,
+          "stars_today": "not_measured",
+          "stars_per_day": 20,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Java"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1154,
+      "shift_round": 29,
+      "shift_date": "2026-12-13",
+      "milestone": "R1154",
+      "topic_zh": "Rust Apache Iceberg实时SQL引擎（contrastdata/lakeserve）、防AI包名幻觉投毒MCP（sahenjp/mekiki）、单APK免Root安卓远程MCP（HyunSeob/droidpod）及零Debugger带支付守卫的轻量Chrome插件（AIFansX/Antigravity-Chrome）选型与集成架构FAQ",
+      "topic_en": "Rust Apache Iceberg Realtime SQL Engine (contrastdata/lakeserve), Anti-Slopsquatting OSS Verifier MCP (sahenjp/mekiki), Single-APK Rootless Android MCP (HyunSeob/droidpod) & Zero-Debugger Guarded Chrome MCP (AIFansX/Antigravity-Chrome) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/lakeserve-mekiki-droidpod-antigravitychrome-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/lakeserve-mekiki-droidpod-antigravitychrome-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r29-r1154-lakeserve-mekiki-droidpod-antigravitychrome.svg",
+      "repos": [
+        {
+          "full_name": "contrastdata/lakeserve",
+          "stars_total": 164,
+          "forks": 7,
+          "stars_today": "not_measured",
+          "stars_per_day": 16,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Rust"
+        },
+        {
+          "full_name": "sahenjp/mekiki",
+          "stars_total": 138,
+          "forks": 4,
+          "stars_today": "not_measured",
+          "stars_per_day": 15,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "HyunSeob/droidpod",
+          "stars_total": 134,
+          "forks": 24,
+          "stars_today": "not_measured",
+          "stars_per_day": 45,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Java"
+        },
+        {
+          "full_name": "AIFansX/Antigravity-Chrome",
+          "stars_total": 127,
+          "forks": 2,
+          "stars_today": "not_measured",
+          "stars_per_day": 25,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,450.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1155,
+      "shift_round": 30,
+      "shift_date": "2026-12-13",
+      "milestone": "R1155 Milestone!",
+      "topic_zh": "5步现代MLOps生产实战（Future-Proof-DS/mlops-for-data-scientists）、驻场架构师30套系统设计菜谱（priyankavergadia/fde-cookbook）、SAM 3+OneFormer双模本地视觉标注（savefimvasil/segsmith）及10-CLI共享记忆省额总线（adam0307a/freemux）选型与集成架构FAQ",
+      "topic_en": "5-Part Modern MLOps Pipeline (Future-Proof-DS/mlops-for-data-scientists), Forward Deployed Engineer 30-Recipe Cookbook (priyankavergadia/fde-cookbook), SAM 3 + OneFormer Local Auto-Labeler (savefimvasil/segsmith) & 10-CLI Credit-Saving Orchestrator (adam0307a/freemux) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/mlopsds-fdecookbook-segsmith-freemux-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/mlopsds-fdecookbook-segsmith-freemux-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r30-r1155-mlopsds-fdecookbook-segsmith-freemux.svg",
+      "repos": [
+        {
+          "full_name": "Future-Proof-DS/mlops-for-data-scientists",
+          "stars_total": 146,
+          "forks": 19,
+          "stars_today": "not_measured",
+          "stars_per_day": 21,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "priyankavergadia/fde-cookbook",
+          "stars_total": 123,
+          "forks": 30,
+          "stars_today": "not_measured",
+          "stars_per_day": 62,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Python"
+        },
+        {
+          "full_name": "savefimvasil/segsmith",
+          "stars_total": 129,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 26,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "adam0307a/freemux",
+          "stars_total": 122,
+          "forks": 21,
+          "stars_today": "not_measured",
+          "stars_per_day": 20,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1156,
+      "shift_round": 31,
+      "shift_date": "2026-12-13",
+      "milestone": "R1156",
+      "topic_zh": "抖音百宝箱双层补位技能（alchaincyf/huashu-douyin-kit）、跨平台爆款选题蒸馏（lonely-dance-lab/viral-topic-distill）、小红书本地AI调研与创作工作台（chanlyccc/AutoMedia-Agent）及中文口播粗剪与暗黑科技风动效一条龙（jinchenma94/jinchenma-ai-video-editing）选型与集成架构FAQ",
+      "topic_en": "Douyin Open-CLI & VLM Fallback Kit (alchaincyf/huashu-douyin-kit), Cross-Platform Viral Topic Distiller (lonely-dance-lab/viral-topic-distill), Xiaohongshu Local Research Workspace (chanlyccc/AutoMedia-Agent) & Chinese Talking-Head Rough-Cut & Motion Skill (jinchenma94/jinchenma-ai-video-editing) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/douyinkit-viralvideo-automedia-jinchenma-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/douyinkit-viralvideo-automedia-jinchenma-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r31-r1156-douyinkit-viralvideo-automedia-jinchenma.svg",
+      "repos": [
+        {
+          "full_name": "alchaincyf/huashu-douyin-kit",
+          "stars_total": 163,
+          "forks": 21,
+          "stars_today": "not_measured",
+          "stars_per_day": 18,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "lonely-dance-lab/viral-topic-distill",
+          "stars_total": 140,
+          "forks": 32,
+          "stars_today": "not_measured",
+          "stars_per_day": 47,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "HTML"
+        },
+        {
+          "full_name": "chanlyccc/AutoMedia-Agent",
+          "stars_total": 120,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 17,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "jinchenma94/jinchenma-ai-video-editing",
+          "stars_total": 121,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 11,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1157,
+      "shift_round": 32,
+      "shift_date": "2026-12-13",
+      "milestone": "R1157",
+      "topic_zh": "3DGS实景漫游导播技能（michaelrubloff/splat-walkthrough）、多引擎混排MV导演工作台（chanlyccc/VibeFilming）、1.1MB WebGPU 3D骨骼角色管线（bakboem/ai-3d-character-pipeline）及Oxlint设计系统静态门禁（iduuck/systomic）选型与集成架构FAQ",
+      "topic_en": "3DGS Controllable Video Skill (michaelrubloff/splat-walkthrough), Multi-Engine AI MV Director (chanlyccc/VibeFilming), 1.1MB WebGPU 3D Character Pipeline (bakboem/ai-3d-character-pipeline) & Oxlint Design-System Rules (iduuck/systomic) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/splatwalkthrough-vibefilming-charpipe-systomic-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/splatwalkthrough-vibefilming-charpipe-systomic-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r32-r1157-splatwalkthrough-vibefilming-charpipe-systomic.svg",
+      "repos": [
+        {
+          "full_name": "michaelrubloff/splat-walkthrough",
+          "stars_total": 163,
+          "forks": 22,
+          "stars_today": "not_measured",
+          "stars_per_day": 16,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "chanlyccc/VibeFilming",
+          "stars_total": 123,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 18,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "bakboem/ai-3d-character-pipeline",
+          "stars_total": 122,
+          "forks": 28,
+          "stars_today": "not_measured",
+          "stars_per_day": 9,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "iduuck/systomic",
+          "stars_total": 140,
+          "forks": 5,
+          "stars_today": "not_measured",
+          "stars_per_day": 13,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1158,
+      "shift_round": 33,
+      "shift_date": "2026-12-13",
+      "milestone": "R1158",
+      "topic_zh": "知识库增强嘉立创PCB设计智能体（pyl312/pcb-knowledge-agent）、韩国政企HWPX公文生成与质检MCP（yoorrard/hangeul-gosu）、物理受限EXAFS光谱拟合与循证报告（i-am-y/Harmonia）及实时音频DSP编程工程手册（georgi/dsp-for-vibecoders）选型与集成架构FAQ",
+      "topic_en": "Knowledge-Augmented PCB Design Agent (pyl312/pcb-knowledge-agent), Korean HWPX Document & PII Inspector MCP (yoorrard/hangeul-gosu), Physically Constrained EXAFS Workflow (i-am-y/Harmonia) & Real-Time Audio DSP Manual (georgi/dsp-for-vibecoders) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/pcbkagent-hangeulgosu-harmonia-dspvibecoders-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/pcbkagent-hangeulgosu-harmonia-dspvibecoders-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r33-r1158-pcbkagent-hangeulgosu-harmonia-dspvibecoders.svg",
+      "repos": [
+        {
+          "full_name": "pyl312/pcb-knowledge-agent",
+          "stars_total": 146,
+          "forks": 16,
+          "stars_today": "not_measured",
+          "stars_per_day": 73,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "yoorrard/hangeul-gosu",
+          "stars_total": 159,
+          "forks": 28,
+          "stars_today": "not_measured",
+          "stars_per_day": 23,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "i-am-y/Harmonia",
+          "stars_total": 153,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 15,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "georgi/dsp-for-vibecoders",
+          "stars_total": 147,
+          "forks": 14,
+          "stars_today": "not_measured",
+          "stars_per_day": 25,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TeX"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1159,
+      "shift_round": 34,
+      "shift_date": "2026-12-13",
+      "milestone": "R1159",
+      "topic_zh": "AI图像视频生成烧灼横纹清洗器（yzrkbys/burn-inspector）、3D历史地图地形漫游技能（alexanderchen/paper-terrain）、三引擎静心桌面工作台（thebigseadev/shanflow）及建筑可视化全链路选型图谱（QuantGeekDev/awesome-ai-archviz）选型与集成架构FAQ",
+      "topic_en": "AI Image/Video Generation Burn Cleanser (yzrkbys/burn-inspector), 3D Historical Map Explorer Skill (alexanderchen/paper-terrain), Multi-Agent Calm Desktop Workspace (thebigseadev/shanflow) & AI Architectural Visualization Directory (QuantGeekDev/awesome-ai-archviz) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/burninspector-paperterrain-shanflow-archviz-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/burninspector-paperterrain-shanflow-archviz-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r34-r1159-burninspector-paperterrain-shanflow-archviz.svg",
+      "repos": [
+        {
+          "full_name": "yzrkbys/burn-inspector",
+          "stars_total": 141,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 14,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "alexanderchen/paper-terrain",
+          "stars_total": 137,
+          "forks": 17,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "thebigseadev/shanflow",
+          "stars_total": 136,
+          "forks": 28,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "QuantGeekDev/awesome-ai-archviz",
+          "stars_total": 142,
+          "forks": 4,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "CC0-1.0",
+          "language": "Markdown"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1160,
+      "shift_round": 35,
+      "shift_date": "2026-12-13",
+      "milestone": "R1160",
+      "topic_zh": "Meta广告智能体技能包（Ryze-AI-Adgent/meta-ads-skills）、Google Analytics 4归因分析MCP（Ryze-AI-Adgent/google-analytics-mcp）、LinkedIn B2B广告线索质检MCP（Ryze-AI-Adgent/linkedin-ads-mcp）及TikTok广告像素对账MCP（Ryze-AI-Adgent/tiktok-ads-mcp）选型与集成架构FAQ",
+      "topic_en": "Meta Ads Agent Skills (Ryze-AI-Adgent/meta-ads-skills), Google Analytics 4 Attribution MCP (Ryze-AI-Adgent/google-analytics-mcp), LinkedIn B2B Lead Audit MCP (Ryze-AI-Adgent/linkedin-ads-mcp) & TikTok Ads Pixel Reconciliation MCP (Ryze-AI-Adgent/tiktok-ads-mcp) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/metaadsskills-ga4mcp-linkedinadsmcp-tiktokadsmcp-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/metaadsskills-ga4mcp-linkedinadsmcp-tiktokadsmcp-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r35-r1160-metaadsskills-ga4mcp-linkedinadsmcp-tiktokadsmcp.svg",
+      "repos": [
+        {
+          "full_name": "Ryze-AI-Adgent/meta-ads-skills",
+          "stars_total": 280,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 25,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/google-analytics-mcp",
+          "stars_total": 150,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 14,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/linkedin-ads-mcp",
+          "stars_total": 142,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 13,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/tiktok-ads-mcp",
+          "stars_total": 134,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1161,
+      "shift_round": 36,
+      "shift_date": "2026-12-13",
+      "milestone": "R1161",
+      "topic_zh": "ComfyUI Sapiens2面部绑定与音素口型驱动节点（systms-ai/ComfyUI-SYSTMS-Pose）、WebGL2物理建模复古模拟视频调色台（dmitrykurash/vhs-productions）、华尔街八大交易台确定性量化公式库（DipperPol/quant-formulas-trading）及巴西联邦法规版本化取证MCP（criptogus/juridico-open）选型与集成架构FAQ",
+      "topic_en": "ComfyUI Sapiens2 Facial Rig & Phoneme Lipsync (systms-ai/ComfyUI-SYSTMS-Pose), WebGL2 Analogue Video Synth Studio (dmitrykurash/vhs-productions), Wall Street 8-Desk Quant Formulas Plugin (DipperPol/quant-formulas-trading) & Versioned Brazilian Legal RAG MCP (criptogus/juridico-open) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/systmspose-vhsprod-quantformulas-juridicoopen-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/systmspose-vhsprod-quantformulas-juridicoopen-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r36-r1161-systmspose-vhsprod-quantformulas-juridicoopen.svg",
+      "repos": [
+        {
+          "full_name": "systms-ai/ComfyUI-SYSTMS-Pose",
+          "stars_total": 160,
+          "forks": 16,
+          "stars_today": "not_measured",
+          "stars_per_day": 23,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "dmitrykurash/vhs-productions",
+          "stars_total": 157,
+          "forks": 19,
+          "stars_today": "not_measured",
+          "stars_per_day": 22,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "DipperPol/quant-formulas-trading",
+          "stars_total": 127,
+          "forks": 30,
+          "stars_today": "not_measured",
+          "stars_per_day": 32,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "criptogus/juridico-open",
+          "stars_total": 154,
+          "forks": 26,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1162,
+      "shift_round": 37,
+      "shift_date": "2026-12-13",
+      "milestone": "R1162",
+      "topic_zh": "闭环可观测具身智能体框架（Luban-Agents/Luban）、面向多账号与智能体的极速Gmail客户端（riseandignite/minimail）、纯Rust无头3D/2D骨骼动力学与布料动画MCP引擎（wrong-nebula/bonedry）及跨宿主零Token会话热迁移胶囊（agentcapsule/agent-capsule）选型与集成架构FAQ",
+      "topic_en": "Closed-Loop Embodied Agent Framework (Luban-Agents/Luban), Multi-Account Agent Gmail Client (riseandignite/minimail), Pure-Rust Headless 3D/2D Rigging & Physics MCP Engine (wrong-nebula/bonedry) & Cross-Harness Session Portability (agentcapsule/agent-capsule) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/luban-minimail-bonedry-agentcapsule-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/luban-minimail-bonedry-agentcapsule-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r37-r1162-luban-minimail-bonedry-agentcapsule.svg",
+      "repos": [
+        {
+          "full_name": "Luban-Agents/Luban",
+          "stars_total": 108,
+          "forks": 3,
+          "stars_today": "not_measured",
+          "stars_per_day": 15,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "riseandignite/minimail",
+          "stars_total": 106,
+          "forks": 13,
+          "stars_today": "not_measured",
+          "stars_per_day": 11,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "wrong-nebula/bonedry",
+          "stars_total": 106,
+          "forks": 16,
+          "stars_today": "not_measured",
+          "stars_per_day": 11,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "agentcapsule/agent-capsule",
+          "stars_total": 103,
+          "forks": 17,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1163,
+      "shift_round": 38,
+      "shift_date": "2026-12-13",
+      "milestone": "R1163",
+      "topic_zh": "3D编程智能体工位可观测台（guluguludog0-commits/officepals）、自托管跨端后台智能体工作台（taskdeskdev/taskdesk）、零依赖多模型蜂群调度器（MaxInGaussian/all-in-1-swarm）及Ghidra本地1.7B二进制结构体逆向恢复MCP（Elfonie/TypePatchLLM）选型与集成架构FAQ",
+      "topic_en": "3D Agent Observability Office (guluguludog0-commits/officepals), Self-Hosted Background Agent Platform (taskdeskdev/taskdesk), Zero-Dependency Multi-Model Swarm (MaxInGaussian/all-in-1-swarm) & Local 1.7B Binary Struct Recovery MCP (Elfonie/TypePatchLLM) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/officepals-taskdesk-allin1swarm-typepatchllm-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/officepals-taskdesk-allin1swarm-typepatchllm-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r38-r1163-officepals-taskdesk-allin1swarm-typepatchllm.svg",
+      "repos": [
+        {
+          "full_name": "guluguludog0-commits/officepals",
+          "stars_total": 104,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 7,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "HTML"
+        },
+        {
+          "full_name": "taskdeskdev/taskdesk",
+          "stars_total": 105,
+          "forks": 246,
+          "stars_today": "not_measured",
+          "stars_per_day": 10,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "MaxInGaussian/all-in-1-swarm",
+          "stars_total": 104,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "Elfonie/TypePatchLLM",
+          "stars_total": 104,
+          "forks": 6,
+          "stars_today": "not_measured",
+          "stars_per_day": 13,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1164,
+      "shift_round": 39,
+      "shift_date": "2026-12-13",
+      "milestone": "R1164",
+      "topic_zh": "浏览器与原生应用全控MCP引擎（browser-use/ui-harness）、基于对象存储与Iceberg的智能体轨迹数据库（onehouseinc/SpurDB）、财务对账循证解释验证器（akashvjc3/TruTiePro-Public）及纯Go多智能体Git工作树桌面与移动端工作台（murongg/cove）选型与集成架构FAQ",
+      "topic_en": "Browser & Native App MCP Engine (browser-use/ui-harness), Object-Storage Iceberg Agent Trace Database (onehouseinc/SpurDB), Evidence-Verified Financial Reconciliation (akashvjc3/TruTiePro-Public) & Pure-Go Multi-Worktree Agent Workspace (murongg/cove) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/uiharness-spurdb-trutiepro-cove-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/uiharness-spurdb-trutiepro-cove-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r39-r1164-uiharness-spurdb-trutiepro-cove.svg",
+      "repos": [
+        {
+          "full_name": "browser-use/ui-harness",
+          "stars_total": 100,
+          "forks": 5,
+          "stars_today": "not_measured",
+          "stars_per_day": 17,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Go"
+        },
+        {
+          "full_name": "onehouseinc/SpurDB",
+          "stars_total": 95,
+          "forks": 14,
+          "stars_today": "not_measured",
+          "stars_per_day": 24,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Rust"
+        },
+        {
+          "full_name": "akashvjc3/TruTiePro-Public",
+          "stars_total": 100,
+          "forks": 100,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        },
+        {
+          "full_name": "murongg/cove",
+          "stars_total": 95,
+          "forks": 14,
+          "stars_today": "not_measured",
+          "stars_per_day": 10,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Go"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1165,
+      "shift_round": 40,
+      "shift_date": "2026-12-13",
+      "milestone": "R1165",
+      "topic_zh": "Cloudflare Workers自托管边缘AI网关（aozorae/worker-purge）、面向Claude/Codex的原生Jupyter Notebook IDE（jwuthri-cloud/QuireAi）、本地优先多项目拓扑与成本驾驶舱（brunnojob/stackatlas）及纯Swift原生架构白板诺达画板（woodti/noda）选型与集成架构FAQ",
+      "topic_en": "Cloudflare Workers Edge AI Gateway (aozorae/worker-purge), AI-Native Jupyter Notebook IDE (jwuthri-cloud/QuireAi), Local-First Developer Topology & Cost Cockpit (brunnojob/stackatlas) & Pure-Swift macOS Architecture Whiteboard (woodti/noda) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/workerpurge-quireai-stackatlas-noda-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/workerpurge-quireai-stackatlas-noda-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r40-r1165-workerpurge-quireai-stackatlas-noda.svg",
+      "repos": [
+        {
+          "full_name": "aozorae/worker-purge",
+          "stars_total": 90,
+          "forks": 44,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "jwuthri-cloud/QuireAi",
+          "stars_total": 89,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "brunnojob/stackatlas",
+          "stars_total": 94,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 19,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "woodti/noda",
+          "stars_total": 99,
+          "forks": 6,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Swift"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1166,
+      "shift_round": 41,
+      "shift_date": "2026-12-13",
+      "milestone": "R1166",
+      "topic_zh": "视频转带关键帧智能体Markdown工具（clipy-recorder/video-to-markdown）、有据可查跨模型提示工程知识库（AgriciDaniel/prompting-master-brain）、六端全平台端侧离线语音识别引擎（VoxNexusAI/VoxNexus-ASR-Demo）及真机移动应用操控MCP技能目录（lusor-ai/skills）选型与集成架构FAQ",
+      "topic_en": "Video-to-Markdown Agent Converter (clipy-recorder/video-to-markdown), Source-Cited Cross-Model Prompting Brain (AgriciDaniel/prompting-master-brain), 6-Platform On-Device ASR Reference (VoxNexusAI/VoxNexus-ASR-Demo) & Real-Phone Mobile MCP Skills Catalog (lusor-ai/skills) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/videotomd-promptbrain-voxnexusasr-lusorskills-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/videotomd-promptbrain-voxnexusasr-lusorskills-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r41-r1166-videotomd-promptbrain-voxnexusasr-lusorskills.svg",
+      "repos": [
+        {
+          "full_name": "clipy-recorder/video-to-markdown",
+          "stars_total": 99,
+          "forks": 80,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Shell"
+        },
+        {
+          "full_name": "AgriciDaniel/prompting-master-brain",
+          "stars_total": 99,
+          "forks": 7,
+          "stars_today": "not_measured",
+          "stars_per_day": 25,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "VoxNexusAI/VoxNexus-ASR-Demo",
+          "stars_total": 99,
+          "forks": 3,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Swift"
+        },
+        {
+          "full_name": "lusor-ai/skills",
+          "stars_total": 88,
+          "forks": 6,
+          "stars_today": "not_measured",
+          "stars_per_day": 15,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Markdown"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1167,
+      "shift_round": 42,
+      "shift_date": "2026-12-13",
+      "milestone": "R1167",
+      "topic_zh": "外链质量审计与外联MCP（Ryze-AI-Adgent/claude-backlink-skills）、连锁门店Google商家资料巡检MCP（Ryze-AI-Adgent/google-business-profile-mcp）、Google Search Console流量与索引诊断MCP（Ryze-AI-Adgent/google-search-console-mcp）及跨平台订单转化追踪门禁技能包（Ryze-AI-Adgent/conversion-tracking-skills）选型与集成架构FAQ",
+      "topic_en": "Claude Backlink Audit & MCP (Ryze-AI-Adgent/claude-backlink-skills), Google Business Profile Local SEO MCP (Ryze-AI-Adgent/google-business-profile-mcp), Google Search Console Traffic & Indexing MCP (Ryze-AI-Adgent/google-search-console-mcp) & Cross-Platform Conversion Tracking Skills (Ryze-AI-Adgent/conversion-tracking-skills) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/backlinkskills-gbpmcp-gscmcp-convtracking-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/backlinkskills-gbpmcp-gscmcp-convtracking-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r42-r1167-backlinkskills-gbpmcp-gscmcp-convtracking.svg",
+      "repos": [
+        {
+          "full_name": "Ryze-AI-Adgent/claude-backlink-skills",
+          "stars_total": 94,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 9,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/google-business-profile-mcp",
+          "stars_total": 92,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/google-search-console-mcp",
+          "stars_total": 91,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/conversion-tracking-skills",
+          "stars_total": 90,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1168,
+      "shift_round": 43,
+      "shift_date": "2026-12-13",
+      "milestone": "R1168",
+      "topic_zh": "跨编程智能体共享记忆与护栏（gethrbr/harbor）、跨机器编码智能体舰队与提交溯源守护进程（onejs/team-machine）、多步智能体标准作业程序契约规范（hooosberg/SOP.md）及医疗健康智能体开放组件底座（uni-medical/Sage-Med-Harness）选型与集成架构FAQ",
+      "topic_en": "Shared Coding-Agent Memory & Guardrails (gethrbr/harbor), Multi-Machine Agent Fleet & Commit Provenance (onejs/team-machine), RFC 2119 Plain-Text Workflow Contract (hooosberg/SOP.md) & Open Medical Agent Ecosystem (uni-medical/Sage-Med-Harness) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/harbor-teammachine-sopmd-sagemedharness-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/harbor-teammachine-sopmd-sagemedharness-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r43-r1168-harbor-teammachine-sopmd-sagemedharness.svg",
+      "repos": [
+        {
+          "full_name": "gethrbr/harbor",
+          "stars_total": 86,
+          "forks": 8,
+          "stars_today": "not_measured",
+          "stars_per_day": 7,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "onejs/team-machine",
+          "stars_total": 86,
+          "forks": 6,
+          "stars_today": "not_measured",
+          "stars_per_day": 12,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "hooosberg/SOP.md",
+          "stars_total": 84,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 9,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "uni-medical/Sage-Med-Harness",
+          "stars_total": 82,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 7,
+          "provenance": "measured",
+          "license": "CC0-1.0",
+          "language": "JavaScript"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    },
+    {
+      "round": 1169,
+      "shift_round": 44,
+      "shift_date": "2026-12-13",
+      "milestone": "R1169",
+      "topic_zh": "自动驾驶闭环SEO引擎（KylonAI/self-driving-seo）、38层AI拆件与60FPS WebGL2实时面捕桌宠工作台（Return7-T/nano-live2d-studio）、ComfyUI原生可编辑矢量SVG生成节点（jtydhr88/ComfyUI-UnlimitedSVG）及快慢双通道离线听写桌面副驾驶（caTTo1in/EchoMind）选型与集成架构FAQ",
+      "topic_en": "Self-Driving 4-Step SEO Loop (KylonAI/self-driving-seo), 38-Layer AI Live2D & 60FPS WebGL2 Studio (Return7-T/nano-live2d-studio), ComfyUI Native Editable SVG Generator (jtydhr88/ComfyUI-UnlimitedSVG) & Dual-Channel Offline ASR Desktop Copilot (caTTo1in/EchoMind) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/selfdrivingseo-nanolive2d-unlimitedsvg-echomind-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/selfdrivingseo-nanolive2d-unlimitedsvg-echomind-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r44-r1169-selfdrivingseo-nanolive2d-unlimitedsvg-echomind.svg",
+      "repos": [
+        {
+          "full_name": "KylonAI/self-driving-seo",
+          "stars_total": 87,
+          "forks": 11,
+          "stars_today": "not_measured",
+          "stars_per_day": 15,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "Return7-T/nano-live2d-studio",
+          "stars_total": 87,
+          "forks": 16,
+          "stars_today": "not_measured",
+          "stars_per_day": 17,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "jtydhr88/ComfyUI-UnlimitedSVG",
+          "stars_total": 85,
+          "forks": 10,
+          "stars_today": "not_measured",
+          "stars_per_day": 7,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "caTTo1in/EchoMind",
+          "stars_total": 81,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 7,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,400.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,700.00",
+          "annual_total_usd": "116,400.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,680.00",
+          "ops_hours": "7.7",
+          "labor_usd": "770.00",
+          "monthly_total_usd": "2,450.00",
+          "annual_total_usd": "29,400.00",
+          "net_savings_vs_path_a_usd": "7,250.00",
+          "net_savings_pct": "74.74%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,400.00",
+          "net_savings_pct": "96.91%"
+        }
+      }
+    },
+    {
+      "round": 1170,
+      "shift_round": 45,
+      "shift_date": "2026-12-13",
+      "milestone": "R1170",
+      "topic_zh": "云基础设施韧性与低碳自治平台（taiwoyewole/ARCOS-Platform）、带产品交互动作的数字人口播制作技能（feicaiclub/ai-avatar-skill）、零模型开销TikTok/IG图集渲染与增长闭环技能（appeeky/open-slideshow）及全渠道社媒日历与追踪链接审计技能包（Ryze-AI-Adgent/social-media-claude-skills）选型与集成架构FAQ",
+      "topic_en": "Autonomous Cloud Resilience & Carbon Platform (taiwoyewole/ARCOS-Platform), Product-Interactive Talking Avatar Skill (feicaiclub/ai-avatar-skill), Zero-Cost TikTok/IG Carousel Engine (appeeky/open-slideshow) & Organic Social Calendar & UTM Skills (Ryze-AI-Adgent/social-media-claude-skills) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/arcos-aiavatarskill-openslideshow-socialskills-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/arcos-aiavatarskill-openslideshow-socialskills-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r45-r1170-arcos-aiavatarskill-openslideshow-socialskills.svg",
+      "repos": [
+        {
+          "full_name": "taiwoyewole/ARCOS-Platform",
+          "stars_total": 82,
+          "forks": 91,
+          "stars_today": "not_measured",
+          "stars_per_day": 6,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "feicaiclub/ai-avatar-skill",
+          "stars_total": 89,
+          "forks": 24,
+          "stars_today": "not_measured",
+          "stars_per_day": 13,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        },
+        {
+          "full_name": "appeeky/open-slideshow",
+          "stars_total": 89,
+          "forks": 5,
+          "stars_today": "not_measured",
+          "stars_per_day": 11,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "Ryze-AI-Adgent/social-media-claude-skills",
+          "stars_total": 91,
+          "forks": 0,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_45_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,500.00",
+          "rework_hours": "43.0",
+          "labor_usd": "4,300.00",
+          "monthly_total_usd": "9,800.00",
+          "annual_total_usd": "117,600.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,720.00",
+          "ops_hours": "7.8",
+          "labor_usd": "780.00",
+          "monthly_total_usd": "2,500.00",
+          "annual_total_usd": "30,000.00",
+          "net_savings_vs_path_a_usd": "7,300.00",
+          "net_savings_pct": "74.49%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "60.00",
+          "maintenance_hours": "2.40",
+          "labor_usd": "240.00",
+          "monthly_total_usd": "300.00",
+          "annual_total_usd": "3,600.00",
+          "net_savings_vs_path_a_usd": "9,500.00",
+          "net_savings_pct": "96.94%"
+        }
+      }
+    },
+    {
+      "round": 1171,
+      "shift_round": 46,
+      "shift_date": "2026-12-13",
+      "milestone": "R1171",
+      "topic_zh": "对话驱动可编辑视觉画布画织（dongtl/canvasweave）、基于蜂巢架构的层级多智能体工作台（dongtl/hivescope-agent）、前端交付级交互与几何细节精修技能（AnimaEcho/last-mile）及抗作弊前沿机器学习研究基准与轻量预测集（Imbernoulli/fantastic-ml）选型与集成架构FAQ",
+      "topic_en": "Conversational Editable Media Canvas (dongtl/canvasweave), Hierarchical Hive Multi-Agent Workbench (dongtl/hivescope-agent), 6-Pass Shipped-Product UI Polish Skill (AnimaEcho/last-mile) & Expert-Verified Frontier ML Research Benchmark (Imbernoulli/fantastic-ml) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/canvasweave-hivescope-lastmile-fantasticml-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/canvasweave-hivescope-lastmile-fantasticml-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r46-r1171-canvasweave-hivescope-lastmile-fantasticml.svg",
+      "repos": [
+        {
+          "full_name": "dongtl/canvasweave",
+          "stars_total": 100,
+          "forks": 2,
+          "stars_today": "not_measured",
+          "stars_per_day": 10,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "TypeScript"
+        },
+        {
+          "full_name": "dongtl/hivescope-agent",
+          "stars_total": 92,
+          "forks": 2,
+          "stars_today": "not_measured",
+          "stars_per_day": 9,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "AnimaEcho/last-mile",
+          "stars_total": 99,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "CC-BY-4.0",
+          "language": "JavaScript"
+        },
+        {
+          "full_name": "Imbernoulli/fantastic-ml",
+          "stars_total": 99,
+          "forks": 4,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "Apache-2.0",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,300.00",
+          "rework_hours": "42.0",
+          "labor_usd": "4,200.00",
+          "monthly_total_usd": "9,500.00",
+          "annual_total_usd": "114,000.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,620.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,380.00",
+          "annual_total_usd": "28,560.00",
+          "net_savings_vs_path_a_usd": "7,120.00",
+          "net_savings_pct": "74.95%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,210.00",
+          "net_savings_pct": "96.95%"
+        }
+      }
+    },
+    {
+      "round": 1172,
+      "shift_round": 47,
+      "shift_date": "2026-12-13",
+      "milestone": "R1172",
+      "topic_zh": "自托管主动交互智能体（AspirinMX/Yuki）、跨设备编程智能体内存保护与作业调度器（crmne/takt）、纯Rust/WASM破损网格自适应UV展开引擎（codepawl/foil）及顶会论文首图六维审美评分与参考库（qzhou711/robofig）选型与集成架构FAQ",
+      "topic_en": "Self-Hosted Proactive AI Assistant (AspirinMX/Yuki), Cross-Machine Coding-Agent Job Scheduler (crmne/takt), Pure-Rust/WASM Automatic 3D UV Unwrapper (codepawl/foil) & Top-Venue Robotics Figure 1 Gallery (qzhou711/robofig) Selection & Architecture FAQ",
+      "zh_faq": "workshops/github-trending-radar/docs/yuki-takt-foil-robofig-selection-faq.md",
+      "en_faq": "workshops/github-trending-radar/docs/yuki-takt-foil-robofig-selection-faq.en.md",
+      "svg": "assets/github-ai-radar-2026-12-13-r47-r1172-yuki-takt-foil-robofig.svg",
+      "repos": [
+        {
+          "full_name": "AspirinMX/Yuki",
+          "stars_total": 99,
+          "forks": 22,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Go"
+        },
+        {
+          "full_name": "crmne/takt",
+          "stars_total": 100,
+          "forks": 3,
+          "stars_today": "not_measured",
+          "stars_per_day": 8,
+          "provenance": "measured",
+          "license": "NOASSERTION",
+          "language": "Go"
+        },
+        {
+          "full_name": "codepawl/foil",
+          "stars_total": 93,
+          "forks": 3,
+          "stars_today": "not_measured",
+          "stars_per_day": 13,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Rust"
+        },
+        {
+          "full_name": "qzhou711/robofig",
+          "stars_total": 84,
+          "forks": 1,
+          "stars_today": "not_measured",
+          "stars_per_day": 17,
+          "provenance": "measured",
+          "license": "MIT",
+          "language": "Python"
+        }
+      ],
+      "finops_tco_40_eng": {
+        "provenance": "synthetic",
+        "independently_reproduced": false,
+        "hourly_rate_usd": "100.00",
+        "path_a": {
+          "saas_and_token_usd": "5,350.00",
+          "rework_hours": "42.5",
+          "labor_usd": "4,250.00",
+          "monthly_total_usd": "9,600.00",
+          "annual_total_usd": "115,200.00"
+        },
+        "path_b": {
+          "cloud_consume_usd": "1,640.00",
+          "ops_hours": "7.6",
+          "labor_usd": "760.00",
+          "monthly_total_usd": "2,400.00",
+          "annual_total_usd": "28,800.00",
+          "net_savings_vs_path_a_usd": "7,200.00",
+          "net_savings_pct": "75.00%"
+        },
+        "path_c": {
+          "self_hosted_infra_usd": "58.00",
+          "maintenance_hours": "2.32",
+          "labor_usd": "232.00",
+          "monthly_total_usd": "290.00",
+          "annual_total_usd": "3,480.00",
+          "net_savings_vs_path_a_usd": "9,310.00",
+          "net_savings_pct": "96.98%"
+        }
+      }
+    }
+  ]
+}
