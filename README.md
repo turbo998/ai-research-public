@@ -1,5 +1,9 @@
 # AI Research Hub (`turbo998/ai-research-public`) · 企业级云与 AI 解决方案架构师研究总库
 
+<!-- repository-portfolio-navigation -->
+> [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 按领域划清仓库维护边界，保留独立产品、上游 fork 与历史链接。
+<!-- /repository-portfolio-navigation -->
+
 > 🌐 **Language / 语言切换**: **[🇨🇳 中文主页 (README.md)](README.md)** | **[🇬🇧 English Homepage (README.en.md)](README.en.md)** · **[📑 研究专题总索引 (中文)](docs/research/index.md)** | **[📑 Research Index (EN)](docs/research/index.en.md)** · **[🏠 个人主页 (`turbo998.github.io`)](https://turbo998.github.io/)**
 
 面向 **Enterprise Cloud & AI Solution Architect (SA)** 的公开架构选型、基准评测与技术情报总库。所有专题遵循三大工程准则：

@@ -1,5 +1,9 @@
 # AI Research Hub (`turbo998/ai-research-public`) — Enterprise Cloud & AI Solution Architect Edition
 
+<!-- repository-portfolio-navigation -->
+> [Repository catalog and maintenance boundaries](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.en.md) · Keep domain ownership clear while preserving independent products, upstream forks, and historical links.
+<!-- /repository-portfolio-navigation -->
+
 > 🌐 **Language / 语言切换**: **[🇬🇧 English Homepage (README.en.md)](README.en.md)** | **[🇨🇳 中文主页 (README.md)](README.md)** · **[📑 Research Index (EN)](docs/research/index.en.md)** | **[📑 研究专题总索引 (中文)](docs/research/index.md)** · **[🏠 Live Command Center (`turbo998.github.io`)](https://turbo998.github.io/)**
 
 Public architecture decision playbooks, deterministic model/agent benchmarks, and daily open-source intelligence curated from an **Enterprise Cloud & AI Solution Architect (SA)** perspective:

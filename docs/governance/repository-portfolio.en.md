@@ -1,0 +1,145 @@
+# Repository catalog and maintenance boundaries
+
+[简体中文](repository-portfolio.md)
+
+Only public repositories are listed. Private inventory and privacy findings are deliberately excluded. Consolidating navigation is not a claim that code has been migrated; existing URLs, history, and upstream licenses are preserved.
+
+2026-12-18 · **58 public repositories**; one `portfolio-*` primary category per repository.
+
+## 先看哪里 / Start here
+
+| Domain | Primary entry | Maintenance boundary |
+| --- | --- | --- |
+| AI 基础设施 / AI infrastructure | [ai-infra-research](https://github.com/turbo998/ai-infra-research) | ai-infra-lab retains platform architecture and executable sizing; Azure-Infra-Lab retains workshop orchestration. |
+| 数据平台 / Data platforms | [data-lab](https://github.com/turbo998/data-lab) | Keep the learning sequence in microsoft-fabric-learning-plan and Mirroring specifications separate. Treat workshop copies as snapshots. |
+| Agent 工程 / Agent engineering | [Agent-Harness-Engineering-on-Azure-and-GitHub-Copilot](https://github.com/turbo998/Agent-Harness-Engineering-on-Azure-and-GitHub-Copilot) | Separate methodology, FDE playbooks, runtime plugins, and product demos; sharing Copilot is not a reason to merge them. |
+| 语音 / Voice | [voice-agent-lab](https://github.com/turbo998/voice-agent-lab) | Use the lab as the experiment entry; version contact-center, accessibility, and installable GPT Live products independently. |
+| 研究与评测 / Research and benchmarks | [ai-research-public](https://github.com/turbo998/ai-research-public) | Use public research as the index; benchmark-harness-engineering owns evaluation contracts, runners, and reproducible experiments. |
+| 视觉与游戏 / Visual and games | [ai-gaming-lab](https://github.com/turbo998/ai-gaming-lab) | Link independent demos; do not combine product source, generated assets, and workspace runtime state. |
+| 云基础 / Cloud foundations | [Azure-Infra-Lab](https://github.com/turbo998/Azure-Infra-Lab) | Separate workshop navigation from deployment examples; retain distinct API and operations scopes for Azure-FAQ and azure-openai-faq. |
+
+## Consolidation and deduplication gates
+
+Git blob SHA comparison found identical Data Lab content in cross-repository snapshots. Maintenance entry points are consolidated first, rather than deleting mirrors, archiving repositories, or rewriting history.
+
+1. Use data-lab as the data-platform experiment entry; retain the curriculum in microsoft-fabric-learning-plan. Azure-Infra-Lab/workshops/data-lab is a compatibility snapshot, not an independently evolving implementation.
+2. Before physical migration, verify provenance, licenses, links, tests, CI, deployment, and downstream references file by file. Preserve old-to-new entry mappings; name similarity alone never justifies deleting a repository.
+3. Keep upstream forks distinct from original work. An absent LICENSE is not permission to relicense code.
+4. Publish only explicitly public-safe deliverables; do not automatically copy an entire private repository or backup into a public destination.
+
+## Public repository directory
+
+### AI infrastructure · `portfolio-ai-infrastructure`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [ai-infra-research](https://github.com/turbo998/ai-infra-research) | primary entry | not declared; review required |
+| [ai-infra-lab](https://github.com/turbo998/ai-infra-lab) | specialist | not declared; review required |
+| [Large-MoE-Precision-and-Deployment-Guide](https://github.com/turbo998/Large-MoE-Precision-and-Deployment-Guide) | specialist | not declared; review required |
+| [hypercomputer-training-jobs](https://github.com/turbo998/hypercomputer-training-jobs) | upstream fork | not declared; review required |
+
+### Data platforms · `portfolio-data-platforms`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [data-lab](https://github.com/turbo998/data-lab) | primary entry | not declared; review required |
+| [microsoft-fabric-learning-plan](https://github.com/turbo998/microsoft-fabric-learning-plan) | specialist | MIT |
+| [fabric-mirroring-directlake-agent-demo](https://github.com/turbo998/fabric-mirroring-directlake-agent-demo) | specialist | MIT |
+
+### Agent engineering and workshops · `portfolio-agent-engineering`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [Agent-Harness-Engineering-on-Azure-and-GitHub-Copilot](https://github.com/turbo998/Agent-Harness-Engineering-on-Azure-and-GitHub-Copilot) | primary entry | not declared; review required |
+| [Chorus-GitHub-Copilot](https://github.com/turbo998/Chorus-GitHub-Copilot) | specialist | MIT |
+| [agentic-commerce-lab](https://github.com/turbo998/agentic-commerce-lab) | specialist | not declared; review required |
+| [hermes-foundry-memory-plugin](https://github.com/turbo998/hermes-foundry-memory-plugin) | specialist | MIT |
+| [hermes-azure-files-plugin](https://github.com/turbo998/hermes-azure-files-plugin) | specialist | MIT |
+| [Superpowers-on-GitHub-Copilot](https://github.com/turbo998/Superpowers-on-GitHub-Copilot) | specialist | MIT |
+| [azure-sa-skills](https://github.com/turbo998/azure-sa-skills) | specialist | not declared; review required |
+| [Copilot-HVE-Engineering-Workshop](https://github.com/turbo998/Copilot-HVE-Engineering-Workshop) | specialist | MIT |
+| [copilot-byok-foundry-demo](https://github.com/turbo998/copilot-byok-foundry-demo) | specialist | not declared; review required |
+| [FDE-on-GitHub-Copilot-Practice-Book](https://github.com/turbo998/FDE-on-GitHub-Copilot-Practice-Book) | specialist | NOASSERTION |
+| [fde-engineering-playbook](https://github.com/turbo998/fde-engineering-playbook) | specialist | MIT |
+| [openclaw-on-azure](https://github.com/turbo998/openclaw-on-azure) | specialist | not declared; review required |
+| [hermes-on-azure](https://github.com/turbo998/hermes-on-azure) | specialist | MIT |
+| [ZCode](https://github.com/turbo998/ZCode) | upstream fork | Apache-2.0 |
+| [hermes-agent](https://github.com/turbo998/hermes-agent) | upstream fork | MIT |
+| [rea](https://github.com/turbo998/rea) | upstream fork | MIT |
+| [Chorus](https://github.com/turbo998/Chorus) | upstream fork | AGPL-3.0 |
+| [claude-code](https://github.com/turbo998/claude-code) | upstream fork | not declared; review required |
+| [drawio-architecture-skill](https://github.com/turbo998/drawio-architecture-skill) | upstream fork | MIT |
+
+### Voice and multimodal · `portfolio-voice-multimodal`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [voice-agent-lab](https://github.com/turbo998/voice-agent-lab) | primary entry | MIT |
+| [gpt-live-1-demo](https://github.com/turbo998/gpt-live-1-demo) | upstream fork | MIT |
+| [AzureVoicePlayground](https://github.com/turbo998/AzureVoicePlayground) | upstream fork | not declared; review required |
+| [contact-center-on-gpt-realtime](https://github.com/turbo998/contact-center-on-gpt-realtime) | specialist | MIT |
+| [qupeiyin-ghcp-demo](https://github.com/turbo998/qupeiyin-ghcp-demo) | specialist | not declared; review required |
+| [azure-speech-diarization-poc](https://github.com/turbo998/azure-speech-diarization-poc) | specialist | not declared; review required |
+| [gpt-realtime-2-vision-companion](https://github.com/turbo998/gpt-realtime-2-vision-companion) | specialist | MIT |
+
+### Research, benchmarks and learning · `portfolio-research-benchmarks`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [ai-research-public](https://github.com/turbo998/ai-research-public) | primary entry | not declared; review required |
+| [AIPC-Decision-Model-Finetune](https://github.com/turbo998/AIPC-Decision-Model-Finetune) | specialist | not declared; review required |
+| [benchmark-harness-engineering](https://github.com/turbo998/benchmark-harness-engineering) | specialist | MIT |
+| [copilot-benchmark](https://github.com/turbo998/copilot-benchmark) | upstream fork | not declared; review required |
+| [model-router](https://github.com/turbo998/model-router) | upstream fork | not declared; review required |
+| [test-copilot-asr-benchmarking](https://github.com/turbo998/test-copilot-asr-benchmarking) | upstream fork | not declared; review required |
+| [vibe-coding-notes](https://github.com/turbo998/vibe-coding-notes) | specialist | not declared; review required |
+| [david-share](https://github.com/turbo998/david-share) | upstream fork | MIT |
+
+### Visual generation and games · `portfolio-visual-gaming`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [ai-gaming-lab](https://github.com/turbo998/ai-gaming-lab) | primary entry | MIT |
+| [scrap-swarm](https://github.com/turbo998/scrap-swarm) | specialist | not declared; review required |
+| [tomageddon](https://github.com/turbo998/tomageddon) | upstream fork | MIT |
+| [MoneyPrinterTurbo](https://github.com/turbo998/MoneyPrinterTurbo) | upstream fork | MIT |
+
+### Security and operations · `portfolio-security-operations`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [turnstile](https://github.com/turbo998/turnstile) | upstream fork | MIT |
+
+### Cloud foundations and FinOps · `portfolio-cloud-foundations`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [Azure-Infra-Lab](https://github.com/turbo998/Azure-Infra-Lab) | primary entry | not declared; review required |
+| [Azure-Foundry-Quick-Start](https://github.com/turbo998/Azure-Foundry-Quick-Start) | specialist | not declared; review required |
+| [Azure-FAQ](https://github.com/turbo998/Azure-FAQ) | specialist | not declared; review required |
+| [azure-openai-faq](https://github.com/turbo998/azure-openai-faq) | specialist | MIT |
+
+### Applications and tools · `portfolio-application-demos`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [Vibe-Trading](https://github.com/turbo998/Vibe-Trading) | upstream fork | MIT |
+| [tokenusagealert](https://github.com/turbo998/tokenusagealert) | upstream fork | not declared; review required |
+| [copilot-usage-portal](https://github.com/turbo998/copilot-usage-portal) | specialist | not declared; review required |
+| [brightdata-webiq-demos](https://github.com/turbo998/brightdata-webiq-demos) | specialist | not declared; review required |
+| [copilot-multi-agent-dashboard](https://github.com/turbo998/copilot-multi-agent-dashboard) | specialist | not declared; review required |
+| [world-cup-sweepstake](https://github.com/turbo998/world-cup-sweepstake) | specialist | not declared; review required |
+| [cowork-investment-assessment](https://github.com/turbo998/cowork-investment-assessment) | upstream fork | MIT |
+
+### Publication and homepage · `portfolio-publication`
+
+| Repository | Role | License |
+| --- | --- | --- |
+| [turbo998.github.io](https://github.com/turbo998/turbo998.github.io) | primary entry | not declared; review required |
+
+## Maintenance checklist
+
+- Put new work in its owning repository; use links or explicitly versioned compatibility snapshots elsewhere.
+- Use native secret scanning, push protection, and Dependabot where available; unavailable features are not coverage.
+- A security policy or .gitignore does not remove tracked files, historical commits, attachments, or logs.
+- Revoke or rotate exposed credentials before cleaning the working tree and history; evidence must not reproduce secrets.
