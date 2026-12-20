@@ -16,6 +16,10 @@ This shift starts with enterprise bottlenecks, end-to-end integration and open-s
 [High-resolution observed-velocity SVG](cinetic/observed-velocity.svg):
 two snapshots of the same eight-repository pool, not exact 24h growth or prediction.
 
+[Four-study framework update](frameworks/README.en.md) / [中文](frameworks/README.md):
+independent Knolo entrypoints, AG-UI procurement approval, durable Omega investigation and Mirabase manufacturing ECN.
+Knolo overlaps the retained initial snapshot, not a second independent project. Reference code and budgets are not upstream product benchmarks.
+
 **Evidence limits:** TCO and reference approval/knowledge-contract fixtures are `synthetic`. Local rule timing and contract checks are not Cinetic, Knolo, model or cloud-service benchmarks. Gateway budgets are scoped subtotals; commercial licensing and support still require quotes. These examples cannot establish production SLAs, actual ROI or provider superiority.
 
 Offline verification from the repository root:

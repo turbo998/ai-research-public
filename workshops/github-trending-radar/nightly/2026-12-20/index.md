@@ -15,6 +15,10 @@
 [新仓真实观测窗口](cinetic/observed-velocity.json) ·
 [高清观测图](cinetic/observed-velocity.svg)：仅为同一八仓库池的双快照速率，不是全天24h增长或预测。
 
+[框架四专题更新包](frameworks/README.md) / [English](frameworks/README.en.md)：Knolo 独立入口、
+AG-UI 采购审批、Omega 可恢复调查与 Mirabase 制造 ECN。Knolo 与保留的初始快照重合，
+不计为第二个独立项目；四专题的参考代码与预算也不是上游产品基准。
+
 **证据边界**：TCO 和参考审批/知识契约样本为 `synthetic`；本地规则演示的计时或契约检查不是 Cinetic、Knolo、模型或云服务的性能基准。网关预算仅为示例范围内小计，商业许可和支持等仍待报价。不能从这些示例推断生产 SLA、真实 ROI 或供应商优越性。
 
 离线复核：在仓库根目录执行

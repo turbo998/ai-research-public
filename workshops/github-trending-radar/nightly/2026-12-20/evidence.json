@@ -43,6 +43,18 @@
       "missing": ["model latency", "actual customer ROI", "actual vendor prices"]
     },
     {
+      "topic": "frameworks-through-round4",
+      "report": "frameworks/workshops/github-trending-radar/report-2026-12-20.json",
+      "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",
+      "source_commit": "427034ead8815b1ebe133c4b9f8a1afa79741cdd",
+      "public_archive_sha256": "4aa03c2347960325313c4b659e7f0cb18b3128377c0710435dd719a9afd2fc57",
+      "scope": "Four source-authored studies; Knolo overlaps the retained initial snapshot and is not counted as a second independent project",
+      "reference_checks": "Mirabase local reference17 passed; one optional browser test skipped; no upstream product/model execution",
+      "capabilities": "anonymized_reported; independently_reproduced=false",
+      "tco": "synthetic",
+      "missing": ["exact 24h baseline", "actual customer ROI", "upstream product performance"]
+    },
+    {
       "topic": "knolo",
       "report": "knolo/workshops/github-trending-radar/report-2026-12-20.json",
       "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",
