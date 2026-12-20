@@ -18,6 +18,10 @@ Pro、CloudSync、分享和 Cloud API 受单独服务条款约束。macOS 启动
 场景与架构分析，不重新分发上游完整 README 或源码。核心/企业版、提供商和托管服务
 许可分别核验；合成范围小计不是厂商报价，未部署网关或运行模型。
 
+Agent Skills 专题引用 Google 的 Apache-2.0 仓库、Agent Skills/MCP 规范和微软
+官方连接文档。117提示的 SDK 评估及百分比为上游报告，未独立复现；不反推通过数量。
+本包不分发上游技能文件或评测题目，六个参考控制样本与任务预算均为原创合成数据。
+
 | 专题 / 内容 | 公开出处与归属 |
 |---|---|
 | **Terminal-Bench 4.1 (`tbench.ai` / Harbor Framework) 架构、帕累托经济学与 66 项容器 Agent 深度评测 (`terminal-bench-4-1`，2026-11-19)** | 公开榜单与数据集元数据引用自 Stanford & Laude Institute 维护的 [Terminal-Bench (`tbench.ai`)](https://www.tbench.ai/)、[`harbor-framework/terminal-bench@v4.1.0`](https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0)（`Apache-2.0`）与 [Harbor Hub Dataset](https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5)（快照时间 `2026-11-19T03:41:57Z`，干净汇总包 SHA-256 `2f612504302183339b0b6e37938aa7adcb2728279ac839a8d548f052a47959cc`，标注 `anonymized_reported` / `public_leaderboard_snapshot`, `independently_reproduced=false`）。本库仅收录原创架构分析、帕累托计算与无污染汇总指标（零题目原文、零判分脚本、零 Canary GUID）；完整核验台账见 [`docs/research/terminal-bench-4-1/evidence.json`](docs/research/terminal-bench-4-1/evidence.json) |

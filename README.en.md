@@ -20,7 +20,7 @@ Public architecture decision playbooks, deterministic model/agent benchmarks, an
 **Enterprise AI application research — 2026-12-20:**
 [English collection](workshops/github-trending-radar/nightly/2026-12-20/index.en.md) ·
 [中文](workshops/github-trending-radar/nightly/2026-12-20/index.md).
-Cinetic editable content, Knolo version-pinned handoff, Anarlog meeting knowledge and enterprise AI gateway selection include bilingual
+Cinetic editable content, Knolo version-pinned handoff, Anarlog meeting knowledge, enterprise AI gateways and Agent Skills include bilingual
 FAQs, H5s, 7-Cards and sealed data. TCO/reference fixtures are synthetic; exact 24h
 growth, product performance and actual ROI are unmeasured.
 

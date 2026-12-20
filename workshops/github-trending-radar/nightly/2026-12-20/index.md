@@ -10,6 +10,7 @@
 | Knolo | 固定版本企业知识交接与离线检索；对比 LlamaIndex、Copilot Studio 和 Azure AI Search | [中文 FAQ](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.md) · [EN](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.en.md) · [H5](knolo/workshops/github-trending-radar/daily/2026-12-20.html) · [7-Card](knolo/workshops/github-trending-radar/cards.html) · [数据](knolo/workshops/github-trending-radar/report-2026-12-20.json) |
 | Anarlog | 会议录音、AI处理与分享独立授权；对比 Meetily 与 Teams 托管治理 | [中文 FAQ](anarlog/anarlog-meeting-knowledge-selection-faq.md) · [EN](anarlog/anarlog-meeting-knowledge-selection-faq.en.md) · [H5](anarlog/workbench.html) · [7-Card](anarlog/cards.html) · [数据](anarlog/report.json) |
 | 企业 AI 网关 | freellmapi个人实验、LiteLLM/Bifrost自建代理与微软托管治理；合同、预算与实际模型绑定分开核验 | [中文 FAQ](gateway/enterprise-ai-gateway-selection-faq.md) · [EN](gateway/enterprise-ai-gateway-selection-faq.en.md) · [H5](gateway/workbench.html) · [7-Card](gateway/cards.html) · [数据](gateway/report.json) |
+| Agent Skills | SDK方法知识、MCP工具授权与托管流程分层；上游117提示评估不是企业ROI | [中文 FAQ](skills/agent-skills-enterprise-selection-faq.md) · [EN](skills/agent-skills-enterprise-selection-faq.en.md) · [H5](skills/workbench.html) · [7-Card](skills/cards.html) · [数据](skills/report.json) |
 
 [新仓真实观测窗口](cinetic/observed-velocity.json) ·
 [高清观测图](cinetic/observed-velocity.svg)：仅为同一八仓库池的双快照速率，不是全天24h增长或预测。

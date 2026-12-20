@@ -19,7 +19,7 @@
 
 **2026-12-20 企业 AI 应用研究**：[中文合集](workshops/github-trending-radar/nightly/2026-12-20/index.md) ·
 [English](workshops/github-trending-radar/nightly/2026-12-20/index.en.md)。
-Cinetic 可编辑内容、Knolo 固定版本知识交接、Anarlog 会议知识与企业 AI 网关选型均有双语 FAQ、H5、7-Card 和封存数据。
+Cinetic 可编辑内容、Knolo 固定版本知识交接、Anarlog 会议知识、企业 AI 网关与 Agent Skills 选型均有双语 FAQ、H5、7-Card 和封存数据。
 TCO/参考契约为合成情景；精确 24h 增长、产品性能和真实 ROI 未测量。
 
 | 高频工作台 | 适用场景 | 双语直达入口 |

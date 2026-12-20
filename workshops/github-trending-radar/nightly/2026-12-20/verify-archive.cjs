@@ -29,6 +29,12 @@ assert.equal(gateway.product_latency_p95_ms,null);
 assert.equal(gateway.actual_vendor_prices,null);
 assert.equal(gateway.tco.complete_procurement_tco,false);
 assert.deepEqual(gateway.tco.paths.map(item=>item.scoped_subtotal_usd),[4795,4135]);
+const skills=JSON.parse(fs.readFileSync(path.join(base,'skills','report.json'),'utf8'));
+assert.equal(skills.cases.length,6);
+assert.equal(skills.model_called,false);
+assert.equal(skills.model_latency_ms,null);
+assert.equal(skills.tco.first_positive_integer_task_count,21);
+assert.deepEqual(skills.tco.paths.map(item=>item.scoped_subtotal_usd),[3600,2920]);
 let files=0,cards=0,links=0;
 function walk(directory) {
   for(const entry of fs.readdirSync(directory,{withFileTypes:true})) {

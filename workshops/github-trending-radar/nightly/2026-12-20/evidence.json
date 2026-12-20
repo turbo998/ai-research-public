@@ -33,6 +33,16 @@
       "missing": ["product latency", "product throughput", "model quality", "actual customer ROI", "actual vendor prices"]
     },
     {
+      "topic": "skills",
+      "report": "skills/report.json",
+      "report_sha256": "5a5c263422c2d41e562f1b5c3bd32458112149c9c83764853c06b9504bc6f484",
+      "capabilities": "anonymized_reported; independently_reproduced=false",
+      "upstream_evaluation": "117-prompt SDK harness; rounded reported model scores, no reconstructed integer pass counts",
+      "reference_checks": "Six synthetic local authority-boundary cases, not product authorization",
+      "tco": "synthetic same-task scoped subtotal with integer crossover, not measured productivity",
+      "missing": ["model latency", "actual customer ROI", "actual vendor prices"]
+    },
+    {
       "topic": "knolo",
       "report": "knolo/workshops/github-trending-radar/report-2026-12-20.json",
       "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",
