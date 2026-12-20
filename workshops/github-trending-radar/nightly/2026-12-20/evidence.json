@@ -24,6 +24,15 @@
       "missing": ["meeting latency", "transcription quality", "model confidence", "actual customer ROI"]
     },
     {
+      "topic": "gateway",
+      "report": "gateway/report.json",
+      "report_sha256": "c5ac0be677aaaf0199e2dcba2bc1937e34b5ac1bf282c16d67d26b899f59f2a9",
+      "capabilities": "anonymized_reported; independently_reproduced=false",
+      "reference_checks": "Six synthetic local reference cases; not actual gateway authorization or model execution",
+      "tco": "synthetic scoped subtotal, not complete procurement TCO or vendor prices",
+      "missing": ["product latency", "product throughput", "model quality", "actual customer ROI", "actual vendor prices"]
+    },
+    {
       "topic": "knolo",
       "report": "knolo/workshops/github-trending-radar/report-2026-12-20.json",
       "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",

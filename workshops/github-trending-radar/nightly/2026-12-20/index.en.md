@@ -9,12 +9,13 @@ This shift starts with enterprise bottlenecks, end-to-end integration and open-s
 | Cinetic v3 | Editable product explainers, brand copy and revisions; code-based video tooling versus managed content platforms | [English FAQ](cinetic/cinetic-enterprise-content-selection-faq.en.md) · [中文](cinetic/cinetic-enterprise-content-selection-faq.md) · [H5](cinetic/workbench.en.html) · [7-Card](cinetic/cards.en.html) · [Data](cinetic/report.json) |
 | Knolo | Version-pinned enterprise knowledge handoff and offline retrieval; LlamaIndex, Copilot Studio and Azure AI Search alternatives | [English FAQ](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.en.md) · [中文](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.md) · [H5](knolo/workshops/github-trending-radar/daily/2026-12-20.en.html) · [7-Card](knolo/workshops/github-trending-radar/cards.en.html) · [Data](knolo/workshops/github-trending-radar/report-2026-12-20.json) |
 | Anarlog | Separate recording, AI-processing and sharing authority; Meetily versus managed Teams governance | [English FAQ](anarlog/anarlog-meeting-knowledge-selection-faq.en.md) · [中文](anarlog/anarlog-meeting-knowledge-selection-faq.md) · [H5](anarlog/workbench.en.html) · [7-Card](anarlog/cards.en.html) · [Data](anarlog/report.json) |
+| Enterprise AI gateway | freellmapi experiments, LiteLLM/Bifrost proxies and Microsoft managed governance; separate contract, budget and served-model bindings | [English FAQ](gateway/enterprise-ai-gateway-selection-faq.en.md) · [中文](gateway/enterprise-ai-gateway-selection-faq.md) · [H5](gateway/workbench.en.html) · [7-Card](gateway/cards.en.html) · [Data](gateway/report.json) |
 
 [Observed new-repository window](cinetic/observed-velocity.json) ·
 [High-resolution observed-velocity SVG](cinetic/observed-velocity.svg):
 two snapshots of the same eight-repository pool, not exact 24h growth or prediction.
 
-**Evidence limits:** TCO and reference approval/knowledge-contract fixtures are `synthetic`. Local rule timing and contract checks are not Cinetic, Knolo, model or cloud-service benchmarks. They cannot establish production SLAs, actual ROI or provider superiority.
+**Evidence limits:** TCO and reference approval/knowledge-contract fixtures are `synthetic`. Local rule timing and contract checks are not Cinetic, Knolo, model or cloud-service benchmarks. Gateway budgets are scoped subtotals; commercial licensing and support still require quotes. These examples cannot establish production SLAs, actual ROI or provider superiority.
 
 Offline verification from the repository root:
 `node workshops\github-trending-radar\nightly\2026-12-20\verify-archive.cjs`.

@@ -12,6 +12,10 @@ Remotion 与托管视频服务受独立商业条款约束；音乐、字体与�
 Anarlog 会议知识报告仅引用公开能力与明确未复现的启动样本；六个参考案例和预算为
 原创合成数据，没有采集实际会议或处理客户记录。
 
+网关专题引用 freellmapi 的 MIT 核心、LiteLLM 的 MIT 范围及独立企业目录许可、
+Bifrost 的 Apache-2.0 核心与微软托管服务文档。此归档仅含原创分析及自有合成数据，
+不把 OSS 许可、免费额度、模型别名或代理自建外推为企业 SLA、模型身份证明或隐私认证。
+
 ## Terminal-Bench 4.1 (`tbench.ai` / Harbor Framework) 架构、帕累托经济学与 66 项容器 Agent 深度评测（2026-11-19）
 
 - **Terminal-Bench & Harbor Framework (`harbor-framework/terminal-bench@v4.1.0`)**：上游评测框架采用 `Apache-2.0` 许可证（由 Stanford 与 Laude Institute 社区维护）。本库专题（[`docs/research/terminal-bench-4-1/`](docs/research/terminal-bench-4-1/README.md)）基于 `2026-11-19T03:41:57Z` 公开排行榜与任务级统计快照（标注 `anonymized_reported` / `public_leaderboard_snapshot`, `independently_reproduced=false`）开展原创帕累托经济学、多模型路由与领域反馈机理评述；为防止基准训练集污染，本库严禁且未收录任何题目正文、测试判分源码或 Canary GUID 字符串。涉及各参评模型与 CLI Agent 的产品名称及商标均归各自权利人所有。
