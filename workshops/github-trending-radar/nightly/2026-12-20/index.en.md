@@ -1,0 +1,21 @@
+# Enterprise AI applications, integration and selection — 2026-12-20
+
+[中文](index.md) · [Repository home](../../../../README.en.md) · [Homepage Radar](https://turbo998.github.io/github-radar.html)
+
+This shift starts with enterprise bottlenecks, end-to-end integration and open-source versus managed selection, not kernels or compilers. Popularity uses timestamped public GitHub observations. Exact 24-hour baselines are missing; daily badges and short-window samples are not substituted for 24h growth. Model and cloud-product capabilities were not independently reproduced.
+
+| Topic | Enterprise scenario and selection question | Bilingual deliverables |
+|---|---|---|
+| Cinetic v3 | Editable product explainers, brand copy and revisions; code-based video tooling versus managed content platforms | [English FAQ](cinetic/cinetic-enterprise-content-selection-faq.en.md) · [中文](cinetic/cinetic-enterprise-content-selection-faq.md) · [H5](cinetic/workbench.en.html) · [7-Card](cinetic/cards.en.html) · [Data](cinetic/report.json) |
+| Knolo | Version-pinned enterprise knowledge handoff and offline retrieval; LlamaIndex, Copilot Studio and Azure AI Search alternatives | [English FAQ](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.en.md) · [中文](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.md) · [H5](knolo/workshops/github-trending-radar/daily/2026-12-20.en.html) · [7-Card](knolo/workshops/github-trending-radar/cards.en.html) · [Data](knolo/workshops/github-trending-radar/report-2026-12-20.json) |
+
+**Evidence limits:** TCO and reference approval/knowledge-contract fixtures are `synthetic`. Local rule timing and contract checks are not Cinetic, Knolo, model or cloud-service benchmarks. They cannot establish production SLAs, actual ROI or provider superiority.
+
+Offline verification from the repository root:
+`node workshops\github-trending-radar\nightly\2026-12-20\verify-archive.cjs`.
+It checks sealed hashes, missing metrics, seven-card structure and local links,
+without running a model or upstream product.
+
+The Cinetic archive contains original analysis, sealed data, SVGs and H5s, not complete third-party webpages. Original-page hashes and per-item sources remain in the report; rendering code is available in the [homepage source repository](https://github.com/turbo998/Kee-Tech-Assets/tree/main/scripts). The portable Knolo package preserves archive bytes and independent evidence definitions without replacing the Cinetic daily leaderboard.
+
+Microsoft icons come from the official Azure V25 collection under its [diagram-use terms](https://learn.microsoft.com/en-us/azure/architecture/icons/). Cinetic's MIT and Knolo's Apache-2.0 do not cover third-party footage, commercial services, recordings, fonts or brand assets.

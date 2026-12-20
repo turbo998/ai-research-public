@@ -13,6 +13,11 @@
 
 ## 🚀 架构师高频快捷入口（SA Quick Launchpad）
 
+**2026-12-20 企业 AI 应用研究**：[中文合集](workshops/github-trending-radar/nightly/2026-12-20/index.md) ·
+[English](workshops/github-trending-radar/nightly/2026-12-20/index.en.md)。
+Cinetic 可编辑内容与 Knolo 固定版本知识交接具备双语 FAQ、H5、7-Card 与封存数据；
+TCO/参考契约为合成情景，精确 24h 增长、产品性能和真实 ROI 未测量。
+
 | 高频工作台 | 适用场景 | 双语直达入口 |
 |---|---|---|
 | **☁️ Azure AI Agent Infra 全栈 Playbook + 62 篇企业选型 FAQ** | Foundry / ACA / AKS / E2B 沙箱选型、PTU vs MaaS 精算、Fabric IQ vs AI Search、APIM AI Gateway、Purview/Defender 护栏 | [中文 Playbook](docs/research/azure-agent-infra/README.md) · [EN](docs/research/azure-agent-infra/README.en.md) · **[62 篇选型指南目录](docs/research/azure-agent-infra/selection-guides/README.md)** ([EN](docs/research/azure-agent-infra/selection-guides/README.en.md)) · [100K 沙箱计算器](docs/research/azure-agent-infra/selector.html) |

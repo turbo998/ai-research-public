@@ -17,6 +17,13 @@ Public architecture decision playbooks, deterministic model/agent benchmarks, an
 
 ## 🚀 Solution Architect Quick Launchpad
 
+**Enterprise AI application research — 2026-12-20:**
+[English collection](workshops/github-trending-radar/nightly/2026-12-20/index.en.md) ·
+[中文](workshops/github-trending-radar/nightly/2026-12-20/index.md).
+Cinetic editable content and Knolo version-pinned knowledge handoff include bilingual
+FAQs, H5s, 7-Cards and sealed data. TCO/reference fixtures are synthetic; exact 24h
+growth, product performance and actual ROI are unmeasured.
+
 | SA Workbench | Primary Enterprise Use Case | Direct Bilingual Links |
 |---|---|---|
 | **☁️ Azure AI Agent Infra Playbook + 62 Enterprise Selection Guides** | Foundry vs. ACA vs. AKS vs. E2B sandboxes, PTU vs. MaaS FinOps, Fabric IQ vs. AI Search, APIM AI Gateway, Purview/Defender guardrails | [EN Playbook](docs/research/azure-agent-infra/README.en.md) · [中文](docs/research/azure-agent-infra/README.md) · **[62 Selection Guides (EN)](docs/research/azure-agent-infra/selection-guides/README.en.md)** ([中文](docs/research/azure-agent-infra/selection-guides/README.md)) · [100K Sandbox Sizer](docs/research/azure-agent-infra/selector.html) |

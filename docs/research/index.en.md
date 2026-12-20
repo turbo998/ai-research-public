@@ -8,6 +8,11 @@ Canonical index of all public **Cloud & AI Solution Architect** deliverables, 7-
 
 ## 1. Cloud-Native Agent Infrastructure & Hyperscale Inference
 
+**2026-12-20 application and selection supplement:**
+[Cinetic / Knolo bilingual collection](../../workshops/github-trending-radar/nightly/2026-12-20/index.en.md).
+Focuses on editable product content, pinned knowledge handoff and open-source/managed
+trade-offs. Synthetic TCO is not measured ROI.
+
 | Deliverable (EN / 中文) | Architectural Scope | Key Deliverables & Verified Findings |
 |---|---|---|
 | **[Azure AI Agent Infrastructure Full-Stack Playbook](azure-agent-infra/README.en.md)** · **[中文](azure-agent-infra/README.md)** | 4-Layer Reference · 6 Runtimes · `AKSClaw` · `E2B Firecracker` · `HorizonDB` · **62 Selection Guides** | 27-chapter playbook (`Standard_D96as_v7` `108ms` UFFD restore, 261 nodes for 100K concurrent sandboxes), 23 IaC blueprints, 8 SVGs, deterministic sizer (`31/31` unit tests passing), **[62 Enterprise Azure AI Selection Guides](azure-agent-infra/selection-guides/README.en.md)** ([中文](azure-agent-infra/selection-guides/README.md)), [7-Card Report](azure-agent-infra/test-report.en.md) ([中文](azure-agent-infra/test-report.md) · [HTML](azure-agent-infra/cards.html)), and [H5 Workbench](azure-agent-infra/index.html) |

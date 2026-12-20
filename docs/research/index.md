@@ -8,6 +8,10 @@
 
 ## 1. 云原生 Agent 基础设施与超大规模推理（Cloud Agent Infra & Hyperscale Inference）
 
+**2026-12-20 企业应用与选型增补**：
+[Cinetic / Knolo 双语合集](../../workshops/github-trending-radar/nightly/2026-12-20/index.md)。
+聚焦可编辑产品内容、固定版本知识交接与开源/托管比较；合成 TCO 不作为实测 ROI。
+
 | 专题（中文 / English） | 核心架构域 | 核心交付物与实测结论 |
 |---|---|---|
 | **[Azure AI Agent Infrastructure 全栈方案设计与选型 Playbook](azure-agent-infra/README.md)** · **[English](azure-agent-infra/README.en.md)** | 4 层参考架构 · 6 大运行时 · `AKSClaw` · `E2B Firecracker` · `HorizonDB` · **62 篇选型指南** | 27 章全栈架构指南（`Standard_D96as_v7` `108ms` UFFD 恢复、261 节点承载 100K 并发沙箱）、23 套生产级 IaC 蓝图、8 幅 SVG、确定性容量计算器（`31/31` 单测通过）、**[62 篇企业级 Azure AI 选型指南](azure-agent-infra/selection-guides/README.md)**（[EN](azure-agent-infra/selection-guides/README.en.md)）、[7-Card 报告](azure-agent-infra/test-report.md)（[EN](azure-agent-infra/test-report.en.md) · [HTML](azure-agent-infra/cards.html)）与 [H5 交互工作台](azure-agent-infra/index.html) |

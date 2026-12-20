@@ -1,0 +1,29 @@
+{
+  "schema_version": "enterprise-research-evidence/1",
+  "shift_date": "2026-12-20",
+  "scope": "Enterprise applications, integration architecture and conditional selection; not product certification",
+  "topics": [
+    {
+      "topic": "cinetic",
+      "report": "cinetic/report.json",
+      "report_sha256": "4f9a7d5c39a5c0efddc32d9d585b467e20f855c1488a266b2d67a2ca23e50824",
+      "repository_observations": "measured GitHub daily badges and REST metadata with per-source timestamps",
+      "capabilities": "anonymized_reported; independently_reproduced=false",
+      "tco_and_approval_fixtures": "synthetic",
+      "latency": "measured local Node approval-demo processes; not video or model latency",
+      "missing": ["exact 24h baseline", "actual ROI", "model confidence", "Cinetic rendering benchmarks"]
+    },
+    {
+      "topic": "knolo",
+      "report": "knolo/workshops/github-trending-radar/report-2026-12-20.json",
+      "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",
+      "public_archive_sha256": "9d5e132b11a2e64d9f74f5ea4ccbea2e396cfc6033e40ffd801d678f38db6965",
+      "capabilities": "anonymized_reported; independently_reproduced=false",
+      "reference_checks": "7 synthetic reference cases replayed by the integrator; not Knolo product execution",
+      "tco": "synthetic",
+      "missing": ["exact 24h baseline", "actual customer ROI", "cloud retrieval benchmarks", "Knolo product performance"]
+    }
+  ],
+  "privacy": "No customer records, credentials, private routing paths, complete upstream skill source or complete third-party webpages in this archive",
+  "icons": "Official Microsoft Azure V25 icons used only for architectural documentation"
+}
