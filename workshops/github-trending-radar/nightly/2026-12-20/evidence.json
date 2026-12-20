@@ -11,7 +11,12 @@
       "capabilities": "anonymized_reported; independently_reproduced=false",
       "tco_and_approval_fixtures": "synthetic",
       "latency": "measured local Node approval-demo processes; not video or model latency",
-      "missing": ["exact 24h baseline", "actual ROI", "model confidence", "Cinetic rendering benchmarks"]
+      "missing": [
+        "exact 24h baseline",
+        "actual ROI",
+        "model confidence",
+        "Cinetic rendering benchmarks"
+      ]
     },
     {
       "topic": "anarlog",
@@ -21,7 +26,12 @@
       "startup": "Upstream macOS 5000-note fixture, not meeting latency; repeats not provided",
       "reference_checks": "Six synthetic local reference cases; not Anarlog authorization or legal certification",
       "tco": "synthetic, including licensing placeholders; not vendor prices",
-      "missing": ["meeting latency", "transcription quality", "model confidence", "actual customer ROI"]
+      "missing": [
+        "meeting latency",
+        "transcription quality",
+        "model confidence",
+        "actual customer ROI"
+      ]
     },
     {
       "topic": "gateway",
@@ -30,7 +40,13 @@
       "capabilities": "anonymized_reported; independently_reproduced=false",
       "reference_checks": "Six synthetic local reference cases; not actual gateway authorization or model execution",
       "tco": "synthetic scoped subtotal, not complete procurement TCO or vendor prices",
-      "missing": ["product latency", "product throughput", "model quality", "actual customer ROI", "actual vendor prices"]
+      "missing": [
+        "product latency",
+        "product throughput",
+        "model quality",
+        "actual customer ROI",
+        "actual vendor prices"
+      ]
     },
     {
       "topic": "skills",
@@ -40,19 +56,27 @@
       "upstream_evaluation": "117-prompt SDK harness; rounded reported model scores, no reconstructed integer pass counts",
       "reference_checks": "Six synthetic local authority-boundary cases, not product authorization",
       "tco": "synthetic same-task scoped subtotal with integer crossover, not measured productivity",
-      "missing": ["model latency", "actual customer ROI", "actual vendor prices"]
+      "missing": [
+        "model latency",
+        "actual customer ROI",
+        "actual vendor prices"
+      ]
     },
     {
-      "topic": "frameworks-through-round4",
+      "topic": "frameworks-through-round5",
       "report": "frameworks/workshops/github-trending-radar/report-2026-12-20.json",
       "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",
-      "source_commit": "427034ead8815b1ebe133c4b9f8a1afa79741cdd",
-      "public_archive_sha256": "4aa03c2347960325313c4b659e7f0cb18b3128377c0710435dd719a9afd2fc57",
-      "scope": "Four source-authored studies; Knolo overlaps the retained initial snapshot and is not counted as a second independent project",
+      "source_commit": "4d1e72866dabb670cee1d73f48c97881425d3150",
+      "public_archive_sha256": "75b819e470d5f4ec1d7c80874ad26bf519c87c1794300abb7944e50ee8320b3a",
+      "scope": "Five finalized source studies; R6 excluded; Knolo overlaps retained initial snapshot",
       "reference_checks": "Mirabase local reference17 passed; one optional browser test skipped; no upstream product/model execution",
       "capabilities": "anonymized_reported; independently_reproduced=false",
       "tco": "synthetic",
-      "missing": ["exact 24h baseline", "actual customer ROI", "upstream product performance"]
+      "missing": [
+        "exact 24h baseline",
+        "actual customer ROI",
+        "upstream product performance"
+      ]
     },
     {
       "topic": "knolo",
@@ -62,7 +86,12 @@
       "capabilities": "anonymized_reported; independently_reproduced=false",
       "reference_checks": "7 synthetic reference cases replayed by the integrator; not Knolo product execution",
       "tco": "synthetic",
-      "missing": ["exact 24h baseline", "actual customer ROI", "cloud retrieval benchmarks", "Knolo product performance"]
+      "missing": [
+        "exact 24h baseline",
+        "actual customer ROI",
+        "cloud retrieval benchmarks",
+        "Knolo product performance"
+      ]
     }
   ],
   "privacy": "No customer records, credentials, private routing paths, complete upstream skill source or complete third-party webpages in this archive",
