@@ -8,6 +8,10 @@ Remotion 与托管视频服务受独立商业条款约束；音乐、字体与�
 微软官方 Azure V25 图标仅依照其架构图和文档使用条件嵌入原创 SVG。
 本增补不重新分发完整第三方网页、上游技能源码或示例影片。
 
+`fastrepl/anarlog` 核心 MIT 许可不涵盖其 Pro/云服务，也不是隐私或行业认证。
+Anarlog 会议知识报告仅引用公开能力与明确未复现的启动样本；六个参考案例和预算为
+原创合成数据，没有采集实际会议或处理客户记录。
+
 ## Terminal-Bench 4.1 (`tbench.ai` / Harbor Framework) 架构、帕累托经济学与 66 项容器 Agent 深度评测（2026-11-19）
 
 - **Terminal-Bench & Harbor Framework (`harbor-framework/terminal-bench@v4.1.0`)**：上游评测框架采用 `Apache-2.0` 许可证（由 Stanford 与 Laude Institute 社区维护）。本库专题（[`docs/research/terminal-bench-4-1/`](docs/research/terminal-bench-4-1/README.md)）基于 `2026-11-19T03:41:57Z` 公开排行榜与任务级统计快照（标注 `anonymized_reported` / `public_leaderboard_snapshot`, `independently_reproduced=false`）开展原创帕累托经济学、多模型路由与领域反馈机理评述；为防止基准训练集污染，本库严禁且未收录任何题目正文、测试判分源码或 Canary GUID 字符串。涉及各参评模型与 CLI Agent 的产品名称及商标均归各自权利人所有。

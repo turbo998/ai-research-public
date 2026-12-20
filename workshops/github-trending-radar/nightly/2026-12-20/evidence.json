@@ -14,6 +14,16 @@
       "missing": ["exact 24h baseline", "actual ROI", "model confidence", "Cinetic rendering benchmarks"]
     },
     {
+      "topic": "anarlog",
+      "report": "anarlog/report.json",
+      "report_sha256": "0c0170e5600991893e79368eb299ecb29c9842aae248db5aedfddbfe81da1acb",
+      "capabilities": "anonymized_reported; independently_reproduced=false",
+      "startup": "Upstream macOS 5000-note fixture, not meeting latency; repeats not provided",
+      "reference_checks": "Six synthetic local reference cases; not Anarlog authorization or legal certification",
+      "tco": "synthetic, including licensing placeholders; not vendor prices",
+      "missing": ["meeting latency", "transcription quality", "model confidence", "actual customer ROI"]
+    },
+    {
       "topic": "knolo",
       "report": "knolo/workshops/github-trending-radar/report-2026-12-20.json",
       "report_sha256": "e353fe815f760dce87ad2be2a683d6bc3b381b2a2ec6c99c3060bb748aaa60d2",

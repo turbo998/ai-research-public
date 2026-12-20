@@ -8,6 +8,10 @@
 |---|---|---|
 | Cinetic v3 | 可编辑产品讲解、品牌文案与反复改版；对比代码视频工具链和托管内容平台 | [中文 FAQ](cinetic/cinetic-enterprise-content-selection-faq.md) · [EN](cinetic/cinetic-enterprise-content-selection-faq.en.md) · [H5](cinetic/workbench.html) · [7-Card](cinetic/cards.html) · [数据](cinetic/report.json) |
 | Knolo | 固定版本企业知识交接与离线检索；对比 LlamaIndex、Copilot Studio 和 Azure AI Search | [中文 FAQ](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.md) · [EN](knolo/workshops/github-trending-radar/docs/2026-12-20-knolo-enterprise-knowledge-selection-faq.en.md) · [H5](knolo/workshops/github-trending-radar/daily/2026-12-20.html) · [7-Card](knolo/workshops/github-trending-radar/cards.html) · [数据](knolo/workshops/github-trending-radar/report-2026-12-20.json) |
+| Anarlog | 会议录音、AI处理与分享独立授权；对比 Meetily 与 Teams 托管治理 | [中文 FAQ](anarlog/anarlog-meeting-knowledge-selection-faq.md) · [EN](anarlog/anarlog-meeting-knowledge-selection-faq.en.md) · [H5](anarlog/workbench.html) · [7-Card](anarlog/cards.html) · [数据](anarlog/report.json) |
+
+[新仓真实观测窗口](cinetic/observed-velocity.json) ·
+[高清观测图](cinetic/observed-velocity.svg)：仅为同一八仓库池的双快照速率，不是全天24h增长或预测。
 
 **证据边界**：TCO 和参考审批/知识契约样本为 `synthetic`；本地规则演示的计时或契约检查不是 Cinetic、Knolo、模型或云服务的性能基准。不能从这些示例推断生产 SLA、真实 ROI 或供应商优越性。
 

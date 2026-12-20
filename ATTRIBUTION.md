@@ -10,6 +10,10 @@ Knolo 能力引用自 `HiveForensics-AI/knolo-core`（Apache-2.0），均未进�
 微软图标来自官方 Azure V25 集合，限架构图与文档用途。完整第三方网页、录音、
 品牌素材和上游技能源码不在本增补包中；许可不能外推至这些资产。
 
+Anarlog 会议知识专题引用 `fastrepl/anarlog` 核心 MIT 代码与官方产品文档；
+Pro、CloudSync、分享和 Cloud API 受单独服务条款约束。macOS 启动样本为
+上游报告，未独立复现；会议、模型与真实 ROI 未测量。参考规则与 TCO 为原创合成示例。
+
 | 专题 / 内容 | 公开出处与归属 |
 |---|---|
 | **Terminal-Bench 4.1 (`tbench.ai` / Harbor Framework) 架构、帕累托经济学与 66 项容器 Agent 深度评测 (`terminal-bench-4-1`，2026-11-19)** | 公开榜单与数据集元数据引用自 Stanford & Laude Institute 维护的 [Terminal-Bench (`tbench.ai`)](https://www.tbench.ai/)、[`harbor-framework/terminal-bench@v4.1.0`](https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0)（`Apache-2.0`）与 [Harbor Hub Dataset](https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5)（快照时间 `2026-11-19T03:41:57Z`，干净汇总包 SHA-256 `2f612504302183339b0b6e37938aa7adcb2728279ac839a8d548f052a47959cc`，标注 `anonymized_reported` / `public_leaderboard_snapshot`, `independently_reproduced=false`）。本库仅收录原创架构分析、帕累托计算与无污染汇总指标（零题目原文、零判分脚本、零 Canary GUID）；完整核验台账见 [`docs/research/terminal-bench-4-1/evidence.json`](docs/research/terminal-bench-4-1/evidence.json) |

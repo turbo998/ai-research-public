@@ -15,6 +15,13 @@ assert.equal(report.fastest_rising_day_badge.length,8);
 assert.ok(report.top15.every(row=>row.growth_24h_pct===null));
 assert.equal(report.tco.provenance,'synthetic');
 assert.equal(report.approval_demo.model_confidence,null);
+const meeting=JSON.parse(fs.readFileSync(path.join(base,'anarlog','report.json'),'utf8'));
+assert.equal(meeting.cases.length,6);
+assert.ok(meeting.cases.every(item=>item.actual===item.expected&&item.actual===item.reversed));
+assert.equal(meeting.model_confidence,null);
+assert.equal(meeting.meeting_latency_ms,null);
+assert.equal(meeting.actual_customer_roi,null);
+assert.deepEqual(meeting.tco.paths.map(item=>item.monthly_total_usd),[6000,3260,2900]);
 let files=0,cards=0,links=0;
 function walk(directory) {
   for(const entry of fs.readdirSync(directory,{withFileTypes:true})) {
