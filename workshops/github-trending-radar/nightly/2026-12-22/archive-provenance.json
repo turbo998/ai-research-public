@@ -22,6 +22,13 @@
       "transformations": []
     },
     {
+      "target": "workshops/github-trending-radar/evidence/2026-12-22/metadata-031519.json",
+      "source_sha256": "cec610e5f92f0fb2e2a244ce8293850a36296fb4acb715f53ff80ef714c6ddef",
+      "archive_sha256": "cec610e5f92f0fb2e2a244ce8293850a36296fb4acb715f53ff80ef714c6ddef",
+      "bytes": 11371,
+      "transformations": []
+    },
+    {
       "target": "workshops/github-trending-radar/evidence/2026-12-22/metadata-232742.json",
       "source_sha256": "5ca7ef50047bb8aa535df482407de3356e7ce7ba8528aaffe8bed90b82a8a3f2",
       "archive_sha256": "5ca7ef50047bb8aa535df482407de3356e7ce7ba8528aaffe8bed90b82a8a3f2",
@@ -89,6 +96,41 @@
       "source_sha256": "313a8534b46cbb9586631481624c88bba065307524e508a46330c58f960f612a",
       "archive_sha256": "313a8534b46cbb9586631481624c88bba065307524e508a46330c58f960f612a",
       "bytes": 695,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/evidence/2026-12-22/public-sources-030915.json",
+      "source_sha256": "b74de67ce0e745d3774621d647fd4077f53aca405856bc2b0ebf023039e8dae4",
+      "archive_sha256": "b74de67ce0e745d3774621d647fd4077f53aca405856bc2b0ebf023039e8dae4",
+      "bytes": 710,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/evidence/2026-12-22/public-sources-031859.json",
+      "source_sha256": "a082259cda7eaa094942c62a8c5d9f25bbf9cf9aeef7fd11e3c8304259db3183",
+      "archive_sha256": "a082259cda7eaa094942c62a8c5d9f25bbf9cf9aeef7fd11e3c8304259db3183",
+      "bytes": 697,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/evidence/2026-12-22/public-sources-032902.json",
+      "source_sha256": "fb2a605f36c3cd1e0bb6f1cd25742642e63f78224d5308784884c7f6d65a9300",
+      "archive_sha256": "fb2a605f36c3cd1e0bb6f1cd25742642e63f78224d5308784884c7f6d65a9300",
+      "bytes": 694,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/evidence/2026-12-22/public-sources-034034.json",
+      "source_sha256": "ca94111954700e8cfb61cabf29e2294bba797321b82024c1734b551d5c44a8d3",
+      "archive_sha256": "ca94111954700e8cfb61cabf29e2294bba797321b82024c1734b551d5c44a8d3",
+      "bytes": 694,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/evidence/2026-12-22/public-sources-034544.json",
+      "source_sha256": "426933cdcbc55b6c60f4542428ce028770d81bbe8db3864dfae242f467d98b24",
+      "archive_sha256": "426933cdcbc55b6c60f4542428ce028770d81bbe8db3864dfae242f467d98b24",
+      "bytes": 1332,
       "transformations": []
     },
     {
@@ -183,9 +225,9 @@
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/editorial.json",
-      "source_sha256": "7742721d8cc39b44691fe704a4060b9780db7b974dc0ac7036d356653d70cc81",
-      "archive_sha256": "7742721d8cc39b44691fe704a4060b9780db7b974dc0ac7036d356653d70cc81",
-      "bytes": 13813,
+      "source_sha256": "a5db5f3e8113bbc2a48aea6697e900015ffbcac5e7a17b624777eb427b8ea4c2",
+      "archive_sha256": "a5db5f3e8113bbc2a48aea6697e900015ffbcac5e7a17b624777eb427b8ea4c2",
+      "bytes": 13963,
       "transformations": []
     },
     {
@@ -211,23 +253,23 @@
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/observed-velocity.en.svg",
-      "source_sha256": "b5a891b805f6248fb19b772340be5368fbd444214f37a8ba7dea8789a6413640",
-      "archive_sha256": "b5a891b805f6248fb19b772340be5368fbd444214f37a8ba7dea8789a6413640",
-      "bytes": 3900,
+      "source_sha256": "7125288a8e20d52836b6731af217fd87c7fa57fe35188eb7d765ffe20cb8ad12",
+      "archive_sha256": "7125288a8e20d52836b6731af217fd87c7fa57fe35188eb7d765ffe20cb8ad12",
+      "bytes": 3975,
       "transformations": []
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/observed-velocity.json",
-      "source_sha256": "2c01a480cae850c294b67a7e5809a8a6af2c24a99a90b101c3fa952481b57c4e",
-      "archive_sha256": "2c01a480cae850c294b67a7e5809a8a6af2c24a99a90b101c3fa952481b57c4e",
-      "bytes": 3547,
+      "source_sha256": "29c0fd5e947d7513dc032d07ee511893f2401c5d01050086e97e1e41556409ad",
+      "archive_sha256": "29c0fd5e947d7513dc032d07ee511893f2401c5d01050086e97e1e41556409ad",
+      "bytes": 3553,
       "transformations": []
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/observed-velocity.svg",
-      "source_sha256": "3cde781b6a6592c240fe70c78953ccebf9eadbbc8b784a546717f2fb9a90760e",
-      "archive_sha256": "3cde781b6a6592c240fe70c78953ccebf9eadbbc8b784a546717f2fb9a90760e",
-      "bytes": 3869,
+      "source_sha256": "a61271ef0a43a2b34e3ec6fdbb85268820b3321dae6f2c5047064fb8cdcf88aa",
+      "archive_sha256": "a61271ef0a43a2b34e3ec6fdbb85268820b3321dae6f2c5047064fb8cdcf88aa",
+      "bytes": 3944,
       "transformations": []
     },
     {
@@ -316,6 +358,358 @@
       "source_sha256": "0d2d0a91e4b9b9d7808c9d59757899cac606e7304a7dbd13059577807d55ff41",
       "archive_sha256": "0d2d0a91e4b9b9d7808c9d59757899cac606e7304a7dbd13059577807d55ff41",
       "bytes": 5878,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.architecture.en.svg",
+      "source_sha256": "3036936f701e368b47bf01caaa60a8da1f34dc0c4a2c2de36e62cdad18c3e72f",
+      "archive_sha256": "3036936f701e368b47bf01caaa60a8da1f34dc0c4a2c2de36e62cdad18c3e72f",
+      "bytes": 5059,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.architecture.svg",
+      "source_sha256": "402201fb77567b92af5463cf5bd2874808bcaa439ede7dfb9c9c20506e6af234",
+      "archive_sha256": "402201fb77567b92af5463cf5bd2874808bcaa439ede7dfb9c9c20506e6af234",
+      "bytes": 4935,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.cards.en.html",
+      "source_sha256": "1cde2e67840d9840f861e2b8ee711a70b106bdff7802d296519bc0ab1f28e9c6",
+      "archive_sha256": "1cde2e67840d9840f861e2b8ee711a70b106bdff7802d296519bc0ab1f28e9c6",
+      "bytes": 10264,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.cards.html",
+      "source_sha256": "ddad7072b7311ec7bcffbbc1c1116d159cdad7436cdf21df1b169d34790b60a7",
+      "archive_sha256": "ddad7072b7311ec7bcffbbc1c1116d159cdad7436cdf21df1b169d34790b60a7",
+      "bytes": 9921,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.en.html",
+      "source_sha256": "6b31de9da789bc7637e57fd1f6ad3ebd9f443d3f15a218ae0a764c8e389ee8df",
+      "archive_sha256": "6b31de9da789bc7637e57fd1f6ad3ebd9f443d3f15a218ae0a764c8e389ee8df",
+      "bytes": 20566,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.faq.en.md",
+      "source_sha256": "6e1d7b996005a1d806db4e02ef167f33409c2dbac0aaca155bd65f6dcf711286",
+      "archive_sha256": "ec3358761a6b36d6de8da6efd55c5f7e502349be43c99006ca1fbbca260b4bf8",
+      "bytes": 9913,
+      "transformations": [
+        {
+          "from": "r10-voicestudio.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.en.html"
+        },
+        {
+          "from": "r10-voicestudio.cards.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.cards.en.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.faq.md",
+      "source_sha256": "ad623314865f5e4c03c6f554c19bed15324146d7904983381674ca74ac94d87e",
+      "archive_sha256": "8ddf0157c6e1e5f5ecd0eadb7acc735a6ca669bcb546d1c3986306afb8dc95e6",
+      "bytes": 9369,
+      "transformations": [
+        {
+          "from": "r10-voicestudio.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.html"
+        },
+        {
+          "from": "r10-voicestudio.cards.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.cards.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.html",
+      "source_sha256": "c6ab79924984bd23882a3438cd25214b1e0fc829379bf2a7abc0692ce36d2802",
+      "archive_sha256": "c6ab79924984bd23882a3438cd25214b1e0fc829379bf2a7abc0692ce36d2802",
+      "bytes": 19850,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.json",
+      "source_sha256": "a2f5e31c8b226ecaf7bb5e936fff8e15878558c2dbd7770117a4a5157e391c34",
+      "archive_sha256": "a2f5e31c8b226ecaf7bb5e936fff8e15878558c2dbd7770117a4a5157e391c34",
+      "bytes": 18257,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.report.json",
+      "source_sha256": "ac32f8f5895ea787bc16a9a5b98364baecada6f13706b3d9fb566982aa3e39b5",
+      "archive_sha256": "ac32f8f5895ea787bc16a9a5b98364baecada6f13706b3d9fb566982aa3e39b5",
+      "bytes": 5877,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.architecture.en.svg",
+      "source_sha256": "a65c6a06a093ccc2e2dcd7f4a99c0639a3a829e1f26c27394cfb74abde2cd46a",
+      "archive_sha256": "a65c6a06a093ccc2e2dcd7f4a99c0639a3a829e1f26c27394cfb74abde2cd46a",
+      "bytes": 5061,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.architecture.svg",
+      "source_sha256": "cd2038383ea88da6f10bca9169090bc9fbb1fc4efa2a047c95a7f7e86a2a25f7",
+      "archive_sha256": "cd2038383ea88da6f10bca9169090bc9fbb1fc4efa2a047c95a7f7e86a2a25f7",
+      "bytes": 4907,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.cards.en.html",
+      "source_sha256": "337ccebb3857689bd5bcef7f3bfa20c9c28e41c2834b87647e7e0e70139c8ae3",
+      "archive_sha256": "337ccebb3857689bd5bcef7f3bfa20c9c28e41c2834b87647e7e0e70139c8ae3",
+      "bytes": 10250,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.cards.html",
+      "source_sha256": "9ab25a01a52efed87140fa3a41a3bc21a3976536afbf5039ce043f15ed3e5de2",
+      "archive_sha256": "9ab25a01a52efed87140fa3a41a3bc21a3976536afbf5039ce043f15ed3e5de2",
+      "bytes": 9878,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.en.html",
+      "source_sha256": "9400388a0f7c31bc9821b7e339b7f195a151431c4cd89d4375889004aaa1a871",
+      "archive_sha256": "9400388a0f7c31bc9821b7e339b7f195a151431c4cd89d4375889004aaa1a871",
+      "bytes": 19804,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.faq.en.md",
+      "source_sha256": "c4f5509889d5ac0df5dde4b7a2295572410a5e34f90615efc4220fe28b6aab2b",
+      "archive_sha256": "3985f5fed8efae0a93692bb6e2ad8183d6d7b5bb662cb9c3185f0621b641a9a3",
+      "bytes": 9189,
+      "transformations": [
+        {
+          "from": "r11-pi.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.en.html"
+        },
+        {
+          "from": "r11-pi.cards.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.cards.en.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.faq.md",
+      "source_sha256": "c5262bf2250b0c4b0cf9f19d2c013f8bed947550ed863ae018592f85da225bd9",
+      "archive_sha256": "18eadfdb14d77f3ac50c0194f70fc6f75cd39d87743f1e5a43ea2d0763d48ef9",
+      "bytes": 8726,
+      "transformations": [
+        {
+          "from": "r11-pi.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.html"
+        },
+        {
+          "from": "r11-pi.cards.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.cards.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.html",
+      "source_sha256": "a08031263e91c41012e6b23731bf4259c5b9fc69433ad649de1918a841b9efe8",
+      "archive_sha256": "a08031263e91c41012e6b23731bf4259c5b9fc69433ad649de1918a841b9efe8",
+      "bytes": 19160,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.json",
+      "source_sha256": "8ed40af1b4f9048ba3781f94437b8e94a80ba389063673d137a4705a203153e9",
+      "archive_sha256": "8ed40af1b4f9048ba3781f94437b8e94a80ba389063673d137a4705a203153e9",
+      "bytes": 17066,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r11-pi.report.json",
+      "source_sha256": "a6213d471700028f391d0dce63e0d61c41565cd7607497d1b8cfc9a60e158b27",
+      "archive_sha256": "a6213d471700028f391d0dce63e0d61c41565cd7607497d1b8cfc9a60e158b27",
+      "bytes": 5487,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.architecture.en.svg",
+      "source_sha256": "4e2acbf542db124da08f3fca903906932bdf38d0fec023dc7439472e598239b5",
+      "archive_sha256": "4e2acbf542db124da08f3fca903906932bdf38d0fec023dc7439472e598239b5",
+      "bytes": 5040,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.architecture.svg",
+      "source_sha256": "f47f37b92d12fddc9fc19dd8051ac7dbae4aa291b63f0574975ae6e960af19fb",
+      "archive_sha256": "f47f37b92d12fddc9fc19dd8051ac7dbae4aa291b63f0574975ae6e960af19fb",
+      "bytes": 4910,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.cards.en.html",
+      "source_sha256": "8229b6c1ce94742625c7d4953e8456e1f0b96bc779761ac8ba80d928c0f79648",
+      "archive_sha256": "8229b6c1ce94742625c7d4953e8456e1f0b96bc779761ac8ba80d928c0f79648",
+      "bytes": 10190,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.cards.html",
+      "source_sha256": "7f658ca0368f2c51a2931af47789358c4c2b881de69b9a79e11dd0ac8b6634f6",
+      "archive_sha256": "7f658ca0368f2c51a2931af47789358c4c2b881de69b9a79e11dd0ac8b6634f6",
+      "bytes": 9817,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.en.html",
+      "source_sha256": "25eb7c3f66492b81d1fe6c05384cce070130a570a9c78c5f62d63303c05f66a5",
+      "archive_sha256": "25eb7c3f66492b81d1fe6c05384cce070130a570a9c78c5f62d63303c05f66a5",
+      "bytes": 20062,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.faq.en.md",
+      "source_sha256": "3b38e19885a84dc70a6d5d4c8222ff0e28f6b4f92c003568a9e811ed2e971649",
+      "archive_sha256": "f5fbd00b5b553c43c6a65032c5cd8f1c3cef43804f26583da5f8576b537ba39a",
+      "bytes": 9426,
+      "transformations": [
+        {
+          "from": "r12-garak.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.en.html"
+        },
+        {
+          "from": "r12-garak.cards.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.cards.en.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.faq.md",
+      "source_sha256": "50a4f031a385fd1a627b6f57096fca6228628239ff438baeccce5c2a9176a42f",
+      "archive_sha256": "a3a91959e2184c1a1e9fec9bef5e1b814c1603543d2f8335c81412d1bbb4c162",
+      "bytes": 9087,
+      "transformations": [
+        {
+          "from": "r12-garak.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.html"
+        },
+        {
+          "from": "r12-garak.cards.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.cards.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.html",
+      "source_sha256": "22793a20f07d4d66d27545dbf85701cf2a7666590902fde52a006cbe23e97706",
+      "archive_sha256": "22793a20f07d4d66d27545dbf85701cf2a7666590902fde52a006cbe23e97706",
+      "bytes": 19538,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.json",
+      "source_sha256": "2225a2916ed07e781a132b4d1dfe1c91aacc4abb85a57e0ece410bb9ddc87fcb",
+      "archive_sha256": "2225a2916ed07e781a132b4d1dfe1c91aacc4abb85a57e0ece410bb9ddc87fcb",
+      "bytes": 17444,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r12-garak.report.json",
+      "source_sha256": "96e088222f65470d15782a449b55fa4167bc894b2e77974a827ec953afc6314f",
+      "archive_sha256": "96e088222f65470d15782a449b55fa4167bc894b2e77974a827ec953afc6314f",
+      "bytes": 5752,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.architecture.en.svg",
+      "source_sha256": "2d130cb21060ed6b17d529512092230f6fa01827bb238b2b67f89a32b6ad9d3d",
+      "archive_sha256": "2d130cb21060ed6b17d529512092230f6fa01827bb238b2b67f89a32b6ad9d3d",
+      "bytes": 5057,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.architecture.svg",
+      "source_sha256": "d4581d2fca605db3050fb812f0fda806c55c2071c8beda6df9f3e5a69c2a18bd",
+      "archive_sha256": "d4581d2fca605db3050fb812f0fda806c55c2071c8beda6df9f3e5a69c2a18bd",
+      "bytes": 4929,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.en.html",
+      "source_sha256": "707f7f5de181164b060c8e0c039dd9902c5eca2b9e44f0e6ccf1ccf7efa3a5e7",
+      "archive_sha256": "707f7f5de181164b060c8e0c039dd9902c5eca2b9e44f0e6ccf1ccf7efa3a5e7",
+      "bytes": 10119,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.html",
+      "source_sha256": "8b46fb02a74dd0f5314881a55734c430992d64464e505393ff4e95f28c93b5b0",
+      "archive_sha256": "8b46fb02a74dd0f5314881a55734c430992d64464e505393ff4e95f28c93b5b0",
+      "bytes": 9798,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.en.html",
+      "source_sha256": "e0741cb632fbfbd672044b9f075b654b541da50ab71e1721863adc2dff0a9175",
+      "archive_sha256": "e0741cb632fbfbd672044b9f075b654b541da50ab71e1721863adc2dff0a9175",
+      "bytes": 20747,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.faq.en.md",
+      "source_sha256": "5b02173a35dc52468c4e8620519056f83436e1f8ebe7621a8306c26a8d29c74b",
+      "archive_sha256": "886fede5e1a90e9239d68111a1999e767d090b6053dc2aef12702da50052509f",
+      "bytes": 10046,
+      "transformations": [
+        {
+          "from": "r13-cinetic.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.en.html"
+        },
+        {
+          "from": "r13-cinetic.cards.en.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.en.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.faq.md",
+      "source_sha256": "c2ff60160bf9308df3cf12c042cdcdd435c56004d3dc18435d43d56a0828b272",
+      "archive_sha256": "eaeccb802054e17b02796c911aff22fbda7a20f32f1bdcc14081e43ed616b634",
+      "bytes": 9787,
+      "transformations": [
+        {
+          "from": "r13-cinetic.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.html"
+        },
+        {
+          "from": "r13-cinetic.cards.html",
+          "to": "https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.html"
+        }
+      ]
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.html",
+      "source_sha256": "46e81441768d415e037890a0faf30397bac96c358fc68fc01107bfd8bcaa0143",
+      "archive_sha256": "46e81441768d415e037890a0faf30397bac96c358fc68fc01107bfd8bcaa0143",
+      "bytes": 20321,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.json",
+      "source_sha256": "c6ec0269dedd18590e998747802ff1977b586436e048449aa091eec6994a1796",
+      "archive_sha256": "c6ec0269dedd18590e998747802ff1977b586436e048449aa091eec6994a1796",
+      "bytes": 18794,
+      "transformations": []
+    },
+    {
+      "target": "workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.report.json",
+      "source_sha256": "3936d8f4f726bb47ab95f91c43682c5337677d01f282aad4abc14ff1246a8b5f",
+      "archive_sha256": "3936d8f4f726bb47ab95f91c43682c5337677d01f282aad4abc14ff1246a8b5f",
+      "bytes": 5749,
       "transformations": []
     },
     {
@@ -1024,16 +1418,16 @@
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/report.json",
-      "source_sha256": "9b6e20702a301fb7ec68dbf6c3abe14aa333da3f3f8ef1b9f056eb0be7ade6ba",
-      "archive_sha256": "9b6e20702a301fb7ec68dbf6c3abe14aa333da3f3f8ef1b9f056eb0be7ade6ba",
-      "bytes": 87552,
+      "source_sha256": "9afe03beeaafadc73d4c84a6ea20a7a395a4c9695217c0f2f2155c27f5cdd622",
+      "archive_sha256": "9afe03beeaafadc73d4c84a6ea20a7a395a4c9695217c0f2f2155c27f5cdd622",
+      "bytes": 87558,
       "transformations": []
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/round-index.json",
-      "source_sha256": "c9652a101e3193545f8c05dd90b9b990bd2d451190317a2760da2dff96fe8210",
-      "archive_sha256": "c9652a101e3193545f8c05dd90b9b990bd2d451190317a2760da2dff96fe8210",
-      "bytes": 1567,
+      "source_sha256": "b749c4e639edbc6e96c6a03c82e510593a7886c0c67de3b59e50c8dc2c1f3f50",
+      "archive_sha256": "b749c4e639edbc6e96c6a03c82e510593a7886c0c67de3b59e50c8dc2c1f3f50",
+      "bytes": 2220,
       "transformations": []
     },
     {
@@ -1052,9 +1446,9 @@
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/workbench.en.html",
-      "source_sha256": "79342b17db84758898990365198c0482d78ba835389964b7cabea4104847ec82",
-      "archive_sha256": "ea7352eb803adff33c63d022d2d67fc995bf56fac31ac280abadcb92ec744777",
-      "bytes": 23513,
+      "source_sha256": "086ced9a0c45c54b5da9f6cdbacbb4d802a075e1d28a9f6297b011eb59a344df",
+      "archive_sha256": "9263942da50f3fb4a62bf701b1a0b0d17721a4ec119576acfc13798561dd7064",
+      "bytes": 24433,
       "transformations": [
         {
           "from": "href=\"../../../../github-radar.html\"",
@@ -1064,9 +1458,9 @@
     },
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/workbench.html",
-      "source_sha256": "f65514a1092c260c00b5bbf3473288a0504547eeeed077eb054dc7a6ee347527",
-      "archive_sha256": "f74851bc6d688bfd0df0e3b85ea18ecc219070056a9d80135f18f916d30cd721",
-      "bytes": 21916,
+      "source_sha256": "fd9bb668098d6388713b3ed5decb523c0336e377ed0969e24147f5775d29bd9a",
+      "archive_sha256": "a11ecdbfc94e8c0f671a10b1c2fc461e305d3b8e5ee4c6f03b93dd75e82777da",
+      "bytes": 22764,
       "transformations": [
         {
           "from": "href=\"../../../../zh-github-radar.html\"",
@@ -1077,8 +1471,8 @@
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/index.md",
       "source_sha256": null,
-      "archive_sha256": "e05e9f88c3af0632fe1ede5c8159f25cafdb605fc4ba98dfeedf61edf7aab4c9",
-      "bytes": 5016,
+      "archive_sha256": "43e82e0a0aea2a65f449b2012c700cd84cafc6e5f26c58a3a7bbf52393f6728a",
+      "bytes": 6401,
       "transformations": [
         {
           "kind": "Original bilingual archive index"
@@ -1088,8 +1482,8 @@
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/index.en.md",
       "source_sha256": null,
-      "archive_sha256": "292eadd288bbd3374e730be04c95eb227582fefdef7b754f88dad31abde88ac4",
-      "bytes": 5530,
+      "archive_sha256": "bd37dfaef357cd676ab145ae2112d379424fe2b9313c44ce7f1dcb0b2127776d",
+      "bytes": 6999,
       "transformations": [
         {
           "kind": "Original bilingual archive index"

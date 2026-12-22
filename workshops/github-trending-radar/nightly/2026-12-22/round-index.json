@@ -63,6 +63,34 @@
       "repository": "fastrepl/anarlog",
       "zh": "r9-anarlog.html",
       "en": "r9-anarlog.en.html"
+    },
+    {
+      "round": 10,
+      "id": "r10-voicestudio",
+      "repository": "debpalash/VoiceStudio",
+      "zh": "r10-voicestudio.html",
+      "en": "r10-voicestudio.en.html"
+    },
+    {
+      "round": 11,
+      "id": "r11-pi",
+      "repository": "earendil-works/pi",
+      "zh": "r11-pi.html",
+      "en": "r11-pi.en.html"
+    },
+    {
+      "round": 12,
+      "id": "r12-garak",
+      "repository": "NVIDIA/garak",
+      "zh": "r12-garak.html",
+      "en": "r12-garak.en.html"
+    },
+    {
+      "round": 13,
+      "id": "r13-cinetic",
+      "repository": "Leonxlnx/cinetic",
+      "zh": "r13-cinetic.html",
+      "en": "r13-cinetic.en.html"
     }
   ]
 }

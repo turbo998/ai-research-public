@@ -30,6 +30,14 @@ Exact24h growth remains null. Negative sampled changes remain negative without c
 
 | 9 | fastrepl/anarlog | [Anarlog for enterprise meeting knowledge: local notes, model processing and sharing require separate authority](r9-anarlog.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.cards.en.html) |
 
+| 10 | debpalash/VoiceStudio | [VoiceStudio for enterprise content: local availability and commercial rights are separate gates](r10-voicestudio.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.cards.en.html) |
+
+| 11 | earendil-works/pi | [Pi for enterprise engineering: an extensible agent is not a managed execution platform](r11-pi.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.cards.en.html) |
+
+| 12 | NVIDIA/garak | [Garak for enterprise acceptance: model-scan results do not replace end-to-end agent assurance](r12-garak.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.cards.en.html) |
+
+| 13 | Leonxlnx/cinetic | [Cinetic for enterprise content: when do frequently revised videos justify editable source?](r13-cinetic.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.en.html) |
+
 ## Cross-domain public catalog
 
 Domain originals remain under their own repository/site permissions. Site-only exports, including Voice, are linked rather than copied here.
@@ -40,13 +48,13 @@ Domain originals remain under their own repository/site permissions. Site-only e
 
 | commerce | [Selected public site](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
-| voice | [Selected public site](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.html) | Index/link only; no domain payload copied |
-
-| data | [Selected public site](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
+| security | [Selected public site](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 | ai-infra | [Selected public site](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/docs/h5/enterprise-service-design-2026-12-22.html?lang=en) | Index/link only; no domain payload copied |
 
-| security | [Selected public site](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
+| data | [Selected public site](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
+
+| voice | [Selected public site](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.html) | Index/link only; no domain payload copied |
 
 ## Evidence
 

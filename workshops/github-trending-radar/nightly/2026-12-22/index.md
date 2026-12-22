@@ -30,6 +30,14 @@
 
 | 9 | fastrepl/anarlog | [Anarlog 企业会议知识：本地笔记、模型处理与对外分享是三项不同授权](r9-anarlog.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.cards.html) |
 
+| 10 | debpalash/VoiceStudio | [VoiceStudio 企业内容生产：本地可用与可商用是两次准入](r10-voicestudio.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r10-voicestudio.cards.html) |
+
+| 11 | earendil-works/pi | [Pi 企业研发工具选型：可扩展 Agent 不是现成的受管执行平台](r11-pi.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r11-pi.cards.html) |
+
+| 12 | NVIDIA/garak | [Garak 企业准入评估：模型扫描结果不能替代 Agent 全链验收](r12-garak.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r12-garak.cards.html) |
+
+| 13 | Leonxlnx/cinetic | [Cinetic 企业内容生产：频繁改版的视频，何时值得保留可编辑源码？](r13-cinetic.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.html) |
+
 ## 跨域公开目录
 
 领域原作遵循各自仓库与站点授权；Voice 等仅限个人站的输出在此链接，不额外复制。
@@ -40,13 +48,13 @@
 
 | commerce | [已选公开站点](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
-| voice | [已选公开站点](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.zh-CN.html) | 仅目录/链接，不复制该领域载荷 |
-
-| data | [已选公开站点](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
+| security | [已选公开站点](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 | ai-infra | [已选公开站点](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
-| security | [已选公开站点](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
+| data | [已选公开站点](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
+
+| voice | [已选公开站点](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.zh-CN.html) | 仅目录/链接，不复制该领域载荷 |
 
 ## 证据
 

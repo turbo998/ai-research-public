@@ -10,7 +10,7 @@
 
 [原创双语归档](../../workshops/github-trending-radar/nightly/2026-12-22/index.md) · [English](../../workshops/github-trending-radar/nightly/2026-12-22/index.en.md) · [在线合集](https://turbo998.github.io/nightly-2026-12-22.html)。
 
-9 个独立 Radar 专题；日徽标与真实观测窗口分开标注。合成 TCO 不等于实测 ROI；跨域内容按授权范围提供链接。
+13 个独立 Radar 专题；日徽标与真实观测窗口分开标注。合成 TCO 不等于实测 ROI；跨域内容按授权范围提供链接。
 <!-- night-2026-12-22:end -->
 
 ---
