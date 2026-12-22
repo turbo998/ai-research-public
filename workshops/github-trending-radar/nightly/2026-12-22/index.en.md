@@ -56,13 +56,7 @@ Domain originals remain under their own repository/site permissions. Site-only e
 
 | security | [Selected public site](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
-| ai-infra | [Selected public site](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/docs/h5/enterprise-service-design-2026-12-22.html?lang=en) | Index/link only; no domain payload copied |
-
 | data | [Selected public site](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
-
-| voice | [Selected public site](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.html) | Index/link only; no domain payload copied |
-
-| commerce | [Selected public site](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 ## Evidence
 

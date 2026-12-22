@@ -56,13 +56,7 @@
 
 | security | [已选公开站点](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
-| ai-infra | [已选公开站点](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
-
 | data | [已选公开站点](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
-
-| voice | [已选公开站点](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.zh-CN.html) | 仅目录/链接，不复制该领域载荷 |
-
-| commerce | [已选公开站点](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 ## 证据
 

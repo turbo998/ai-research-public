@@ -1900,8 +1900,8 @@
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/index.md",
       "source_sha256": null,
-      "archive_sha256": "14fef3f842512e9a3c598ab9b682466762092fc8dc1dc2bc8a922e68519b40e2",
-      "bytes": 7899,
+      "archive_sha256": "abcc9d6be0bac60b472d3cacc3efae7708ecdde6fd992646f2faf77b9eaa7548",
+      "bytes": 7418,
       "transformations": [
         {
           "kind": "Original bilingual archive index"
@@ -1911,8 +1911,8 @@
     {
       "target": "workshops/github-trending-radar/nightly/2026-12-22/index.en.md",
       "source_sha256": null,
-      "archive_sha256": "b01f399fdd83afdfe4f8e6b9b4e3ccc53e2124dbc40dbd90273826e24519bd44",
-      "bytes": 8589,
+      "archive_sha256": "3ef21d3cb79c4d834475f02e9f47e013cbc534db484d089309c5ed10753efc09",
+      "bytes": 8064,
       "transformations": [
         {
           "kind": "Original bilingual archive index"
