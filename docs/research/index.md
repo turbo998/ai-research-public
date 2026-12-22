@@ -4,6 +4,15 @@
 
 本索引汇集本仓库全部公开 **Cloud & AI Solution Architect** 架构研究、模型/编排基准测试与选型指南。所有专题均通过数据溯源审计（`evidence.json` + `review.md`），并与非公开草稿严格隔离。
 
+
+<!-- night-2026-12-22:start -->
+## 2026-12-22 · 企业应用与架构选型
+
+[原创双语归档](../../workshops/github-trending-radar/nightly/2026-12-22/index.md) · [English](../../workshops/github-trending-radar/nightly/2026-12-22/index.en.md) · [在线合集](https://turbo998.github.io/nightly-2026-12-22.html)。
+
+7 个独立 Radar 专题；日徽标与真实观测窗口分开标注。合成 TCO 不等于实测 ROI；跨域内容按授权范围提供链接。
+<!-- night-2026-12-22:end -->
+
 ---
 
 ## 1. 云原生 Agent 基础设施与超大规模推理（Cloud Agent Infra & Hyperscale Inference）

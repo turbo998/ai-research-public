@@ -50,3 +50,13 @@ Knolo、AG-UI、Omega 与 Mirabase 的企业应用分析、合成参考控制、
 上游 OSWorld root code 的 Apache-2.0、τ repositories root code 的 MIT，仅描述相应上游代码，**不覆盖**本库引用的其他素材或产品 benchmark 权利。GAIA 数据 gated/anti-resharing，未下载或再发布；Instinct Terms 对 benchmarking 的限制保持有效。
 
 本库目前未授予统一的再分发许可；需要复用原创正文或合成案例时，应先确认相应许可。案例中的项目、人员角色、地址和 canary 都是合成 fixture，保留示例域只用于隔离 mock world，禁止据此对公共互联网执行动作。
+
+<!-- night-2026-12-22:start -->
+## 2026-12-22 · Original enterprise application research / 原创企业应用研究
+
+This increment contains original bilingual scenario/architecture/selection analysis, synthetic economics and factual public repository observations. Upstream capabilities remain reported and not independently reproduced; no full third-party webpage, upstream codebase, private source or operational manifest is redistributed.
+
+本增补保存原创双语场景/架构/选型分析、合成经济情景和公开仓库事实观察。不重新分发完整第三方网页、上游代码库、私有源或运维清单。项目身份与来源保留于各专题；跨域包仅链接，不额外复制其载荷。
+
+[Archive and transformation ledger](workshops/github-trending-radar/nightly/2026-12-22/archive-provenance.json).
+<!-- night-2026-12-22:end -->

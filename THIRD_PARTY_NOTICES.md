@@ -71,3 +71,11 @@ Agent Skills 专题以 `google-gemini/gemini-skills`（Apache-2.0）为公开能
 
 - **公开故障注入案例研究**：基于 `https://robinsujob.github.io/zh/p/e2b-sandbox-resilience-nomad-heartbeats/` 与英文版公开披露的测试统计及架构图进行独立整理与确定性建模（标注 `anonymized_reported`, `independently_reproduced=false`）。
 - **上游开源仓库源码引用**：[`hashicorp/nomad@bf24b0dd97430d3b364b68b1f7375e85e585778f`](https://github.com/hashicorp/nomad/tree/bf24b0dd97430d3b364b68b1f7375e85e585778f)（MPL-2.0）、[`hashicorp/yamux@v0.1.2`](https://github.com/hashicorp/yamux/tree/v0.1.2)（MPL-2.0）与 [`e2b-dev/runtime@afaaeaef96aae86f65ce60bf38fe083e7638a28e`](https://github.com/e2b-dev/runtime/tree/afaaeaef96aae86f65ce60bf38fe083e7638a28e)（Apache-2.0）。本库仅引用行号锚点与最小说明性代码片段，不重分发上游源码。
+
+<!-- night-2026-12-22:start -->
+## 2026-12-22 · Source and service boundaries / 来源与服务边界
+
+Project names and cited public documentation remain with their owners. Original reports do not extend core OSS licenses to hosted services, models, content, voices or cloud SLAs. No model benchmark scores or copied vendor icon packs are introduced by this Radar archive.
+
+项目与文档归各权利人；开源核心许可不外推至托管服务、模型、教材、声音或云 SLA。本次 Radar 归档不引入模型基准分数或复制厂商图标包。
+<!-- night-2026-12-22:end -->
