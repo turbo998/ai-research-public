@@ -26,6 +26,10 @@ Exact24h growth remains null. Negative sampled changes remain negative without c
 
 | 7 | ag-ui-protocol/ag-ui | [AG-UI for enterprise service frontends: unify interaction events without treating UI confirmation as authority](r7-ag-ui.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r7-ag-ui.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r7-ag-ui.cards.en.html) |
 
+| 8 | yaojingang/AIChat | [AIChat enterprise service selection: separate knowledge answers, lead consent and administrative authority](r8-aichat.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r8-aichat.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r8-aichat.cards.en.html) |
+
+| 9 | fastrepl/anarlog | [Anarlog for enterprise meeting knowledge: local notes, model processing and sharing require separate authority](r9-anarlog.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.cards.en.html) |
+
 ## Cross-domain public catalog
 
 Domain originals remain under their own repository/site permissions. Site-only exports, including Voice, are linked rather than copied here.
@@ -34,15 +38,15 @@ Domain originals remain under their own repository/site permissions. Site-only e
 
 |---|---|---|
 
-| ai-infra | [Selected public site](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/docs/h5/enterprise-service-design-2026-12-22.html?lang=en) | Index/link only; no domain payload copied |
-
-| data | [Selected public site](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
-
-| security | [Selected public site](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
-
 | commerce | [Selected public site](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 | voice | [Selected public site](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.html) | Index/link only; no domain payload copied |
+
+| data | [Selected public site](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
+
+| ai-infra | [Selected public site](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/docs/h5/enterprise-service-design-2026-12-22.html?lang=en) | Index/link only; no domain payload copied |
+
+| security | [Selected public site](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 ## Evidence
 

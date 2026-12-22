@@ -26,6 +26,10 @@
 
 | 7 | ag-ui-protocol/ag-ui | [AG-UI 企业客服前端：统一事件交互，不把界面确认当业务授权](r7-ag-ui.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r7-ag-ui.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r7-ag-ui.cards.html) |
 
+| 8 | yaojingang/AIChat | [AIChat 企业客服选型：知识答疑、留资与管理员权限必须分开](r8-aichat.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r8-aichat.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r8-aichat.cards.html) |
+
+| 9 | fastrepl/anarlog | [Anarlog 企业会议知识：本地笔记、模型处理与对外分享是三项不同授权](r9-anarlog.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r9-anarlog.cards.html) |
+
 ## 跨域公开目录
 
 领域原作遵循各自仓库与站点授权；Voice 等仅限个人站的输出在此链接，不额外复制。
@@ -34,15 +38,15 @@
 
 |---|---|---|
 
-| ai-infra | [已选公开站点](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
-
-| data | [已选公开站点](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
-
-| security | [已选公开站点](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
-
 | commerce | [已选公开站点](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 | voice | [已选公开站点](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.zh-CN.html) | 仅目录/链接，不复制该领域载荷 |
+
+| data | [已选公开站点](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
+
+| ai-infra | [已选公开站点](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
+
+| security | [已选公开站点](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 ## 证据
 

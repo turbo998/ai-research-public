@@ -6,7 +6,7 @@
   "observation_after": "metadata-011535.json",
   "release_notes": "release-notes-001421.json",
   "source_pins": "public-sources-232918.json",
-  "additional_source_pins": ["public-sources-010131.json", "public-sources-012130.json"],
+  "additional_source_pins": ["public-sources-010131.json", "public-sources-012130.json", "public-sources-020853.json", "public-sources-024553.json"],
   "scope": {
     "zh": "从全语言、Python、TypeScript 的 GitHub 每日 Trending 页面人工筛选 15 个与企业应用有关的候选，再按同次页面 stars today 徽标排序；不是全球 AI 项目完整排名，也不代表质量排名。",
     "en": "Fifteen enterprise-relevant candidates editorially selected from GitHub daily Trending across all languages, Python and TypeScript, then ordered by the captured stars-today badge. This is neither an exhaustive global AI ranking nor a quality ranking."

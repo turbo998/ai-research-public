@@ -49,6 +49,20 @@
       "repository": "ag-ui-protocol/ag-ui",
       "zh": "r7-ag-ui.html",
       "en": "r7-ag-ui.en.html"
+    },
+    {
+      "round": 8,
+      "id": "r8-aichat",
+      "repository": "yaojingang/AIChat",
+      "zh": "r8-aichat.html",
+      "en": "r8-aichat.en.html"
+    },
+    {
+      "round": 9,
+      "id": "r9-anarlog",
+      "repository": "fastrepl/anarlog",
+      "zh": "r9-anarlog.html",
+      "en": "r9-anarlog.en.html"
     }
   ]
 }
