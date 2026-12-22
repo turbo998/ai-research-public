@@ -91,6 +91,34 @@
       "repository": "Leonxlnx/cinetic",
       "zh": "r13-cinetic.html",
       "en": "r13-cinetic.en.html"
+    },
+    {
+      "round": 14,
+      "id": "r14-ui-design",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "zh": "r14-ui-design.html",
+      "en": "r14-ui-design.en.html"
+    },
+    {
+      "round": 15,
+      "id": "r15-jcode",
+      "repository": "1jehuang/jcode",
+      "zh": "r15-jcode.html",
+      "en": "r15-jcode.en.html"
+    },
+    {
+      "round": 16,
+      "id": "r16-fde-cookbook",
+      "repository": "priyankavergadia/fde-cookbook",
+      "zh": "r16-fde-cookbook.html",
+      "en": "r16-fde-cookbook.en.html"
+    },
+    {
+      "round": 17,
+      "id": "r17-skills-curation",
+      "repository": "sickn33/agentic-awesome-skills",
+      "zh": "r17-skills-curation.html",
+      "en": "r17-skills-curation.en.html"
     }
   ]
 }

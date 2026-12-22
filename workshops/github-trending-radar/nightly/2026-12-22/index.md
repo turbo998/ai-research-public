@@ -38,6 +38,14 @@
 
 | 13 | Leonxlnx/cinetic | [Cinetic 企业内容生产：频繁改版的视频，何时值得保留可编辑源码？](r13-cinetic.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.html) |
 
+| 14 | nextlevelbuilder/ui-ux-pro-max-skill | [企业生成式 UI 选型：设计建议、组件代码和业务平台是三层能力](r14-ui-design.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r14-ui-design.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r14-ui-design.cards.html) |
+
+| 15 | 1jehuang/jcode | [Jcode 并行研发选型：共享进程节省资源，不等于任务可安全并行](r15-jcode.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r15-jcode.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r15-jcode.cards.html) |
+
+| 16 | priyankavergadia/fde-cookbook | [FDE Cookbook 企业应用：把教学配方变成可验收方案，而不是直接上线演示](r16-fde-cookbook.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r16-fde-cookbook.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r16-fde-cookbook.cards.html) |
+
+| 17 | sickn33/agentic-awesome-skills | [企业技能库选型：从海量目录到少量可验收的角色任务包](r17-skills-curation.faq.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r17-skills-curation.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r17-skills-curation.cards.html) |
+
 ## 跨域公开目录
 
 领域原作遵循各自仓库与站点授权；Voice 等仅限个人站的输出在此链接，不额外复制。
@@ -46,8 +54,6 @@
 
 |---|---|---|
 
-| commerce | [已选公开站点](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
-
 | security | [已选公开站点](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 | ai-infra | [已选公开站点](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
@@ -55,6 +61,8 @@
 | data | [已选公开站点](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 | voice | [已选公开站点](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.zh-CN.html) | 仅目录/链接，不复制该领域载荷 |
+
+| commerce | [已选公开站点](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.html) | 仅目录/链接，不复制该领域载荷 |
 
 ## 证据
 

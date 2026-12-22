@@ -3,10 +3,11 @@
   "snapshot": "snapshot-232238.json",
   "metadata": "metadata-232742.json",
   "new_metadata": "metadata-233017.json",
-  "observation_after": "metadata-031519.json",
+  "observation_after": "metadata-045604.json",
+  "closing_snapshot": "snapshot-045604.json",
   "release_notes": "release-notes-001421.json",
   "source_pins": "public-sources-232918.json",
-  "additional_source_pins": ["public-sources-010131.json", "public-sources-012130.json", "public-sources-020853.json", "public-sources-024553.json", "public-sources-030915.json", "public-sources-031859.json", "public-sources-032902.json", "public-sources-034034.json", "public-sources-034544.json"],
+  "additional_source_pins": ["public-sources-010131.json", "public-sources-012130.json", "public-sources-020853.json", "public-sources-024553.json", "public-sources-030915.json", "public-sources-031859.json", "public-sources-032902.json", "public-sources-034034.json", "public-sources-034544.json", "public-sources-035829.json", "public-sources-041337.json", "public-sources-041524.json", "public-sources-042713.json", "public-sources-042839.json", "public-sources-045011.json"],
   "scope": {
     "zh": "从全语言、Python、TypeScript 的 GitHub 每日 Trending 页面人工筛选 15 个与企业应用有关的候选，再按同次页面 stars today 徽标排序；不是全球 AI 项目完整排名，也不代表质量排名。",
     "en": "Fifteen enterprise-relevant candidates editorially selected from GitHub daily Trending across all languages, Python and TypeScript, then ordered by the captured stars-today badge. This is neither an exhaustive global AI ranking nor a quality ranking."

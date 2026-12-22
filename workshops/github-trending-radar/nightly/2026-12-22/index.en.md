@@ -38,6 +38,14 @@ Exact24h growth remains null. Negative sampled changes remain negative without c
 
 | 13 | Leonxlnx/cinetic | [Cinetic for enterprise content: when do frequently revised videos justify editable source?](r13-cinetic.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r13-cinetic.cards.en.html) |
 
+| 14 | nextlevelbuilder/ui-ux-pro-max-skill | [Enterprise generative UI selection: design guidance, component code and business platforms are three layers](r14-ui-design.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r14-ui-design.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r14-ui-design.cards.en.html) |
+
+| 15 | 1jehuang/jcode | [Jcode for parallel development: a shared process does not make tasks safely parallel](r15-jcode.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r15-jcode.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r15-jcode.cards.en.html) |
+
+| 16 | priyankavergadia/fde-cookbook | [FDE Cookbook for enterprise solutions: turn teaching recipes into acceptance plans, not production deployments](r16-fde-cookbook.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r16-fde-cookbook.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r16-fde-cookbook.cards.en.html) |
+
+| 17 | sickn33/agentic-awesome-skills | [Enterprise skill-library selection: turn a large catalog into a small accepted role-task pack](r17-skills-curation.faq.en.md) | [H5](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r17-skills-curation.en.html) · [7-Card](https://turbo998.github.io/workshops/github-trending-radar/nightly/2026-12-22/r17-skills-curation.cards.en.html) |
+
 ## Cross-domain public catalog
 
 Domain originals remain under their own repository/site permissions. Site-only exports, including Voice, are linked rather than copied here.
@@ -46,8 +54,6 @@ Domain originals remain under their own repository/site permissions. Site-only e
 
 |---|---|---|
 
-| commerce | [Selected public site](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
-
 | security | [Selected public site](https://turbo998.github.io/workshops/security-public-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 | ai-infra | [Selected public site](https://turbo998.github.io/ai-infra-h5/night-2026-12-22/docs/h5/enterprise-service-design-2026-12-22.html?lang=en) | Index/link only; no domain payload copied |
@@ -55,6 +61,8 @@ Domain originals remain under their own repository/site permissions. Site-only e
 | data | [Selected public site](https://turbo998.github.io/workshops/data-ai-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 | voice | [Selected public site](https://turbo998.github.io/voice/night-2026-12-22/enterprise-voice-decision-hub.html) | Index/link only; no domain payload copied |
+
+| commerce | [Selected public site](https://turbo998.github.io/workshops/commerce-night-2026-12-22/index.en.html) | Index/link only; no domain payload copied |
 
 ## Evidence
 

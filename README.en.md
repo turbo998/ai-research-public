@@ -19,7 +19,7 @@ Public architecture decision playbooks, deterministic model/agent benchmarks, an
 
 [Original bilingual archive](workshops/github-trending-radar/nightly/2026-12-22/index.en.md) · [中文](workshops/github-trending-radar/nightly/2026-12-22/index.md) · [Live collection](https://turbo998.github.io/nightly-2026-12-22.en.html).
 
-13 independent Radar topics; daily badges and measured windows are distinct. Synthetic TCO is not measured ROI. Cross-domain material is linked within its publication scope.
+17 independent Radar topics; daily badges and measured windows are distinct. Synthetic TCO is not measured ROI. Cross-domain material is linked within its publication scope.
 <!-- night-2026-12-22:end -->
 
 ---
