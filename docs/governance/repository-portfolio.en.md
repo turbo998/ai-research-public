@@ -4,7 +4,45 @@
 
 Only public repositories are listed. Private inventory and privacy findings are deliberately excluded. Consolidating navigation is not a claim that code has been migrated; existing URLs, history, and upstream licenses are preserved.
 
-2026-12-18 · **58 public repositories**; one `portfolio-*` primary category per repository.
+2026-12-25 · **58 public repositories**. Preserve existing `portfolio-*` navigation
+topics and add engineering-domain tags without changing visibility or licensing.
+
+## Current verification and consolidation decisions
+
+The owner inventory contains 75 repositories. Local scanning covered the current
+default-branch text snapshots of 74 repositories: 142,375 text files in total,
+including copies across repositories. These are coverage counts, not unique-file
+counts or a claim that every scanner candidate is a vulnerability. The disabled
+`claude-code` repository could not be fetched.
+
+Git path/blob comparisons establish the following boundaries:
+
+| Repository pair | Identical same-path files | Different same-path files | Decision |
+| --- | --- | --- | --- |
+| data-lab / microsoft-fabric-learning-plan | 1,880 | 6 | data-lab owns experiments; keep curriculum separately and treat shared material as pinned snapshots until all inbound links are mapped. |
+| ai-infra-lab / ai-infra-research | 9 | 5 | Keep distinct: 1,864 and 9,430 paths are unique to their respective repositories. |
+| Azure-Infra-Lab / ai-infra-research | 2 | 4 | Link workshop orchestration to research; do not merge repositories by name. |
+| FDE-on-GitHub-Copilot-Practice-Book / fde-engineering-playbook | 2 | 3 | Keep the practice book and implementation playbook distinct; resolve provenance and licensing before code migration. |
+
+Domain tags were verified after 50 topic updates. Existing topics were preserved.
+Four repositories with no workflows had broad Actions defaults narrowed to read-only
+without workflow PR approval. The `hypercomputer-training-jobs` default branch now
+disallows force pushes and deletion. No repositories were deleted, archived,
+relicensed, made public, or force-pushed.
+
+Private incident details are intentionally not published here. Confirmed runtime
+exposure was addressed in its private source repository, with an index-based guard
+and a source-only exporter replacing automatic raw-state copying. Credential
+revocation and historical cleanup remain separate owner-controlled incident steps.
+
+### Coverage limits and remaining work
+
+38,991 binary/large/unsupported-path exclusions were not content-audited. Historical
+commits, non-default branches, wiki histories, release attachments, Actions artifacts
+and live Pages outputs were not exhaustively examined. Third-party attribution and
+licenses were preserved; absent licenses were not replaced with invented grants.
+Dependency alerts require separate severity/reachability triage, not blind bulk
+updates. Zero open provider secret alerts is not evidence of zero exposure.
 
 ## 先看哪里 / Start here
 
