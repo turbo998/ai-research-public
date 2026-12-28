@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "provenance": "anonymized_reported",
+  "independently_reproduced": false,
+  "observations": {
+    "local_desktop_session_automations": 2,
+    "local_personal_scheduled_task_records": 0,
+    "nightly_cron": "*/10 0-5,23 * * *",
+    "nightly_trigger_slots_derived_from_cron": 42,
+    "vm_copilot_cli_version": "1.0.129",
+    "vm_noninteractive_tool_free_probe": "returned_expected_response",
+    "vm_explicit_timezone_calendar_parsed": true,
+    "vm_production_timer_installed": false,
+    "vm_job_repository_write_verified": false
+  },
+  "public_references": [
+    "https://docs.github.com/copilot/reference/copilot-cli-reference/cli-programmatic-reference",
+    "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+    "https://www.freedesktop.org/software/systemd/man/latest/systemd.time.html"
+  ]
+}
