@@ -5,6 +5,7 @@
 本索引汇集本仓库全部公开 **Cloud & AI Solution Architect** 架构研究、模型/编排基准测试与选型指南。所有专题均通过数据溯源审计（`evidence.json` + `review.md`），并与非公开草稿严格隔离。
 
 - **[GitHub Copilot 定时任务迁移研究](ghcp-scheduled-automation/README.md)** · **[English](ghcp-scheduled-automation/README.en.md)**：验证 Linux VM 非交互调用，区分夜间会话协调与一次性提醒的迁移边界。
+- **[AI 陪伴系统架构选型](ai-companion-architecture/README.md)** · **[English](ai-companion-architecture/README.en.md)**：按记忆、实时语音与主动触达拆解组件，附公开证据和原型验收用例。
 
 <!-- night-2026-12-22:start -->
 ## 2026-12-22 · 企业应用与架构选型

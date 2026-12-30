@@ -4,6 +4,8 @@
 
 ## 本库专题引用
 
+2026-12-30 AI 陪伴系统专题以 DasterProkio 的 [Awesome AI Companion](https://github.com/DasterProkio/awesome-ai-companion)（CC BY 4.0）为发现入口；章节结构、选型和原型验收场景为原创，项目事实另查上游固定版本。未再分发目录条目描述、代码或素材。
+
 2026-12-20 Cinetic/Knolo 企业应用研究收录原创架构分析、公开来源元数据、
 合成 TCO 与参考契约演示。Cinetic 能力引用自 `Leonxlnx/cinetic`（MIT），
 Knolo 能力引用自 `HiveForensics-AI/knolo-core`（Apache-2.0），均未进行产品性能复现。

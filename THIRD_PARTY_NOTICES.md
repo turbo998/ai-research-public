@@ -1,5 +1,9 @@
 # 第三方声明
 
+## 2026-12-30 AI 陪伴系统架构研究
+
+[固定来源与许可范围](docs/research/ai-companion-architecture/evidence.json)。发现目录为 CC BY 4.0。Open-LLM-VTuber 的主代码许可与 Live2D 示例条款不同；Callhome 使用 PolyForm Noncommercial 1.0.0。本专题未再分发第三方代码、语音、模型、形象或数据集。
+
 ## 2026-12-20 企业 AI 应用与选型研究
 
 `Leonxlnx/cinetic`（MIT）与 `HiveForensics-AI/knolo-core`（Apache-2.0）

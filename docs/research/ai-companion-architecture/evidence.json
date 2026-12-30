@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "method": "Read the pinned discovery catalog and primary project documentation; original architecture synthesis, no execution.",
+  "product_execution": false,
+  "benchmark_execution": false,
+  "independently_reproduced": false,
+  "sources": [
+    {
+      "name": "Awesome AI Companion",
+      "url": "https://github.com/DasterProkio/awesome-ai-companion/blob/96031eabc0071ecf410f40e927497db797f6f457/README.zh-CN.md",
+      "role": "discovery catalog",
+      "license_scope": "CC BY 4.0 applies to the catalog, not listed projects"
+    },
+    {
+      "name": "AIRI",
+      "url": "https://github.com/moeru-ai/airi/tree/dc102dc2d9df1a308307bca65dbe0db7f13b1f8b",
+      "role": "embodied interface reference",
+      "license_scope": "MIT repository metadata; character assets not audited"
+    },
+    {
+      "name": "Open-LLM-VTuber",
+      "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/blob/992309c0aa19845960228f880013d4685fde93b5/README.md",
+      "role": "voice and Live2D; persisted chat versus long-term memory",
+      "license_scope": "MIT root LICENSE; LICENSE-Live2D.md is separate"
+    },
+    {
+      "name": "Companion Voice Runtime",
+      "url": "https://github.com/Elisekaiu/companion-voice-runtime/blob/d35bd658b5e47bc43d82c740488c7889a6e313c2/README.md",
+      "role": "voice correction, cancellation and speech routing",
+      "license_scope": "MIT repository metadata; provider and media rights not audited"
+    },
+    {
+      "name": "Letta",
+      "url": "https://github.com/letta-ai/letta/tree/8816d3a8516893bfdc0fa14bfb1235226012e295",
+      "role": "additional primary source for self-hosted stateful agents",
+      "license_scope": "Apache-2.0 repository metadata; managed service terms not audited"
+    },
+    {
+      "name": "Callhome",
+      "url": "https://github.com/Cheiineeey/callhome/blob/f7164965b95ed82452dc8e1eab04ba2e350a586e/README.md",
+      "role": "proactive voice and do-not-disturb reference",
+      "license_scope": "PolyForm Noncommercial 1.0.0 in root LICENSE"
+    },
+    {
+      "name": "LoCoMo",
+      "url": "https://github.com/snap-research/locomo/blob/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/README.MD",
+      "role": "evaluation design reference; no benchmark or dataset reuse",
+      "license_scope": "No files redistributed"
+    }
+  ]
+}

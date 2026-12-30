@@ -5,6 +5,7 @@
 Canonical index of all public **Cloud & AI Solution Architect** deliverables, 7-Card benchmarks, and enterprise architecture selection guides in `turbo998/ai-research-public`. Every deliverable includes provenance metadata (`evidence.json` + `review.md`).
 
 - **[GitHub Copilot scheduled automation migration](ghcp-scheduled-automation/README.en.md)** · **[中文](ghcp-scheduled-automation/README.md)**: Verified non-interactive execution on a Linux VM and distinguished the migration requirements for a nightly session coordinator and a one-time reminder.
+- **[AI companion architecture](ai-companion-architecture/README.en.md)** · **[中文](ai-companion-architecture/README.md)**: Component selection for memory, real-time speech and proactive contact, with source evidence and prototype acceptance cases.
 
 <!-- night-2026-12-22:start -->
 ## 2026-12-22 · Enterprise application selection
