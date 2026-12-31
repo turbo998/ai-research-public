@@ -4,16 +4,17 @@
 
 Only public repositories are listed. Private inventory and privacy findings are deliberately excluded. Consolidating navigation is not a claim that code has been migrated; existing URLs, history, and upstream licenses are preserved.
 
-2026-12-25 · **58 public repositories**. Preserve existing `portfolio-*` navigation
+2027-01-01 · **59 public repositories**. Preserve existing `portfolio-*` navigation
 topics and add engineering-domain tags without changing visibility or licensing.
 
 ## Current verification and consolidation decisions
 
-The owner inventory contains 75 repositories. Local scanning covered the current
-default-branch text snapshots of 74 repositories: 142,375 text files in total,
-including copies across repositories. These are coverage counts, not unique-file
-counts or a claim that every scanner candidate is a vulnerability. The disabled
-`claude-code` repository could not be fetched.
+The owner inventory contains 76 repositories. Hosting metadata was read for all of them.
+The initial default-branch scan covered 68,082 supported text files, including cross-repository
+copies: 70 repositories covered the selected text types, while six large repositories were
+limited to at most 600 selected files each. Binary files, unsupported types and files above
+2 MiB are excluded from this count. These are coverage counts, not unique-file counts or
+a guarantee of no disclosure. The `claude-code` repository was accessible in this round.
 
 Git path/blob comparisons establish the following boundaries:
 
@@ -24,7 +25,14 @@ Git path/blob comparisons establish the following boundaries:
 | Azure-Infra-Lab / ai-infra-research | 2 | 4 | Link workshop orchestration to research; do not merge repositories by name. |
 | FDE-on-GitHub-Copilot-Practice-Book / fde-engineering-playbook | 2 | 3 | Keep the practice book and implementation playbook distinct; resolve provenance and licensing before code migration. |
 
-Domain tags were verified after 50 topic updates. Existing topics were preserved.
+Current Git blob comparisons reconfirmed the same-path counts for all four pairs above.
+Consolidation still means one maintenance entry plus independently versioned products
+and compatibility snapshots, not repository deletion or provenance-history rewrites.
+The newly included `azure-foundry-fabric-monitoring` belongs to cloud foundations and
+FinOps. Domain topics, merged-branch deletion and Dependabot security updates are enabled;
+native secret scanning and push protection are also enabled.
+
+**Historical governance record, 2026-12-25:** Domain tags were verified after 50 topic updates. Existing topics were preserved.
 Four repositories with no workflows had broad Actions defaults narrowed to read-only
 without workflow PR approval. The `hypercomputer-training-jobs` default branch now
 disallows force pushes and deletion. No repositories were deleted, archived,
@@ -37,12 +45,19 @@ revocation and historical cleanup remain separate owner-controlled incident step
 
 ### Coverage limits and remaining work
 
-38,991 binary/large/unsupported-path exclusions were not content-audited. Historical
+Binary, oversized and unsupported files, and unselected text in large repositories, were
+not exhaustively content-audited. Historical
 commits, non-default branches, wiki histories, release attachments, Actions artifacts
 and live Pages outputs were not exhaustively examined. Third-party attribution and
 licenses were preserved; absent licenses were not replaced with invented grants.
 Dependency alerts require separate severity/reachability triage, not blind bulk
 updates. Zero open provider secret alerts is not evidence of zero exposure.
+
+Dependency locks should use publicly reproducible official sources. Migration requires
+per-package version and integrity verification. Official npm registry access failed with
+a TLS handshake error in this round, so unverified mirror URLs were not blindly replaced.
+Dependabot findings require severity, reachability and compatibility triage; enabling
+automatic security updates does not mean the alert backlog is resolved.
 
 ## 先看哪里 / Start here
 
@@ -156,6 +171,7 @@ Git blob SHA comparison found identical Data Lab content in cross-repository sna
 | [Azure-Foundry-Quick-Start](https://github.com/turbo998/Azure-Foundry-Quick-Start) | specialist | not declared; review required |
 | [Azure-FAQ](https://github.com/turbo998/Azure-FAQ) | specialist | not declared; review required |
 | [azure-openai-faq](https://github.com/turbo998/azure-openai-faq) | specialist | MIT |
+| [azure-foundry-fabric-monitoring](https://github.com/turbo998/azure-foundry-fabric-monitoring) | upstream fork | not declared; review required |
 
 ### Applications and tools · `portfolio-application-demos`
 

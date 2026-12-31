@@ -4,14 +4,15 @@
 
 本目录只列出公开仓库，不导出私有仓库清单或隐私审计明细。分类与入口收敛不等于代码已经迁移；保留现有 URL、历史和上游许可。
 
-2026-12-25 · **58 个公开仓库**。保留原有 `portfolio-*` 导航分类，
+2027-01-01 · **59 个公开仓库**。保留原有 `portfolio-*` 导航分类，
 补充工程领域标签，不改变仓库可见性或许可证。
 
 ## 本轮核查与合并决策
 
-账户清单包含 75 个仓库。本地扫描覆盖 74 个仓库的当前默认分支文本快照，
-共 142,375 个文本文件（包含跨仓副本）。这是覆盖数量，不是唯一文件数量，
-也不代表所有扫描命中都是真实漏洞。`claude-code` 被 GitHub 禁用，无法获取源码。
+账户清单包含 76 个仓库。本轮读取了全部仓库的托管元数据，扫描了当前默认分支中
+68,082 个支持的文本文件（包含跨仓副本）：70 个仓库覆盖所选文本类型，另 6 个
+大型仓库各选取至多 600 个文件。超过 2 MiB、二进制及未支持的文件类型不在该计数内。
+这是覆盖数量，不是唯一文件数量，也不是全仓无泄露保证；`claude-code` 本轮已可获取。
 
 按路径及 Git blob 对比形成以下维护边界：
 
@@ -22,7 +23,12 @@
 | Azure-Infra-Lab / ai-infra-research | 2 | 4 | 工作坊编排链接研究成果，不因名称相近就合并。 |
 | FDE-on-GitHub-Copilot-Practice-Book / fde-engineering-playbook | 2 | 3 | 实践书与实施手册保持独立；迁移前确认来源与许可。 |
 
-50 个仓库的标签更新已回读核实，原有标签保留。4 个没有工作流的仓库已将
+本轮重新核对 Git blob，以上四组的同路径比较数量保持不变。分类合并仍采用
+“单一维护入口 + 保留独立产品与兼容快照”，不删除仓库或改写来源历史。
+新纳入的 `azure-foundry-fabric-monitoring` 属于云平台与 FinOps：已添加领域标签，
+启用合并后删除分支和 Dependabot 安全更新；原生 Secret scanning 与 Push protection 已启用。
+
+**2026-12-25 历史治理记录：**50 个仓库的标签更新已回读核实，原有标签保留。4 个没有工作流的仓库已将
 Actions 默认权限收紧为只读并禁止工作流批准 PR；`hypercomputer-training-jobs`
 默认分支已禁止强推和删除。未删除、归档、重新授权或公开任何仓库，也未强推历史。
 
@@ -32,11 +38,15 @@ Actions 默认权限收紧为只读并禁止工作流批准 PR；`hypercomputer-
 
 ### 覆盖边界与未完成项
 
-38,991 个二进制、超大或不受支持路径文件未审查其内容。历史提交、非默认分支、
+本轮未穷尽审查二进制、超大或不受支持文件，以及大型仓库未选取的文本。历史提交、非默认分支、
 Wiki 历史、发布附件、Actions 产物及在线 Pages 输出未做穷尽检查。
 保留第三方署名与许可证，不擅自为缺失许可证的代码补授权。
 依赖告警需要单独按严重度及可达性分诊，不能盲目批量升级。
 服务端零条未关闭凭据告警不代表零泄露。
+
+依赖锁文件应指向可公开复现的官方源；迁移必须逐包验证版本和完整性哈希。
+本轮访问官方 npm registry 出现 TLS 握手失败，不能核对的镜像地址未盲目替换。
+Dependabot 告警需按严重度、实际可达性及兼容性逐项修复；启用自动安全更新不等于告警已清零。
 
 ## 先看哪里 / Start here
 
@@ -150,6 +160,7 @@ Wiki 历史、发布附件、Actions 产物及在线 Pages 输出未做穷尽检
 | [Azure-Foundry-Quick-Start](https://github.com/turbo998/Azure-Foundry-Quick-Start) | specialist | 未声明，需单独确认 |
 | [Azure-FAQ](https://github.com/turbo998/Azure-FAQ) | specialist | 未声明，需单独确认 |
 | [azure-openai-faq](https://github.com/turbo998/azure-openai-faq) | specialist | MIT |
+| [azure-foundry-fabric-monitoring](https://github.com/turbo998/azure-foundry-fabric-monitoring) | upstream fork | 未声明，需单独确认 |
 
 ### 独立应用与工具 · `portfolio-application-demos`
 
